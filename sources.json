@@ -14223,6 +14223,19 @@
       "last_requested_at": "2026-11-29T11:03:17+00:00",
       "published_at": "2026-07-15",
       "updated_at": "2026-07-15T10:33:30Z"
+    },
+    "https://github.com/simonmb/craft-epsilon": {
+      "type": "github",
+      "canonical_url": "https://github.com/simonmb/craft-epsilon",
+      "original_url": "https://github.com/simonmb/craft-epsilon",
+      "title": "simonmb/craft-epsilon",
+      "notes": [
+        "notes/228_simonmb_craft-epsilon.md"
+      ],
+      "added_at": "2026-11-29T12:05:07+00:00",
+      "last_requested_at": "2026-11-29T12:05:07+00:00",
+      "published_at": "",
+      "updated_at": "2026-10-20T15:01:26Z"
     }
   }
 }
