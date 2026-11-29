@@ -14210,6 +14210,19 @@
       "last_requested_at": "2026-11-28T13:49:41+00:00",
       "published_at": "",
       "updated_at": "2026-11-28T07:53:43.000Z"
+    },
+    "https://arxiv.org/abs/2609.00006": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2609.00006",
+      "original_url": "https://arxiv.org/pdf/2609.00006",
+      "title": "Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents -- A Source-Code Study of Eleven Systems",
+      "notes": [
+        "notes/227_Harness_Engineering_Anatomy_Architecture_and_Evolu.md"
+      ],
+      "added_at": "2026-11-29T11:03:17+00:00",
+      "last_requested_at": "2026-11-29T11:03:17+00:00",
+      "published_at": "2026-07-15",
+      "updated_at": "2026-07-15T10:33:30Z"
     }
   }
 }
