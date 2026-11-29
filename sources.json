@@ -14236,6 +14236,19 @@
       "last_requested_at": "2026-11-29T12:05:07+00:00",
       "published_at": "",
       "updated_at": "2026-10-20T15:01:26Z"
+    },
+    "https://github.com/sandbox-quantum/switch": {
+      "type": "github",
+      "canonical_url": "https://github.com/sandbox-quantum/switch",
+      "original_url": "https://github.com/sandbox-quantum/switch",
+      "title": "sandbox-quantum/switch",
+      "notes": [
+        "notes/229_sandbox-quantum_switch.md"
+      ],
+      "added_at": "2026-11-29T22:49:33+00:00",
+      "last_requested_at": "2026-11-29T22:49:33+00:00",
+      "published_at": "",
+      "updated_at": "2026-11-29T21:54:16Z"
     }
   }
 }
