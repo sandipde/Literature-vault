@@ -14249,6 +14249,45 @@
       "last_requested_at": "2026-11-29T22:49:33+00:00",
       "published_at": "",
       "updated_at": "2026-11-29T21:54:16Z"
+    },
+    "https://doi.org/10.1021/acs.jctc.6c01566": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1021/acs.jctc.6c01566",
+      "original_url": "https://doi.org/10.1021/acs.jctc.6c01566",
+      "title": "Transfer Learning of Equivariant Interatomic Potentials across Numerical Fidelity Levels in Periodic DFT",
+      "notes": [
+        "notes/crossref_Transfer_Learning_of_Equivariant_Interatomic__ec27500d58.md"
+      ],
+      "added_at": "2026-11-30T16:29:58+00:00",
+      "last_requested_at": "2026-11-30T16:29:58+00:00",
+      "published_at": "2026-11-30",
+      "updated_at": ""
+    },
+    "https://doi.org/10.26434/chemrxiv.15012995/v1": {
+      "type": "chemrxiv",
+      "canonical_url": "https://doi.org/10.26434/chemrxiv.15012995/v1",
+      "original_url": "https://doi.org/10.26434/chemrxiv.15012995/v1",
+      "title": "CIS-MACE: An Excited-State Machine-Learning Potential with an Explicit Electronic-State Representation",
+      "notes": [
+        "notes/crossref_CIS-MACE_An_Excited-State_Machine-Learning_Po_d198671215.md"
+      ],
+      "added_at": "2026-11-30T16:29:58+00:00",
+      "last_requested_at": "2026-11-30T16:29:58+00:00",
+      "published_at": "2026-11-30",
+      "updated_at": ""
+    },
+    "https://doi.org/10.26434/chemrxiv.15012988/v1": {
+      "type": "chemrxiv",
+      "canonical_url": "https://doi.org/10.26434/chemrxiv.15012988/v1",
+      "original_url": "https://doi.org/10.26434/chemrxiv.15012988/v1",
+      "title": "Toward crystal structure prediction with on-the-fly machine-learned potentials: proton-disordered ice VII at 30 GPa",
+      "notes": [
+        "notes/chemrxiv_Toward_crystal_structure_prediction_with_on-t_944a09b494.md"
+      ],
+      "added_at": "2026-11-30T16:29:58+00:00",
+      "last_requested_at": "2026-11-30T16:29:58+00:00",
+      "published_at": "2026-11-30",
+      "updated_at": ""
     }
   }
 }
