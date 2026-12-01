@@ -14288,6 +14288,149 @@
       "last_requested_at": "2026-11-30T16:29:58+00:00",
       "published_at": "2026-11-30",
       "updated_at": ""
+    },
+    "https://arxiv.org/abs/2611.41613": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2611.41613",
+      "original_url": "https://arxiv.org/abs/2611.41613",
+      "title": "CrysViz: A Portable, Browser-Based Tool for Crystal Structure Visualisation and Analysis",
+      "notes": [
+        "notes/arxiv_2611.41613_CrysViz_A_Portable_Browser-Based_Tool_for_Cry_170b839895.md"
+      ],
+      "added_at": "2026-12-01T07:29:01+00:00",
+      "last_requested_at": "2026-12-01T07:29:01+00:00",
+      "published_at": "2026-11-30",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2611.41206": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2611.41206",
+      "original_url": "https://arxiv.org/abs/2611.41206",
+      "title": "The Fe-S-O ternary phase diagram and inner-core formation in Mars",
+      "notes": [
+        "notes/arxiv_2611.41206_The_Fe-S-O_ternary_phase_diagram_and_inner-co_879cedbe33.md"
+      ],
+      "added_at": "2026-12-01T07:29:01+00:00",
+      "last_requested_at": "2026-12-01T07:29:01+00:00",
+      "published_at": "2026-11-30",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2611.40564": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2611.40564",
+      "original_url": "https://arxiv.org/abs/2611.40564",
+      "title": "Accelerated Discovery of Semiconductors with Ultralow Lattice Thermal Conductivity Using Domain Knowledge and uMLP",
+      "notes": [
+        "notes/arxiv_2611.40564_Accelerated_Discovery_of_Semiconductors_with__8c2fd57c7a.md"
+      ],
+      "added_at": "2026-12-01T07:29:01+00:00",
+      "last_requested_at": "2026-12-01T07:29:01+00:00",
+      "published_at": "2026-11-30",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2611.41703": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2611.41703",
+      "original_url": "https://arxiv.org/abs/2611.41703",
+      "title": "Ultralight Glueball",
+      "notes": [
+        "notes/arxiv_2611.41703_Ultralight_Glueball_1e8b60f26d.md"
+      ],
+      "added_at": "2026-12-01T07:29:01+00:00",
+      "last_requested_at": "2026-12-01T07:29:01+00:00",
+      "published_at": "2026-11-30",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2611.41655": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2611.41655",
+      "original_url": "https://arxiv.org/abs/2611.41655",
+      "title": "Revisiting the holographic thermodynamics of charged Gauss--Bonnet AdS black holes",
+      "notes": [
+        "notes/arxiv_2611.41655_Revisiting_the_holographic_thermodynamics_of__caf1d03f96.md"
+      ],
+      "added_at": "2026-12-01T07:29:01+00:00",
+      "last_requested_at": "2026-12-01T07:29:01+00:00",
+      "published_at": "2026-11-30",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2611.41560": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2611.41560",
+      "original_url": "https://arxiv.org/abs/2611.41560",
+      "title": "RoboFailAtlas: Structured Reward Learning from Diverse Robot Failures",
+      "notes": [
+        "notes/arxiv_2611.41560_RoboFailAtlas_Structured_Reward_Learning_from_f74e91b5eb.md"
+      ],
+      "added_at": "2026-12-01T07:29:01+00:00",
+      "last_requested_at": "2026-12-01T07:29:01+00:00",
+      "published_at": "2026-11-30",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2611.40763": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2611.40763",
+      "original_url": "https://arxiv.org/abs/2611.40763",
+      "title": "DLO-Anything: Towards a Foundation Model for Deformable Linear Objects",
+      "notes": [
+        "notes/arxiv_2611.40763_DLO-Anything_Towards_a_Foundation_Model_for_D_5c5f9efef2.md"
+      ],
+      "added_at": "2026-12-01T07:29:01+00:00",
+      "last_requested_at": "2026-12-01T07:29:01+00:00",
+      "published_at": "2026-11-30",
+      "updated_at": ""
+    },
+    "https://doi.org/10.26434/chemrxiv.15013079/v1": {
+      "type": "chemrxiv",
+      "canonical_url": "https://doi.org/10.26434/chemrxiv.15013079/v1",
+      "original_url": "https://doi.org/10.26434/chemrxiv.15013079/v1",
+      "title": "PIP-EMP: Unleashing Permutation Invariant Polynomials with Equivariant Message-Passing for Accurate and Scalable Simulations from Molecules to Condensed Phase",
+      "notes": [
+        "notes/crossref_PIP-EMP_Unleashing_Permutation_Invariant_Poly_5f2031dbbe.md"
+      ],
+      "added_at": "2026-12-01T07:29:01+00:00",
+      "last_requested_at": "2026-12-01T07:29:01+00:00",
+      "published_at": "2026-12-01",
+      "updated_at": ""
+    },
+    "https://doi.org/10.31932/jpbio.v11i2.5875": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.31932/jpbio.v11i2.5875",
+      "original_url": "https://doi.org/10.31932/jpbio.v11i2.5875",
+      "title": "Black Soldier Fly as an Innovation in Sustainable Biotechnology Learning: A Systematic Literature Review",
+      "notes": [
+        "notes/crossref_Black_Soldier_Fly_as_an_Innovation_in_Sustain_012e536dc2.md"
+      ],
+      "added_at": "2026-12-01T07:29:01+00:00",
+      "last_requested_at": "2026-12-01T07:29:01+00:00",
+      "published_at": "2026-11-30",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1016/j.conbuildmat.2026.148975": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1016/j.conbuildmat.2026.148975",
+      "original_url": "https://doi.org/10.1016/j.conbuildmat.2026.148975",
+      "title": "Enhancing heterogeneous interlayer interfaces in multi-material 3D-printed concrete through surface-sprayed chemical admixtures",
+      "notes": [
+        "notes/crossref_Enhancing_heterogeneous_interlayer_interfaces_ab3eae2d56.md"
+      ],
+      "added_at": "2026-12-01T07:29:01+00:00",
+      "last_requested_at": "2026-12-01T07:29:01+00:00",
+      "published_at": "2026-12",
+      "updated_at": ""
+    },
+    "https://huggingface.co/materialyze/mace-pes-matpes-pbe-2025.3": {
+      "type": "huggingface_model",
+      "canonical_url": "https://huggingface.co/materialyze/mace-pes-matpes-pbe-2025.3",
+      "original_url": "https://huggingface.co/materialyze/MACE-PES-MatPES-PBE-2025.3",
+      "title": "materialyze/MACE-PES-MatPES-PBE-2025.3",
+      "notes": [
+        "notes/huggingface_model_materialyze_MACE-PES-MatPES-PBE-2025_3_ba3cc59cbc.md"
+      ],
+      "added_at": "2026-12-01T07:29:01+00:00",
+      "last_requested_at": "2026-12-01T07:29:01+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-01T06:38:35.000Z"
     }
   }
 }
