@@ -14444,6 +14444,19 @@
       "last_requested_at": "2026-12-01T21:48:43+00:00",
       "published_at": "",
       "updated_at": "2026-11-30T18:20:34Z"
+    },
+    "https://arxiv.org/abs/2610.23291": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2610.23291",
+      "original_url": "https://arxiv.org/abs/2610.23291",
+      "title": "[2610.23291] Electrochemical Molecular Dynamics within the Finite-Field Framework",
+      "notes": [
+        "notes/231_2610_23291_Electrochemical_Molecular_Dynamics_with.md"
+      ],
+      "added_at": "2026-12-01T21:56:15+00:00",
+      "last_requested_at": "2026-12-01T21:56:15+00:00",
+      "published_at": "",
+      "updated_at": ""
     }
   }
 }
