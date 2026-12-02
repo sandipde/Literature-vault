@@ -14483,6 +14483,19 @@
       "last_requested_at": "2026-12-02T00:14:22+00:00",
       "published_at": "",
       "updated_at": "2026-01-14T00:24:22Z"
+    },
+    "https://pubs.acs.org/cmatex/article/36/8/3490/156078/Artificial-Intelligence-Driving-Materials": {
+      "type": "web",
+      "canonical_url": "https://pubs.acs.org/cmatex/article/36/8/3490/156078/Artificial-Intelligence-Driving-Materials",
+      "original_url": "https://pubs.acs.org/cmatex/article/36/8/3490/156078/Artificial-Intelligence-Driving-Materials",
+      "title": "Artificial Intelligence Driving Materials Discovery? Perspective on the Article: Scaling Deep Learning for Materials Discovery",
+      "notes": [
+        "notes/234_Artificial_Intelligence_Driving_Materials_Discover.md"
+      ],
+      "added_at": "2026-12-02T11:42:24+00:00",
+      "last_requested_at": "2026-12-02T11:42:24+00:00",
+      "published_at": "2024-04-23",
+      "updated_at": ""
     }
   }
 }
