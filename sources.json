@@ -14496,6 +14496,227 @@
       "last_requested_at": "2026-12-02T11:42:24+00:00",
       "published_at": "2024-04-23",
       "updated_at": ""
+    },
+    "https://doi.org/10.68159/z337819266": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.68159/z337819266",
+      "original_url": "https://doi.org/10.68159/z337819266",
+      "title": "Machine-Learned Interatomic Potentials under Reactive Conditions and Far from Equilibrium with Implications for Reliable Multiscale Materials Simulation",
+      "notes": [
+        "notes/crossref_Machine-Learned_Interatomic_Potentials_under__01e0c485f3.md"
+      ],
+      "added_at": "2026-12-02T14:16:38+00:00",
+      "last_requested_at": "2026-12-02T14:16:38+00:00",
+      "published_at": "2026",
+      "updated_at": ""
+    },
+    "https://doi.org/10.26434/chemrxiv.15004133/v2": {
+      "type": "chemrxiv",
+      "canonical_url": "https://doi.org/10.26434/chemrxiv.15004133/v2",
+      "original_url": "https://doi.org/10.26434/chemrxiv.15004133/v2",
+      "title": "Machine Learning Interatomic Potentials for Modeling Pharmaceutical Adsorption in Cation-Exchanged Zeolites: Benchmarks and Applications",
+      "notes": [
+        "notes/crossref_Machine_Learning_Interatomic_Potentials_for_M_0512f83803.md"
+      ],
+      "added_at": "2026-12-02T14:16:38+00:00",
+      "last_requested_at": "2026-12-02T14:16:38+00:00",
+      "published_at": "2026-12-01",
+      "updated_at": ""
+    },
+    "https://doi.org/10.26434/chemrxiv.15004169/v3": {
+      "type": "chemrxiv",
+      "canonical_url": "https://doi.org/10.26434/chemrxiv.15004169/v3",
+      "original_url": "https://doi.org/10.26434/chemrxiv.15004169/v3",
+      "title": "Fast training of bespoke Open Force Field valence parameters using machine learning interatomic potentials",
+      "notes": [
+        "notes/crossref_Fast_training_of_bespoke_Open_Force_Field_val_7f8eb75c28.md"
+      ],
+      "added_at": "2026-12-02T14:16:38+00:00",
+      "last_requested_at": "2026-12-02T14:16:38+00:00",
+      "published_at": "2026-12-01",
+      "updated_at": ""
+    },
+    "https://doi.org/10.26434/chemrxiv.15012995/v2": {
+      "type": "chemrxiv",
+      "canonical_url": "https://doi.org/10.26434/chemrxiv.15012995/v2",
+      "original_url": "https://doi.org/10.26434/chemrxiv.15012995/v2",
+      "title": "CIS-MACE: An Excited-State Machine-Learning Potential with an Explicit Electronic-State Representation",
+      "notes": [
+        "notes/crossref_CIS-MACE_An_Excited-State_Machine-Learning_Po_361492a329.md"
+      ],
+      "added_at": "2026-12-02T14:16:38+00:00",
+      "last_requested_at": "2026-12-02T14:16:38+00:00",
+      "published_at": "2026-12-01",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1016/j.compgeo.2026.108914": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1016/j.compgeo.2026.108914",
+      "original_url": "https://doi.org/10.1016/j.compgeo.2026.108914",
+      "title": "EGNN–DEM: An approach combining equivariant graph neural network (EGNN) with DEM for particle breakage simulation",
+      "notes": [
+        "notes/crossref_EGNN_DEM_An_approach_combining_equivariant_gr_c4fd05b13d.md"
+      ],
+      "added_at": "2026-12-02T14:16:38+00:00",
+      "last_requested_at": "2026-12-02T14:16:38+00:00",
+      "published_at": "2027-04",
+      "updated_at": ""
+    },
+    "https://doi.org/10.2139/ssrn.7734942": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.2139/ssrn.7734942",
+      "original_url": "https://doi.org/10.2139/ssrn.7734942",
+      "title": "Amortized Inference for Correlated Discrete Choice Models via Equivariant Neural Networks",
+      "notes": [
+        "notes/crossref_Amortized_Inference_for_Correlated_Discrete_C_d25d86a643.md"
+      ],
+      "added_at": "2026-12-02T14:16:38+00:00",
+      "last_requested_at": "2026-12-02T14:16:38+00:00",
+      "published_at": "2026-12-01",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1002/adfm.80037": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1002/adfm.80037",
+      "original_url": "https://doi.org/10.1002/adfm.80037",
+      "title": "Beyond the Optimal Distance: Decoupling the Slope and Intercept of Potential‐Dependent Kinetics in Dual‐Atom Catalysts",
+      "notes": [
+        "notes/crossref_Beyond_the_Optimal_Distance_Decoupling_the_Sl_a73eb690f2.md"
+      ],
+      "added_at": "2026-12-02T14:16:38+00:00",
+      "last_requested_at": "2026-12-02T14:16:38+00:00",
+      "published_at": "2026-12-02",
+      "updated_at": ""
+    },
+    "https://doi.org/10.21105/joss.11110": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.21105/joss.11110",
+      "original_url": "https://doi.org/10.21105/joss.11110",
+      "title": "mcpy: Canonical &amp; Grand Canonical Monte Carlo for atomistic systems with machine-learning potentials",
+      "notes": [
+        "notes/crossref_mcpy_Canonical_amp_Grand_Canonical_Monte_Carl_ba045ccfa8.md"
+      ],
+      "added_at": "2026-12-02T14:16:38+00:00",
+      "last_requested_at": "2026-12-02T14:16:38+00:00",
+      "published_at": "2026-12-02",
+      "updated_at": ""
+    },
+    "https://doi.org/10.68159/q869390209": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.68159/q869390209",
+      "original_url": "https://doi.org/10.68159/q869390209",
+      "title": "Preserving Physical Meaning across Atomistic, Microstructural, and Continuum Representations in Machine-Learning-Assisted Materials Engineering",
+      "notes": [
+        "notes/crossref_Preserving_Physical_Meaning_across_Atomistic__230826def1.md"
+      ],
+      "added_at": "2026-12-02T14:16:38+00:00",
+      "last_requested_at": "2026-12-02T14:16:38+00:00",
+      "published_at": "2026",
+      "updated_at": ""
+    },
+    "https://doi.org/10.26434/chemrxiv.15013103/v1": {
+      "type": "chemrxiv",
+      "canonical_url": "https://doi.org/10.26434/chemrxiv.15013103/v1",
+      "original_url": "https://doi.org/10.26434/chemrxiv.15013103/v1",
+      "title": "MENA-LAM: Minimal Edge Node Centric Architecture for Fast, Compact, Multi-LoT Atomistic Models",
+      "notes": [
+        "notes/chemrxiv_MENA-LAM_Minimal_Edge_Node_Centric_Architectu_adbbc2ae37.md"
+      ],
+      "added_at": "2026-12-02T14:16:38+00:00",
+      "last_requested_at": "2026-12-02T14:16:38+00:00",
+      "published_at": "2026-12-01",
+      "updated_at": ""
+    },
+    "https://gitlab.com/jdzla/gpr_calculator": {
+      "type": "gitlab",
+      "canonical_url": "https://gitlab.com/jdzla/gpr_calculator",
+      "original_url": "https://gitlab.com/jdzla/GPR_calculator",
+      "title": "jdzla/GPR_calculator",
+      "notes": [
+        "notes/gitlab_jdzla_GPR_calculator_4308d8ec62.md"
+      ],
+      "added_at": "2026-12-02T14:16:38+00:00",
+      "last_requested_at": "2026-12-02T14:16:38+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-02T10:04:04.648Z"
+    },
+    "https://huggingface.co/onescience-group/mace": {
+      "type": "huggingface_model",
+      "canonical_url": "https://huggingface.co/onescience-group/mace",
+      "original_url": "https://huggingface.co/OneScience-Group/MACE",
+      "title": "OneScience-Group/MACE",
+      "notes": [
+        "notes/huggingface_model_OneScience-Group_MACE_921ef6112f.md"
+      ],
+      "added_at": "2026-12-02T14:16:38+00:00",
+      "last_requested_at": "2026-12-02T14:16:38+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-02T07:44:21.000Z"
+    },
+    "https://huggingface.co/onescience-group/nequip": {
+      "type": "huggingface_model",
+      "canonical_url": "https://huggingface.co/onescience-group/nequip",
+      "original_url": "https://huggingface.co/OneScience-Group/NequIP",
+      "title": "OneScience-Group/NequIP",
+      "notes": [
+        "notes/huggingface_model_OneScience-Group_NequIP_dc43c76b5a.md"
+      ],
+      "added_at": "2026-12-02T14:16:38+00:00",
+      "last_requested_at": "2026-12-02T14:16:38+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-02T07:50:48.000Z"
+    },
+    "https://huggingface.co/materialyze/chgnet-pes-matpes-r2scan-2025.2.10": {
+      "type": "huggingface_model",
+      "canonical_url": "https://huggingface.co/materialyze/chgnet-pes-matpes-r2scan-2025.2.10",
+      "original_url": "https://huggingface.co/materialyze/CHGNet-PES-MatPES-r2SCAN-2025.2.10",
+      "title": "materialyze/CHGNet-PES-MatPES-r2SCAN-2025.2.10",
+      "notes": [
+        "notes/huggingface_model_materialyze_CHGNet-PES-MatPES-r2SCAN-2025_2_1_e15eeba798.md"
+      ],
+      "added_at": "2026-12-02T14:16:38+00:00",
+      "last_requested_at": "2026-12-02T14:16:38+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-01T13:08:45.000Z"
+    },
+    "https://huggingface.co/materialyze/m3gnet-eform-mp-2019.4.1": {
+      "type": "huggingface_model",
+      "canonical_url": "https://huggingface.co/materialyze/m3gnet-eform-mp-2019.4.1",
+      "original_url": "https://huggingface.co/materialyze/M3GNet-Eform-MP-2019.4.1",
+      "title": "materialyze/M3GNet-Eform-MP-2019.4.1",
+      "notes": [
+        "notes/huggingface_model_materialyze_M3GNet-Eform-MP-2019_4_1_8062c21182.md"
+      ],
+      "added_at": "2026-12-02T14:16:38+00:00",
+      "last_requested_at": "2026-12-02T14:16:38+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-01T13:08:46.000Z"
+    },
+    "https://huggingface.co/onescience-group/mattersim": {
+      "type": "huggingface_model",
+      "canonical_url": "https://huggingface.co/onescience-group/mattersim",
+      "original_url": "https://huggingface.co/OneScience-Group/MatterSim",
+      "title": "OneScience-Group/MatterSim",
+      "notes": [
+        "notes/huggingface_model_OneScience-Group_MatterSim_2c35495467.md"
+      ],
+      "added_at": "2026-12-02T14:16:38+00:00",
+      "last_requested_at": "2026-12-02T14:16:38+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-02T07:50:15.000Z"
+    },
+    "https://huggingface.co/spaces/hlzl/equivariant-convnext-c4": {
+      "type": "huggingface_space",
+      "canonical_url": "https://huggingface.co/spaces/hlzl/equivariant-convnext-c4",
+      "original_url": "https://huggingface.co/spaces/hlzl/equivariant-convnext-c4",
+      "title": "hlzl/equivariant-convnext-c4",
+      "notes": [
+        "notes/huggingface_space_hlzl_equivariant-convnext-c4_75675d82d6.md"
+      ],
+      "added_at": "2026-12-02T14:16:38+00:00",
+      "last_requested_at": "2026-12-02T14:16:38+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-02T14:04:49.000Z"
     }
   }
 }
