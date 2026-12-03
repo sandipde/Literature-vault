@@ -14769,6 +14769,19 @@
       "last_requested_at": "2026-12-03T18:30:16+00:00",
       "published_at": "",
       "updated_at": ""
+    },
+    "https://arxiv.org/abs/2608.27533": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2608.27533",
+      "original_url": "https://arxiv.org/pdf/2608.27533",
+      "title": "Ab initio Modeling of MoS2/Oxide Device Interfaces with Machine Learned Electronic Structures",
+      "notes": [
+        "notes/239_Ab_initio_Modeling_of_MoS2_Oxide_Device_Interfaces.md"
+      ],
+      "added_at": "2026-12-03T18:36:56+00:00",
+      "last_requested_at": "2026-12-03T18:36:56+00:00",
+      "published_at": "2026-08-27",
+      "updated_at": "2026-08-27T15:33:39Z"
     }
   }
 }
