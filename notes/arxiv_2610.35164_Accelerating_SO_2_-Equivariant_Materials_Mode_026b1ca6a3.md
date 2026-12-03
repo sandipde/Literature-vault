@@ -2,7 +2,10 @@
 enriched_on: '2026-10-28'
 enrichment_method: llm-captured-metadata
 enrichment_category: ML interatomic potentials
-enrichment_tags: [equivariant-models, low-precision, gpu-acceleration]
+enrichment_tags:
+- equivariant-models
+- low-precision
+- gpu-acceleration
 title: Accelerating SO(2)-Equivariant Materials Models through Low-Precision Emulation
 type: arxiv
 source: https://arxiv.org/abs/2610.35164
@@ -10,7 +13,7 @@ canonical_url: https://arxiv.org/abs/2610.35164
 captured_by: auto-scanner
 date: '2026-10-27'
 captured_at: '2026-10-27T10:10:23+00:00'
-last_requested: '2026-10-27T10:10:23+00:00'
+last_requested: '2026-12-03T18:37:06+00:00'
 issue: scan:mlip-development-arxiv
 status: to-read
 authors:
