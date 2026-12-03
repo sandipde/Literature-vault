@@ -14756,6 +14756,19 @@
       "last_requested_at": "2026-12-03T18:08:20+00:00",
       "published_at": "2026-09-10",
       "updated_at": ""
+    },
+    "https://github.com/materialdigital/glasdigital-ontology": {
+      "type": "github",
+      "canonical_url": "https://github.com/materialdigital/glasdigital-ontology",
+      "original_url": "https://github.com/materialdigital/glasdigital-ontology",
+      "title": "GitHub - materialdigital/glasdigital-ontology: Repository for the \"Glass Ontology\" developed in 'GlasDigital' and 'GlasAgent' projects. · GitHub",
+      "notes": [
+        "notes/238_GitHub_-_materialdigital_glasdigital-ontology_Repo.md"
+      ],
+      "added_at": "2026-12-03T18:30:16+00:00",
+      "last_requested_at": "2026-12-03T18:30:16+00:00",
+      "published_at": "",
+      "updated_at": ""
     }
   }
 }
