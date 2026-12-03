@@ -14821,6 +14821,19 @@
       "last_requested_at": "2026-12-03T20:16:55+00:00",
       "published_at": "",
       "updated_at": "2026-12-03T14:11:42Z"
+    },
+    "https://arxiv.org/abs/2611.36367": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2611.36367",
+      "original_url": "https://arxiv.org/abs/2611.36367v1",
+      "title": "Agentic Inference of Adsorbate Configurations on Catalyst Surfaces from Vibrational Spectra",
+      "notes": [
+        "notes/244_Agentic_Inference_of_Adsorbate_Configurations_on_C.md"
+      ],
+      "added_at": "2026-12-03T20:20:06+00:00",
+      "last_requested_at": "2026-12-03T20:20:06+00:00",
+      "published_at": "2026-11-26",
+      "updated_at": "2026-11-26T16:41:42Z"
     }
   }
 }
