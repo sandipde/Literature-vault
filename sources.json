@@ -14847,6 +14847,19 @@
       "last_requested_at": "2026-12-03T20:26:48+00:00",
       "published_at": "",
       "updated_at": "2026-12-03T17:47:01Z"
+    },
+    "https://github.com/tidymodels/mlfeatures": {
+      "type": "github",
+      "canonical_url": "https://github.com/tidymodels/mlfeatures",
+      "original_url": "https://github.com/tidymodels/mlfeatures",
+      "title": "tidymodels/mlfeatures",
+      "notes": [
+        "notes/246_tidymodels_mlfeatures.md"
+      ],
+      "added_at": "2026-12-03T21:49:11+00:00",
+      "last_requested_at": "2026-12-03T21:49:11+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-03T18:34:40Z"
     }
   }
 }
