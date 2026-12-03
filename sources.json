@@ -14795,6 +14795,19 @@
       "last_requested_at": "2026-12-03T18:37:46+00:00",
       "published_at": "2026-06-27",
       "updated_at": "2026-06-27T13:34:52Z"
+    },
+    "https://github.com/spotify/portal-ai-plugins": {
+      "type": "github",
+      "canonical_url": "https://github.com/spotify/portal-ai-plugins",
+      "original_url": "https://github.com/spotify/portal-ai-plugins/",
+      "title": "spotify/portal-ai-plugins",
+      "notes": [
+        "notes/242_spotify_portal-ai-plugins.md"
+      ],
+      "added_at": "2026-12-03T20:03:36+00:00",
+      "last_requested_at": "2026-12-03T20:03:36+00:00",
+      "published_at": "",
+      "updated_at": "2026-10-23T07:08:57Z"
     }
   }
 }
