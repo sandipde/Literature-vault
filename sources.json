@@ -14743,6 +14743,19 @@
       "last_requested_at": "2026-12-03T18:02:07+00:00",
       "published_at": "2026-12-02",
       "updated_at": "2026-12-02T18:26:12Z"
+    },
+    "https://nature.com/articles/s44359-026-00203-z?error=cookies_not_supported&code=c3395116-115e-48e6-a42b-fb2af084e8b3": {
+      "type": "web",
+      "canonical_url": "https://nature.com/articles/s44359-026-00203-z?error=cookies_not_supported&code=c3395116-115e-48e6-a42b-fb2af084e8b3",
+      "original_url": "https://www.nature.com/articles/s44359-026-00203-z?error=cookies_not_supported&code=c3395116-115e-48e6-a42b-fb2af084e8b3",
+      "title": "Lessons from lithium-ion battery development and commercialization",
+      "notes": [
+        "notes/237_Lessons_from_lithium-ion_battery_development_and_c.md"
+      ],
+      "added_at": "2026-12-03T18:08:20+00:00",
+      "last_requested_at": "2026-12-03T18:08:20+00:00",
+      "published_at": "2026-09-10",
+      "updated_at": ""
     }
   }
 }
