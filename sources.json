@@ -14834,6 +14834,19 @@
       "last_requested_at": "2026-12-03T20:20:06+00:00",
       "published_at": "2026-11-26",
       "updated_at": "2026-11-26T16:41:42Z"
+    },
+    "https://github.com/magnitudedev/magnitude": {
+      "type": "github",
+      "canonical_url": "https://github.com/magnitudedev/magnitude",
+      "original_url": "https://github.com/magnitudedev/magnitude",
+      "title": "magnitudedev/magnitude",
+      "notes": [
+        "notes/245_magnitudedev_magnitude.md"
+      ],
+      "added_at": "2026-12-03T20:26:48+00:00",
+      "last_requested_at": "2026-12-03T20:26:48+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-03T17:47:01Z"
     }
   }
 }
