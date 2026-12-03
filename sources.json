@@ -14782,6 +14782,19 @@
       "last_requested_at": "2026-12-03T18:36:56+00:00",
       "published_at": "2026-08-27",
       "updated_at": "2026-08-27T15:33:39Z"
+    },
+    "https://arxiv.org/abs/2606.28911": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2606.28911",
+      "original_url": "https://arxiv.org/pdf/2606.28911",
+      "title": "MALOQ: Massively Accelerated Learning of Operators for Quantum Transport",
+      "notes": [
+        "notes/241_MALOQ_Massively_Accelerated_Learning_of_Operators_.md"
+      ],
+      "added_at": "2026-12-03T18:37:46+00:00",
+      "last_requested_at": "2026-12-03T18:37:46+00:00",
+      "published_at": "2026-06-27",
+      "updated_at": "2026-06-27T13:34:52Z"
     }
   }
 }
