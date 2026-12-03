@@ -14730,6 +14730,19 @@
       "last_requested_at": "2026-12-03T08:53:11+00:00",
       "published_at": "",
       "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.04288": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.04288",
+      "original_url": "https://arxiv.org/abs/2612.04288v1",
+      "title": "PENNe: Enabling Quantum-Mechanical Accuracy at Biomolecular Scale",
+      "notes": [
+        "notes/236_PENNe_Enabling_Quantum-Mechanical_Accuracy_at_Biom.md"
+      ],
+      "added_at": "2026-12-03T18:02:07+00:00",
+      "last_requested_at": "2026-12-03T18:02:07+00:00",
+      "published_at": "2026-12-02",
+      "updated_at": "2026-12-02T18:26:12Z"
     }
   }
 }
