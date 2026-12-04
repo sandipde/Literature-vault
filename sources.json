@@ -15341,6 +15341,19 @@
       "last_requested_at": "2026-12-04T22:25:43+00:00",
       "published_at": "",
       "updated_at": "2026-12-04T16:31:41Z"
+    },
+    "https://arxiv.org/abs/2604.18805": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2604.18805",
+      "original_url": "https://arxiv.org/abs/2604.18805v1",
+      "title": "AI scientists produce results without reasoning scientifically",
+      "notes": [
+        "notes/249_AI_scientists_produce_results_without_reasoning_sc.md"
+      ],
+      "added_at": "2026-12-04T22:36:38+00:00",
+      "last_requested_at": "2026-12-04T22:36:38+00:00",
+      "published_at": "2026-04-20",
+      "updated_at": "2026-04-20T20:23:42Z"
     }
   }
 }
