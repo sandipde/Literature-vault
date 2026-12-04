@@ -15354,6 +15354,32 @@
       "last_requested_at": "2026-12-04T22:36:38+00:00",
       "published_at": "2026-04-20",
       "updated_at": "2026-04-20T20:23:42Z"
+    },
+    "https://doi.org/10.1021/acs.jctc.6c01914": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1021/acs.jctc.6c01914",
+      "original_url": "https://doi.org/10.1021/acs.jctc.6c01914",
+      "title": "Conservation-Resolved Error Decomposition: A Benchmark Axis for Electronic-Structure Methods and Machine-Learned Interatomic Potentials",
+      "notes": [
+        "notes/crossref_Conservation-Resolved_Error_Decomposition_A_B_918ac6fa4d.md"
+      ],
+      "added_at": "2026-12-04T23:37:45+00:00",
+      "last_requested_at": "2026-12-04T23:37:45+00:00",
+      "published_at": "2026-12-04",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1016/j.commatsci.2026.115309": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1016/j.commatsci.2026.115309",
+      "original_url": "https://doi.org/10.1016/j.commatsci.2026.115309",
+      "title": "Atomistic insights into the mechanical behavior and local structural evolution of AlNbTiVZr refractory high-entropy alloy via a deep learning potential",
+      "notes": [
+        "notes/crossref_Atomistic_insights_into_the_mechanical_behavi_744ad310b2.md"
+      ],
+      "added_at": "2026-12-04T23:37:45+00:00",
+      "last_requested_at": "2026-12-04T23:37:45+00:00",
+      "published_at": "2027-01",
+      "updated_at": ""
     }
   }
 }
