@@ -15328,6 +15328,19 @@
       "last_requested_at": "2026-12-04T22:23:17+00:00",
       "published_at": "",
       "updated_at": "2026-12-02T20:22:24Z"
+    },
+    "https://github.com/am3grouphub/erstream": {
+      "type": "github",
+      "canonical_url": "https://github.com/am3grouphub/erstream",
+      "original_url": "https://github.com/AM3GroupHub/ERStream",
+      "title": "AM3GroupHub/ERStream",
+      "notes": [
+        "notes/248_AM3GroupHub_ERStream.md"
+      ],
+      "added_at": "2026-12-04T22:25:43+00:00",
+      "last_requested_at": "2026-12-04T22:25:43+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-04T16:31:41Z"
     }
   }
 }
