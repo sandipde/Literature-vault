@@ -15315,6 +15315,19 @@
       "last_requested_at": "2026-12-04T13:58:32+00:00",
       "published_at": "",
       "updated_at": "2026-12-04T06:37:01.000Z"
+    },
+    "https://github.com/flex-pse/flex-pse": {
+      "type": "github",
+      "canonical_url": "https://github.com/flex-pse/flex-pse",
+      "original_url": "https://github.com/flex-pse/flex-pse",
+      "title": "flex-pse/flex-pse",
+      "notes": [
+        "notes/247_flex-pse_flex-pse.md"
+      ],
+      "added_at": "2026-12-04T22:23:17+00:00",
+      "last_requested_at": "2026-12-04T22:23:17+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-02T20:22:24Z"
     }
   }
 }
