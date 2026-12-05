@@ -15380,6 +15380,19 @@
       "last_requested_at": "2026-12-04T23:37:45+00:00",
       "published_at": "2027-01",
       "updated_at": ""
+    },
+    "https://quarto.org": {
+      "type": "web",
+      "canonical_url": "https://quarto.org",
+      "original_url": "https://quarto.org/",
+      "title": "Quarto",
+      "notes": [
+        "notes/250_Quarto.md"
+      ],
+      "added_at": "2026-12-05T10:59:48+00:00",
+      "last_requested_at": "2026-12-05T10:59:48+00:00",
+      "published_at": "",
+      "updated_at": ""
     }
   }
 }
