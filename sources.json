@@ -15393,6 +15393,19 @@
       "last_requested_at": "2026-12-05T10:59:48+00:00",
       "published_at": "",
       "updated_at": ""
+    },
+    "https://github.com/typst/typst": {
+      "type": "github",
+      "canonical_url": "https://github.com/typst/typst",
+      "original_url": "https://github.com/typst/typst",
+      "title": "typst/typst",
+      "notes": [
+        "notes/251_typst_typst.md"
+      ],
+      "added_at": "2026-12-05T11:00:43+00:00",
+      "last_requested_at": "2026-12-05T11:00:43+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-03T14:56:17Z"
     }
   }
 }
