@@ -15432,6 +15432,19 @@
       "last_requested_at": "2026-12-05T20:34:02+00:00",
       "published_at": "",
       "updated_at": "2026-12-05T19:52:08Z"
+    },
+    "https://youtube.com/shorts/VIwfSuIwTPg?is=7N97RKujuZxHZ2rS": {
+      "type": "web",
+      "canonical_url": "https://youtube.com/shorts/VIwfSuIwTPg?is=7N97RKujuZxHZ2rS",
+      "original_url": "https://youtube.com/shorts/VIwfSuIwTPg?is=7N97RKujuZxHZ2rS",
+      "title": "10 GitHub Repos That Let Claude Code Edit Your Videos",
+      "notes": [
+        "notes/253_10_GitHub_Repos_That_Let_Claude_Code_Edit_Your_Vid.md"
+      ],
+      "added_at": "2026-12-06T10:12:21+00:00",
+      "last_requested_at": "2026-12-06T10:12:21+00:00",
+      "published_at": "",
+      "updated_at": ""
     }
   }
 }
