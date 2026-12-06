@@ -15471,6 +15471,19 @@
       "last_requested_at": "2026-12-06T15:02:58+00:00",
       "published_at": "",
       "updated_at": "2026-12-06T09:24:41Z"
+    },
+    "https://agents365-ai.github.io/drawio-skill": {
+      "type": "web",
+      "canonical_url": "https://agents365-ai.github.io/drawio-skill",
+      "original_url": "https://agents365-ai.github.io/drawio-skill/",
+      "title": "drawio-skill — From Text to Professional Diagrams",
+      "notes": [
+        "notes/257_drawio-skill_From_Text_to_Professional_Diagrams.md"
+      ],
+      "added_at": "2026-12-06T15:03:20+00:00",
+      "last_requested_at": "2026-12-06T15:03:20+00:00",
+      "published_at": "",
+      "updated_at": ""
     }
   }
 }
