@@ -15497,6 +15497,19 @@
       "last_requested_at": "2026-12-06T15:06:09+00:00",
       "published_at": "",
       "updated_at": "2026-11-21T03:48:01Z"
+    },
+    "https://github.com/polymathicai/ai-mindmeld": {
+      "type": "github",
+      "canonical_url": "https://github.com/polymathicai/ai-mindmeld",
+      "original_url": "https://github.com/PolymathicAI/AI-Mindmeld",
+      "title": "PolymathicAI/AI-Mindmeld",
+      "notes": [
+        "notes/259_PolymathicAI_AI-Mindmeld.md"
+      ],
+      "added_at": "2026-12-06T15:10:07+00:00",
+      "last_requested_at": "2026-12-06T15:10:07+00:00",
+      "published_at": "",
+      "updated_at": "2026-10-24T20:40:13Z"
     }
   }
 }
