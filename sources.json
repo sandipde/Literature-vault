@@ -15445,6 +15445,19 @@
       "last_requested_at": "2026-12-06T10:12:21+00:00",
       "published_at": "",
       "updated_at": ""
+    },
+    "https://github.com/tt-a1i/archify": {
+      "type": "github",
+      "canonical_url": "https://github.com/tt-a1i/archify",
+      "original_url": "https://github.com/tt-a1i/archify",
+      "title": "GitHub - tt-a1i/archify: Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more. · GitHub",
+      "notes": [
+        "notes/255_GitHub_-_tt-a1i_archify_Turn_any_idea_plan_or_code.md"
+      ],
+      "added_at": "2026-12-06T15:00:14+00:00",
+      "last_requested_at": "2026-12-06T15:00:14+00:00",
+      "published_at": "",
+      "updated_at": ""
     }
   }
 }
