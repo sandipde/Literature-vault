@@ -15484,6 +15484,19 @@
       "last_requested_at": "2026-12-06T15:03:20+00:00",
       "published_at": "",
       "updated_at": ""
+    },
+    "https://github.com/sybil-solutions/skill-distill": {
+      "type": "github",
+      "canonical_url": "https://github.com/sybil-solutions/skill-distill",
+      "original_url": "https://github.com/sybil-solutions/skill-distill",
+      "title": "sybil-solutions/skill-distill",
+      "notes": [
+        "notes/258_sybil-solutions_skill-distill.md"
+      ],
+      "added_at": "2026-12-06T15:06:09+00:00",
+      "last_requested_at": "2026-12-06T15:06:09+00:00",
+      "published_at": "",
+      "updated_at": "2026-11-21T03:48:01Z"
     }
   }
 }
