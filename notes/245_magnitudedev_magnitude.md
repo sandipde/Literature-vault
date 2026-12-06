@@ -6,7 +6,7 @@ canonical_url: https://github.com/magnitudedev/magnitude
 captured_by: sandipde
 date: '2026-12-03'
 captured_at: '2026-12-03T20:26:48+00:00'
-last_requested: '2026-12-03T20:26:48+00:00'
+last_requested: '2026-12-06T13:09:42+00:00'
 issue: '245'
 status: to-read
 authors: []
