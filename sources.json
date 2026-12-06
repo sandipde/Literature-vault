@@ -15458,6 +15458,19 @@
       "last_requested_at": "2026-12-06T15:00:14+00:00",
       "published_at": "",
       "updated_at": ""
+    },
+    "https://github.com/mrlesk/groma.md": {
+      "type": "github",
+      "canonical_url": "https://github.com/mrlesk/groma.md",
+      "original_url": "https://github.com/MrLesk/groma.md",
+      "title": "MrLesk/groma.md",
+      "notes": [
+        "notes/256_MrLesk_groma_md.md"
+      ],
+      "added_at": "2026-12-06T15:02:58+00:00",
+      "last_requested_at": "2026-12-06T15:02:58+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-06T09:24:41Z"
     }
   }
 }
