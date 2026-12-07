@@ -15523,6 +15523,71 @@
       "last_requested_at": "2026-12-06T15:13:59+00:00",
       "published_at": "",
       "updated_at": "2026-12-06T12:26:27Z"
+    },
+    "https://doi.org/10.1007/s44371-026-01127-0": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1007/s44371-026-01127-0",
+      "original_url": "https://doi.org/10.1007/s44371-026-01127-0",
+      "title": "A review of efficient strategies for reusing and adapting machine learned interatomic potentials across diverse applications and accuracy requirements",
+      "notes": [
+        "notes/crossref_A_review_of_efficient_strategies_for_reusing__5a306e14d2.md"
+      ],
+      "added_at": "2026-12-07T16:36:40+00:00",
+      "last_requested_at": "2026-12-07T16:36:40+00:00",
+      "published_at": "2026-12-07",
+      "updated_at": ""
+    },
+    "https://doi.org/10.26434/chemrxiv.15013442/v1": {
+      "type": "chemrxiv",
+      "canonical_url": "https://doi.org/10.26434/chemrxiv.15013442/v1",
+      "original_url": "https://doi.org/10.26434/chemrxiv.15013442/v1",
+      "title": "Benchmarking Universal Machine Learning Interatomic Potentials for Ion Transport and Lattice Response",
+      "notes": [
+        "notes/crossref_Benchmarking_Universal_Machine_Learning_Inter_01699f3207.md"
+      ],
+      "added_at": "2026-12-07T16:36:40+00:00",
+      "last_requested_at": "2026-12-07T16:36:40+00:00",
+      "published_at": "2026-12-07",
+      "updated_at": ""
+    },
+    "https://doi.org/10.26434/chemrxiv.15013453/v1": {
+      "type": "chemrxiv",
+      "canonical_url": "https://doi.org/10.26434/chemrxiv.15013453/v1",
+      "original_url": "https://doi.org/10.26434/chemrxiv.15013453/v1",
+      "title": "Decoupling Solute Alignment from Internal Sampling: Relative Solvation Free Energies with Empirical and Machine-Learned Potentials",
+      "notes": [
+        "notes/crossref_Decoupling_Solute_Alignment_from_Internal_Sam_f71657d30d.md"
+      ],
+      "added_at": "2026-12-07T16:36:40+00:00",
+      "last_requested_at": "2026-12-07T16:36:40+00:00",
+      "published_at": "2026-12-07",
+      "updated_at": ""
+    },
+    "https://doi.org/10.26434/chemrxiv.15002375/v2": {
+      "type": "chemrxiv",
+      "canonical_url": "https://doi.org/10.26434/chemrxiv.15002375/v2",
+      "original_url": "https://doi.org/10.26434/chemrxiv.15002375/v2",
+      "title": "Effect of Solvent Environment and Surface Oxidation on Asphaltene Adsorption at Graphene Oxide Interfaces",
+      "notes": [
+        "notes/chemrxiv_Effect_of_Solvent_Environment_and_Surface_Oxi_d8639ee360.md"
+      ],
+      "added_at": "2026-12-07T16:36:40+00:00",
+      "last_requested_at": "2026-12-07T16:36:40+00:00",
+      "published_at": "2026-12-07",
+      "updated_at": ""
+    },
+    "https://huggingface.co/at1uri/clifford-multivector-equivariant-engine": {
+      "type": "huggingface_model",
+      "canonical_url": "https://huggingface.co/at1uri/clifford-multivector-equivariant-engine",
+      "original_url": "https://huggingface.co/At1uri/clifford-multivector-equivariant-engine",
+      "title": "At1uri/clifford-multivector-equivariant-engine",
+      "notes": [
+        "notes/huggingface_model_At1uri_clifford-multivector-equivariant-engin_5cd3eaf0e3.md"
+      ],
+      "added_at": "2026-12-07T16:36:40+00:00",
+      "last_requested_at": "2026-12-07T16:36:40+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-07T06:12:50.000Z"
     }
   }
 }
