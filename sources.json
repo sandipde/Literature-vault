@@ -15588,6 +15588,97 @@
       "last_requested_at": "2026-12-07T16:36:40+00:00",
       "published_at": "",
       "updated_at": "2026-12-07T06:12:50.000Z"
+    },
+    "https://arxiv.org/abs/2612.10273": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.10273",
+      "original_url": "https://arxiv.org/abs/2612.10273",
+      "title": "Raman-Active Modes and Doping Effects in Boron Nitride Nanotubes",
+      "notes": [
+        "notes/arxiv_2612.10273_Raman-Active_Modes_and_Doping_Effects_in_Boro_1d7a2cc412.md"
+      ],
+      "added_at": "2026-12-08T05:31:12+00:00",
+      "last_requested_at": "2026-12-08T05:31:12+00:00",
+      "published_at": "2026-12-07",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.09268": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.09268",
+      "original_url": "https://arxiv.org/abs/2612.09268",
+      "title": "Machine-Learned Molecular Dynamics Reveals Temperature-Dependent Solid Electrolyte Interphase Chemistry on Lithium Metal",
+      "notes": [
+        "notes/arxiv_2612.09268_Machine-Learned_Molecular_Dynamics_Reveals_Te_cf23d4f9b7.md"
+      ],
+      "added_at": "2026-12-08T05:31:12+00:00",
+      "last_requested_at": "2026-12-08T05:31:12+00:00",
+      "published_at": "2026-12-06",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.10342": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.10342",
+      "original_url": "https://arxiv.org/abs/2612.10342",
+      "title": "LLM personas reverse where human political disagreement is greatest",
+      "notes": [
+        "notes/arxiv_2612.10342_LLM_personas_reverse_where_human_political_di_78855bb7e2.md"
+      ],
+      "added_at": "2026-12-08T05:31:12+00:00",
+      "last_requested_at": "2026-12-08T05:31:12+00:00",
+      "published_at": "2026-12-07",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.10312": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.10312",
+      "original_url": "https://arxiv.org/abs/2612.10312",
+      "title": "Photon-induced ultrafast nonthermal modulation of ferroelectric order in BaTiO3",
+      "notes": [
+        "notes/arxiv_2612.10312_Photon-induced_ultrafast_nonthermal_modulatio_320f66e133.md"
+      ],
+      "added_at": "2026-12-08T05:31:12+00:00",
+      "last_requested_at": "2026-12-08T05:31:12+00:00",
+      "published_at": "2026-12-07",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.10184": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.10184",
+      "original_url": "https://arxiv.org/abs/2612.10184",
+      "title": "GraphToolBench: Benchmarking LLMs for Sequential Graph Comprehension and Conflict Identification in Tool Learning",
+      "notes": [
+        "notes/arxiv_2612.10184_GraphToolBench_Benchmarking_LLMs_for_Sequenti_3fa0c23202.md"
+      ],
+      "added_at": "2026-12-08T05:31:12+00:00",
+      "last_requested_at": "2026-12-08T05:31:12+00:00",
+      "published_at": "2026-12-07",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1016/j.electacta.2026.150555": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1016/j.electacta.2026.150555",
+      "original_url": "https://doi.org/10.1016/j.electacta.2026.150555",
+      "title": "Atomistic simulations of electrochemical systems with machine learning potentials",
+      "notes": [
+        "notes/crossref_Atomistic_simulations_of_electrochemical_syst_4f98214f82.md"
+      ],
+      "added_at": "2026-12-08T05:31:12+00:00",
+      "last_requested_at": "2026-12-08T05:31:12+00:00",
+      "published_at": "2026-12",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1021/acsami.6c17800": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1021/acsami.6c17800",
+      "original_url": "https://doi.org/10.1021/acsami.6c17800",
+      "title": "Lewis and Brønsted Acidity in Metal-Organic Frameworks − A Catalysis Perspective",
+      "notes": [
+        "notes/crossref_Lewis_and_Br_nsted_Acidity_in_Metal-Organic_F_1b3f91fd4d.md"
+      ],
+      "added_at": "2026-12-08T05:31:12+00:00",
+      "last_requested_at": "2026-12-08T05:31:12+00:00",
+      "published_at": "2026-12-08",
+      "updated_at": ""
     }
   }
 }
