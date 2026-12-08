@@ -15679,6 +15679,19 @@
       "last_requested_at": "2026-12-08T05:31:12+00:00",
       "published_at": "2026-12-08",
       "updated_at": ""
+    },
+    "https://github.com/lukaswittmann/moist": {
+      "type": "github",
+      "canonical_url": "https://github.com/lukaswittmann/moist",
+      "original_url": "https://github.com/lukaswittmann/moist",
+      "title": "lukaswittmann/moist",
+      "notes": [
+        "notes/261_lukaswittmann_moist.md"
+      ],
+      "added_at": "2026-12-08T10:52:40+00:00",
+      "last_requested_at": "2026-12-08T10:52:40+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-08T05:54:09Z"
     }
   }
 }
