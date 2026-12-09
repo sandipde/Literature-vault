@@ -15692,6 +15692,214 @@
       "last_requested_at": "2026-12-08T10:52:40+00:00",
       "published_at": "",
       "updated_at": "2026-12-08T05:54:09Z"
+    },
+    "https://arxiv.org/abs/2612.11308": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.11308",
+      "original_url": "https://arxiv.org/abs/2612.11308",
+      "title": "Configurational spread and machine-learning potential error in a defective calcium silicate hydrate",
+      "notes": [
+        "notes/arxiv_2612.11308_Configurational_spread_and_machine-learning_p_fbd99fbd75.md"
+      ],
+      "added_at": "2026-12-09T02:15:09+00:00",
+      "last_requested_at": "2026-12-09T02:15:09+00:00",
+      "published_at": "2026-12-07",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.10687": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.10687",
+      "original_url": "https://arxiv.org/abs/2612.10687",
+      "title": "Frozen foundation interatomic potentials enable fast and data-efficient electron density prediction",
+      "notes": [
+        "notes/arxiv_2612.10687_Frozen_foundation_interatomic_potentials_enab_2bda03789b.md"
+      ],
+      "added_at": "2026-12-09T02:15:09+00:00",
+      "last_requested_at": "2026-12-09T02:15:09+00:00",
+      "published_at": "2026-12-07",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.10576": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.10576",
+      "original_url": "https://arxiv.org/abs/2612.10576",
+      "title": "Ensemble-dependent interfacial capacitance of Pt(111) from fixed-charge atomistic simulations",
+      "notes": [
+        "notes/arxiv_2612.10576_Ensemble-dependent_interfacial_capacitance_of_735859c5b7.md"
+      ],
+      "added_at": "2026-12-09T02:15:09+00:00",
+      "last_requested_at": "2026-12-09T02:15:09+00:00",
+      "published_at": "2026-12-07",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.12070": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.12070",
+      "original_url": "https://arxiv.org/abs/2612.12070",
+      "title": "Probing Local Density Response of Quantum Hall Bulk and Edge States with Microwave Microscopy",
+      "notes": [
+        "notes/arxiv_2612.12070_Probing_Local_Density_Response_of_Quantum_Hal_a99c4fb484.md"
+      ],
+      "added_at": "2026-12-09T02:15:09+00:00",
+      "last_requested_at": "2026-12-09T02:15:09+00:00",
+      "published_at": "2026-12-07",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.11879": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.11879",
+      "original_url": "https://arxiv.org/abs/2612.11879",
+      "title": "Task Vector Reuse Along Pre-Training Trajectories: Predicting and Accelerating Post-Training Evaluation",
+      "notes": [
+        "notes/arxiv_2612.11879_Task_Vector_Reuse_Along_Pre-Training_Trajecto_38f722855a.md"
+      ],
+      "added_at": "2026-12-09T02:15:09+00:00",
+      "last_requested_at": "2026-12-09T02:15:09+00:00",
+      "published_at": "2026-12-07",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.11664": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.11664",
+      "original_url": "https://arxiv.org/abs/2612.11664",
+      "title": "PIC-VAE: A Physics-Informed Causal Variational Autoencoder for Real-Time Anomaly Detection",
+      "notes": [
+        "notes/arxiv_2612.11664_PIC-VAE_A_Physics-Informed_Causal_Variational_97c2e77bc1.md"
+      ],
+      "added_at": "2026-12-09T02:15:09+00:00",
+      "last_requested_at": "2026-12-09T02:15:09+00:00",
+      "published_at": "2026-12-07",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1039/d6ma01471b": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1039/d6ma01471b",
+      "original_url": "https://doi.org/10.1039/d6ma01471b",
+      "title": "A Machine-Learned Interatomic Potential Free-Energy Surface for the First Step of MIL-101(Cr) Secondary Building Unit Formation",
+      "notes": [
+        "notes/crossref_A_Machine-Learned_Interatomic_Potential_Free-_e15fad84aa.md"
+      ],
+      "added_at": "2026-12-09T02:15:09+00:00",
+      "last_requested_at": "2026-12-09T02:15:09+00:00",
+      "published_at": "2027",
+      "updated_at": ""
+    },
+    "https://doi.org/10.26434/chemrxiv.15013491/v1": {
+      "type": "chemrxiv",
+      "canonical_url": "https://doi.org/10.26434/chemrxiv.15013491/v1",
+      "original_url": "https://doi.org/10.26434/chemrxiv.15013491/v1",
+      "title": "<b> Equivariant Machine-Learned Interatomic Potential for the Mg <sup>2+</sup> –CO <sub>3</sub> <sup>2-</sup> –H <sub>2</sub> O System: CCSD(T)-Calibrated Dispersion Recovers Water Dynamics </b>",
+      "notes": [
+        "notes/crossref_b_Equivariant_Machine-Learned_Interatomic_Pot_7abbafef87.md"
+      ],
+      "added_at": "2026-12-09T02:15:09+00:00",
+      "last_requested_at": "2026-12-09T02:15:09+00:00",
+      "published_at": "2026-12-08",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1103/cvl5-pyk4": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1103/cvl5-pyk4",
+      "original_url": "https://doi.org/10.1103/cvl5-pyk4",
+      "title": "Machine-learned interatomic potential for sputtering of tungsten-boron surfaces",
+      "notes": [
+        "notes/crossref_Machine-learned_interatomic_potential_for_spu_b5694f9582.md"
+      ],
+      "added_at": "2026-12-09T02:15:09+00:00",
+      "last_requested_at": "2026-12-09T02:15:09+00:00",
+      "published_at": "2026-12-08",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1063/5.0361467": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1063/5.0361467",
+      "original_url": "https://doi.org/10.1063/5.0361467",
+      "title": "Data-efficient adaptation of machine-learned interatomic potentials for catalysis without fine-tuning",
+      "notes": [
+        "notes/crossref_Data-efficient_adaptation_of_machine-learned__ccb2b63607.md"
+      ],
+      "added_at": "2026-12-09T02:15:09+00:00",
+      "last_requested_at": "2026-12-09T02:15:09+00:00",
+      "published_at": "2026-12-14",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1016/j.commatsci.2026.115310": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1016/j.commatsci.2026.115310",
+      "original_url": "https://doi.org/10.1016/j.commatsci.2026.115310",
+      "title": "A system-specific MACE potential for magnesium with stacking-fault validation and a pyramidal-II 〈c+a〉 dislocation application",
+      "notes": [
+        "notes/crossref_A_system-specific_MACE_potential_for_magnesiu_0dc9b3383d.md"
+      ],
+      "added_at": "2026-12-09T02:15:09+00:00",
+      "last_requested_at": "2026-12-09T02:15:09+00:00",
+      "published_at": "2027-01",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1021/acs.jctc.6c01711.s001": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1021/acs.jctc.6c01711.s001",
+      "original_url": "https://doi.org/10.1021/acs.jctc.6c01711.s001",
+      "title": "MemBack: An Equivariant Graph Neural Network for Backmapping Lipid Membranes",
+      "notes": [
+        "notes/crossref_MemBack_An_Equivariant_Graph_Neural_Network_f_bd65b36d82.md"
+      ],
+      "added_at": "2026-12-09T02:15:09+00:00",
+      "last_requested_at": "2026-12-09T02:15:09+00:00",
+      "published_at": "2026-12-08",
+      "updated_at": ""
+    },
+    "https://doi.org/10.3390/nano16241613": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.3390/nano16241613",
+      "original_url": "https://doi.org/10.3390/nano16241613",
+      "title": "Surface Electrostatics and Charge Redistribution in Si/SiO2/MoS2 Heterostructures",
+      "notes": [
+        "notes/crossref_Surface_Electrostatics_and_Charge_Redistribut_e3ad8f806b.md"
+      ],
+      "added_at": "2026-12-09T02:15:09+00:00",
+      "last_requested_at": "2026-12-09T02:15:09+00:00",
+      "published_at": "2026-12-08",
+      "updated_at": ""
+    },
+    "https://gitlab.com/andyduff123/automated-potential-development": {
+      "type": "gitlab",
+      "canonical_url": "https://gitlab.com/andyduff123/automated-potential-development",
+      "original_url": "https://gitlab.com/AndyDuff123/automated-potential-development",
+      "title": "AndyDuff123/automated-potential-development",
+      "notes": [
+        "notes/gitlab_AndyDuff123_automated-potential-development_cd9ba216a3.md"
+      ],
+      "added_at": "2026-12-09T02:15:09+00:00",
+      "last_requested_at": "2026-12-09T02:15:09+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-08T14:36:14.233Z"
+    },
+    "https://huggingface.co/datasets/qertop/long-range-rnn-fig2b-repro": {
+      "type": "huggingface_dataset",
+      "canonical_url": "https://huggingface.co/datasets/qertop/long-range-rnn-fig2b-repro",
+      "original_url": "https://huggingface.co/datasets/qertop/long-range-rnn-fig2b-repro",
+      "title": "qertop/long-range-rnn-fig2b-repro",
+      "notes": [
+        "notes/huggingface_dataset_qertop_long-range-rnn-fig2b-repro_f5b94769b4.md"
+      ],
+      "added_at": "2026-12-09T02:15:09+00:00",
+      "last_requested_at": "2026-12-09T02:15:09+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-08T19:06:39.000Z"
+    },
+    "https://huggingface.co/spaces/qertop/long-range-rnn-fig2b-repro": {
+      "type": "huggingface_space",
+      "canonical_url": "https://huggingface.co/spaces/qertop/long-range-rnn-fig2b-repro",
+      "original_url": "https://huggingface.co/spaces/qertop/long-range-rnn-fig2b-repro",
+      "title": "qertop/long-range-rnn-fig2b-repro",
+      "notes": [
+        "notes/huggingface_space_qertop_long-range-rnn-fig2b-repro_67c0cfee16.md"
+      ],
+      "added_at": "2026-12-09T02:15:09+00:00",
+      "last_requested_at": "2026-12-09T02:15:09+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-08T19:10:29.000Z"
     }
   }
 }
