@@ -15900,6 +15900,201 @@
       "last_requested_at": "2026-12-09T02:15:09+00:00",
       "published_at": "",
       "updated_at": "2026-12-08T19:10:29.000Z"
+    },
+    "https://arxiv.org/abs/2612.13390": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.13390",
+      "original_url": "https://arxiv.org/abs/2612.13390",
+      "title": "Machine-Learning-Accelerated Crystal Structure Prediction of the Chalcohalide CuBiSeCl$_2$: Competing Phases and Optoelectronic Properties",
+      "notes": [
+        "notes/arxiv_2612.13390_Machine-Learning-Accelerated_Crystal_Structur_937cce9af2.md"
+      ],
+      "added_at": "2026-12-09T18:39:52+00:00",
+      "last_requested_at": "2026-12-09T18:39:52+00:00",
+      "published_at": "2026-12-08",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.12825": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.12825",
+      "original_url": "https://arxiv.org/abs/2612.12825",
+      "title": "GPTFF-metal: A machine learning interatomic potential for metals and alloys validated across multiple properties",
+      "notes": [
+        "notes/arxiv_2612.12825_GPTFF-metal_A_machine_learning_interatomic_po_0f8a960557.md"
+      ],
+      "added_at": "2026-12-09T18:39:52+00:00",
+      "last_requested_at": "2026-12-09T18:39:52+00:00",
+      "published_at": "2026-12-08",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.12892": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.12892",
+      "original_url": "https://arxiv.org/abs/2612.12892",
+      "title": "When short-range order decouples partial dislocations",
+      "notes": [
+        "notes/arxiv_2612.12892_When_short-range_order_decouples_partial_disl_ba119b1e96.md"
+      ],
+      "added_at": "2026-12-09T18:39:52+00:00",
+      "last_requested_at": "2026-12-09T18:39:52+00:00",
+      "published_at": "2026-12-08",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.12548": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.12548",
+      "original_url": "https://arxiv.org/abs/2612.12548",
+      "title": "Large-Scale Screening of Perovskite Compositional Space through Generative Adversarial Networks and Machine Learning Property Prediction",
+      "notes": [
+        "notes/arxiv_2612.12548_Large-Scale_Screening_of_Perovskite_Compositi_87b19e95bc.md"
+      ],
+      "added_at": "2026-12-09T18:39:52+00:00",
+      "last_requested_at": "2026-12-09T18:39:52+00:00",
+      "published_at": "2026-12-08",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.11853": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.11853",
+      "original_url": "https://arxiv.org/abs/2612.11853",
+      "title": "Surface graph convolutional neural networks for surface energy prediction and equilibrium morphology of inorganic crystals",
+      "notes": [
+        "notes/arxiv_2612.11853_Surface_graph_convolutional_neural_networks_f_e254155dc9.md"
+      ],
+      "added_at": "2026-12-09T18:39:52+00:00",
+      "last_requested_at": "2026-12-09T18:39:52+00:00",
+      "published_at": "2026-12-07",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.10416": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.10416",
+      "original_url": "https://arxiv.org/abs/2612.10416",
+      "title": "Machine-learning-assisted simulated annealing for two-level systems in superconducting qubits",
+      "notes": [
+        "notes/arxiv_2612.10416_Machine-learning-assisted_simulated_annealing_0b7f50ee4a.md"
+      ],
+      "added_at": "2026-12-09T18:39:52+00:00",
+      "last_requested_at": "2026-12-09T18:39:52+00:00",
+      "published_at": "2026-12-07",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.10403": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.10403",
+      "original_url": "https://arxiv.org/abs/2612.10403",
+      "title": "Crystallographic disorder as a learning resource for molecular crystals",
+      "notes": [
+        "notes/arxiv_2612.10403_Crystallographic_disorder_as_a_learning_resou_5c429e79a1.md"
+      ],
+      "added_at": "2026-12-09T18:39:52+00:00",
+      "last_requested_at": "2026-12-09T18:39:52+00:00",
+      "published_at": "2026-12-07",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.13543": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.13543",
+      "original_url": "https://arxiv.org/abs/2612.13543",
+      "title": "Not All Audio Counts: Diagnosing and Mitigating the Speech-Nonspeech Gap in Large Audio-Language Models",
+      "notes": [
+        "notes/arxiv_2612.13543_Not_All_Audio_Counts_Diagnosing_and_Mitigatin_6d9e8f3278.md"
+      ],
+      "added_at": "2026-12-09T18:39:52+00:00",
+      "last_requested_at": "2026-12-09T18:39:52+00:00",
+      "published_at": "2026-12-08",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.13500": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.13500",
+      "original_url": "https://arxiv.org/abs/2612.13500",
+      "title": "Quantifying the Relevance of Vertex Corrections for the Description of Layered Superconductors",
+      "notes": [
+        "notes/arxiv_2612.13500_Quantifying_the_Relevance_of_Vertex_Correctio_5953e16ed9.md"
+      ],
+      "added_at": "2026-12-09T18:39:52+00:00",
+      "last_requested_at": "2026-12-09T18:39:52+00:00",
+      "published_at": "2026-12-08",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.13413": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.13413",
+      "original_url": "https://arxiv.org/abs/2612.13413",
+      "title": "On the Complexity of Low-Depth Total Search Problems",
+      "notes": [
+        "notes/arxiv_2612.13413_On_the_Complexity_of_Low-Depth_Total_Search_P_3422b06a05.md"
+      ],
+      "added_at": "2026-12-09T18:39:52+00:00",
+      "last_requested_at": "2026-12-09T18:39:52+00:00",
+      "published_at": "2026-12-08",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.12853": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.12853",
+      "original_url": "https://arxiv.org/abs/2612.12853",
+      "title": "ChannelFM-GT: A Generative Transformer-Based Channel Foundation Model for Full-Dimensional Channel Prediction from Digital Twin Environments",
+      "notes": [
+        "notes/arxiv_2612.12853_ChannelFM-GT_A_Generative_Transformer-Based_C_10d8bf7115.md"
+      ],
+      "added_at": "2026-12-09T18:39:52+00:00",
+      "last_requested_at": "2026-12-09T18:39:52+00:00",
+      "published_at": "2026-12-08",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.13059": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.13059",
+      "original_url": "https://arxiv.org/abs/2612.13059",
+      "title": "Real-space origin of the electron-phonon interaction landscape in a layered polar-covalent MBene: Doping-dependent polaron signatures and transport",
+      "notes": [
+        "notes/arxiv_2612.13059_Real-space_origin_of_the_electron-phonon_inte_13d342a29f.md"
+      ],
+      "added_at": "2026-12-09T18:39:52+00:00",
+      "last_requested_at": "2026-12-09T18:39:52+00:00",
+      "published_at": "2026-12-08",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1063/5.0360981": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1063/5.0360981",
+      "original_url": "https://doi.org/10.1063/5.0360981",
+      "title": "QTAIM-guided equivariant graph neural network for multi-property prediction and screening of energetic molecules",
+      "notes": [
+        "notes/crossref_QTAIM-guided_equivariant_graph_neural_network_2733ed36ba.md"
+      ],
+      "added_at": "2026-12-09T18:39:52+00:00",
+      "last_requested_at": "2026-12-09T18:39:52+00:00",
+      "published_at": "2026-12-14",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1016/j.ensm.2026.105723": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1016/j.ensm.2026.105723",
+      "original_url": "https://doi.org/10.1016/j.ensm.2026.105723",
+      "title": "Accelerating structural evolution modeling of Mg- and S-doped P2-Na2/3Ni1/3Mn2/3O2 cathodes via combined DFT and machine-learning interatomic potentials",
+      "notes": [
+        "notes/crossref_Accelerating_structural_evolution_modeling_of_9672ae7cc9.md"
+      ],
+      "added_at": "2026-12-09T18:39:52+00:00",
+      "last_requested_at": "2026-12-09T18:39:52+00:00",
+      "published_at": "2026-12",
+      "updated_at": ""
+    },
+    "https://doi.org/10.22318/icls2004.545": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.22318/icls2004.545",
+      "original_url": "https://doi.org/10.22318/icls2004.545",
+      "title": "Diverse settings for learning and teaching: Preservice teachers learning pedagogy online and on-the-fly",
+      "notes": [
+        "notes/crossref_Diverse_settings_for_learning_and_teaching_Pr_1e70e5d523.md"
+      ],
+      "added_at": "2026-12-09T18:39:52+00:00",
+      "last_requested_at": "2026-12-09T18:39:52+00:00",
+      "published_at": "2004-06",
+      "updated_at": ""
     }
   }
 }
