@@ -16147,6 +16147,19 @@
       "last_requested_at": "2026-12-10T14:20:03+00:00",
       "published_at": "",
       "updated_at": "2026-12-09T19:17:08Z"
+    },
+    "https://github.com/oxpig/specdeck": {
+      "type": "github",
+      "canonical_url": "https://github.com/oxpig/specdeck",
+      "original_url": "https://github.com/oxpig/SpecDeck",
+      "title": "oxpig/SpecDeck",
+      "notes": [
+        "notes/266_oxpig_SpecDeck.md"
+      ],
+      "added_at": "2026-12-10T14:23:35+00:00",
+      "last_requested_at": "2026-12-10T14:23:35+00:00",
+      "published_at": "",
+      "updated_at": "2026-10-31T22:51:37Z"
     }
   }
 }
