@@ -16121,6 +16121,19 @@
       "last_requested_at": "2026-12-10T07:38:55+00:00",
       "published_at": "",
       "updated_at": "2026-11-10T17:03:32Z"
+    },
+    "https://github.com/jesdga95/basalt": {
+      "type": "github",
+      "canonical_url": "https://github.com/jesdga95/basalt",
+      "original_url": "https://github.com/jesdga95/basalt",
+      "title": "jesdga95/basalt",
+      "notes": [
+        "notes/264_jesdga95_basalt.md"
+      ],
+      "added_at": "2026-12-10T07:41:55+00:00",
+      "last_requested_at": "2026-12-10T07:41:55+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-10T04:46:13Z"
     }
   }
 }
