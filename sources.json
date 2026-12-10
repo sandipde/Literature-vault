@@ -16160,6 +16160,214 @@
       "last_requested_at": "2026-12-10T14:23:35+00:00",
       "published_at": "",
       "updated_at": "2026-10-31T22:51:37Z"
+    },
+    "https://arxiv.org/abs/2612.15193": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.15193",
+      "original_url": "https://arxiv.org/abs/2612.15193",
+      "title": "Simulations of Vapor-Liquid and Adsorption Equilibria using Machine Learned Interatomic Potentials",
+      "notes": [
+        "notes/arxiv_2612.15193_Simulations_of_Vapor-Liquid_and_Adsorption_Eq_e52827e7fc.md"
+      ],
+      "added_at": "2026-12-10T20:31:46+00:00",
+      "last_requested_at": "2026-12-10T20:31:46+00:00",
+      "published_at": "2026-12-09",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.14588": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.14588",
+      "original_url": "https://arxiv.org/abs/2612.14588",
+      "title": "Finite-Temperature Potential Energy Surfaces for Universal Machine Learning Interatomic Potentials",
+      "notes": [
+        "notes/arxiv_2612.14588_Finite-Temperature_Potential_Energy_Surfaces__d4ab430aef.md"
+      ],
+      "added_at": "2026-12-10T20:31:46+00:00",
+      "last_requested_at": "2026-12-10T20:31:46+00:00",
+      "published_at": "2026-12-09",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.15341": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.15341",
+      "original_url": "https://arxiv.org/abs/2612.15341",
+      "title": "Same accuracy, different physics? Model multiplicity in machine-learned structure-property relations",
+      "notes": [
+        "notes/arxiv_2612.15341_Same_accuracy_different_physics_Model_multipl_cc2349f864.md"
+      ],
+      "added_at": "2026-12-10T20:31:46+00:00",
+      "last_requested_at": "2026-12-10T20:31:46+00:00",
+      "published_at": "2026-12-09",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.15071": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.15071",
+      "original_url": "https://arxiv.org/abs/2612.15071",
+      "title": "Origin of Negative Thermal Expansion in Metal-Organic Framework 5 beyond the Quasi-Harmonic Approximation",
+      "notes": [
+        "notes/arxiv_2612.15071_Origin_of_Negative_Thermal_Expansion_in_Metal_fa10f36388.md"
+      ],
+      "added_at": "2026-12-10T20:31:46+00:00",
+      "last_requested_at": "2026-12-10T20:31:46+00:00",
+      "published_at": "2026-12-09",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.15054": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.15054",
+      "original_url": "https://arxiv.org/abs/2612.15054",
+      "title": "Hindered Translation Dominates Entropy Changes in Laser-Induced Temperature-Jump Measurements at Pt(111) Electrodes",
+      "notes": [
+        "notes/arxiv_2612.15054_Hindered_Translation_Dominates_Entropy_Change_b7abc7f28c.md"
+      ],
+      "added_at": "2026-12-10T20:31:46+00:00",
+      "last_requested_at": "2026-12-10T20:31:46+00:00",
+      "published_at": "2026-12-09",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.15024": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.15024",
+      "original_url": "https://arxiv.org/abs/2612.15024",
+      "title": "How much of a simulated obstacle strength is the simulation? Setup bias in molecular dynamics of dislocation defect interactions in tungsten",
+      "notes": [
+        "notes/arxiv_2612.15024_How_much_of_a_simulated_obstacle_strength_is__762a1b4586.md"
+      ],
+      "added_at": "2026-12-10T20:31:46+00:00",
+      "last_requested_at": "2026-12-10T20:31:46+00:00",
+      "published_at": "2026-12-09",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.15444": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.15444",
+      "original_url": "https://arxiv.org/abs/2612.15444",
+      "title": "Distributed Hybrid Feedback for Global Nash Equilibrium Seeking in Attitude Games on $\\mathrm{SO}(3)$",
+      "notes": [
+        "notes/arxiv_2612.15444_Distributed_Hybrid_Feedback_for_Global_Nash_E_edbf3957ec.md"
+      ],
+      "added_at": "2026-12-10T20:31:46+00:00",
+      "last_requested_at": "2026-12-10T20:31:46+00:00",
+      "published_at": "2026-12-09",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.15354": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.15354",
+      "original_url": "https://arxiv.org/abs/2612.15354",
+      "title": "Reliability and stability of EEG features commonly used to predict neurodevelopmental outcomes",
+      "notes": [
+        "notes/arxiv_2612.15354_Reliability_and_stability_of_EEG_features_com_4a04758e2d.md"
+      ],
+      "added_at": "2026-12-10T20:31:46+00:00",
+      "last_requested_at": "2026-12-10T20:31:46+00:00",
+      "published_at": "2026-12-09",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.15236": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.15236",
+      "original_url": "https://arxiv.org/abs/2612.15236",
+      "title": "CCVABench: Evaluating Virtual Agents in Telecom Contact Centers under Standard Operating Procedures",
+      "notes": [
+        "notes/arxiv_2612.15236_CCVABench_Evaluating_Virtual_Agents_in_Teleco_cb006af514.md"
+      ],
+      "added_at": "2026-12-10T20:31:46+00:00",
+      "last_requested_at": "2026-12-10T20:31:46+00:00",
+      "published_at": "2026-12-09",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1021/acs.jpclett.6c03194": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1021/acs.jpclett.6c03194",
+      "original_url": "https://doi.org/10.1021/acs.jpclett.6c03194",
+      "title": "Concerted, Facile CO2 Hydrogenation in Ni-MOF-74 Revealed by Machine Learning Interatomic Potential-Based Enhanced Sampling Simulations",
+      "notes": [
+        "notes/crossref_Concerted_Facile_CO2_Hydrogenation_in_Ni-MOF-_1bbb426f16.md"
+      ],
+      "added_at": "2026-12-10T20:31:46+00:00",
+      "last_requested_at": "2026-12-10T20:31:46+00:00",
+      "published_at": "2026-12-10",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1021/acs.jpcc.6c05462": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1021/acs.jpcc.6c05462",
+      "original_url": "https://doi.org/10.1021/acs.jpcc.6c05462",
+      "title": "Benchmarking Empirical and Machine-Learned Interatomic Potentials Using Phase Diagram Predictions for Lead",
+      "notes": [
+        "notes/crossref_Benchmarking_Empirical_and_Machine-Learned_In_6a5296bb21.md"
+      ],
+      "added_at": "2026-12-10T20:31:46+00:00",
+      "last_requested_at": "2026-12-10T20:31:46+00:00",
+      "published_at": "2026-12-10",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1016/j.physb.2026.419764": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1016/j.physb.2026.419764",
+      "original_url": "https://doi.org/10.1016/j.physb.2026.419764",
+      "title": "Benchmarking the UPET universal interatomic potential family for CaCO3 across high-pressure and high-temperature phase transitions",
+      "notes": [
+        "notes/crossref_Benchmarking_the_UPET_universal_interatomic_p_52a5aae821.md"
+      ],
+      "added_at": "2026-12-10T20:31:46+00:00",
+      "last_requested_at": "2026-12-10T20:31:46+00:00",
+      "published_at": "2026-12",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1021/acsnano.6c20227": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1021/acsnano.6c20227",
+      "original_url": "https://doi.org/10.1021/acsnano.6c20227",
+      "title": "Exploring Secondary Phase Formation at the Solid-Electrolyte/Cathode Interface from Machine-Learning-Accelerated Atomistic Simulations",
+      "notes": [
+        "notes/crossref_Exploring_Secondary_Phase_Formation_at_the_So_21062dd3fd.md"
+      ],
+      "added_at": "2026-12-10T20:31:46+00:00",
+      "last_requested_at": "2026-12-10T20:31:46+00:00",
+      "published_at": "2026-12-10",
+      "updated_at": ""
+    },
+    "https://doi.org/10.26434/chemrxiv.15013717/v1": {
+      "type": "chemrxiv",
+      "canonical_url": "https://doi.org/10.26434/chemrxiv.15013717/v1",
+      "original_url": "https://doi.org/10.26434/chemrxiv.15013717/v1",
+      "title": "Exploring Phenytoin Cocrystal Landscapes through Machine Learning-Assisted Crystal Structure Prediction",
+      "notes": [
+        "notes/chemrxiv_Exploring_Phenytoin_Cocrystal_Landscapes_thro_59dfce300f.md"
+      ],
+      "added_at": "2026-12-10T20:31:46+00:00",
+      "last_requested_at": "2026-12-10T20:31:46+00:00",
+      "published_at": "2026-12-10",
+      "updated_at": ""
+    },
+    "https://doi.org/10.26434/chemrxiv.15013684/v1": {
+      "type": "chemrxiv",
+      "canonical_url": "https://doi.org/10.26434/chemrxiv.15013684/v1",
+      "original_url": "https://doi.org/10.26434/chemrxiv.15013684/v1",
+      "title": "Interfacial Oxygen-Vacancy Engineering in Ti4O7/WO3-x Reactive Electrochemical Membranes for Enhanced PFOA and PFOS Destruction and Defluorination in Industrial Wastewater",
+      "notes": [
+        "notes/chemrxiv_Interfacial_Oxygen-Vacancy_Engineering_in_Ti4_0fa5f4a1de.md"
+      ],
+      "added_at": "2026-12-10T20:31:46+00:00",
+      "last_requested_at": "2026-12-10T20:31:46+00:00",
+      "published_at": "2026-12-10",
+      "updated_at": ""
+    },
+    "https://huggingface.co/materialyze/mace-pes-matpes-r2scan-2025.3": {
+      "type": "huggingface_model",
+      "canonical_url": "https://huggingface.co/materialyze/mace-pes-matpes-r2scan-2025.3",
+      "original_url": "https://huggingface.co/materialyze/MACE-PES-MatPES-r2SCAN-2025.3",
+      "title": "materialyze/MACE-PES-MatPES-r2SCAN-2025.3",
+      "notes": [
+        "notes/huggingface_model_materialyze_MACE-PES-MatPES-r2SCAN-2025_3_2f0b18b84a.md"
+      ],
+      "added_at": "2026-12-10T20:31:46+00:00",
+      "last_requested_at": "2026-12-10T20:31:46+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-10T08:13:04.000Z"
     }
   }
 }
