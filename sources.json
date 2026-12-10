@@ -16134,6 +16134,19 @@
       "last_requested_at": "2026-12-10T07:41:55+00:00",
       "published_at": "",
       "updated_at": "2026-12-10T04:46:13Z"
+    },
+    "https://github.com/acellera/acemd-engine": {
+      "type": "github",
+      "canonical_url": "https://github.com/acellera/acemd-engine",
+      "original_url": "https://github.com/acellera/acemd-engine",
+      "title": "Acellera/acemd-engine",
+      "notes": [
+        "notes/265_Acellera_acemd-engine.md"
+      ],
+      "added_at": "2026-12-10T14:20:03+00:00",
+      "last_requested_at": "2026-12-10T14:20:03+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-09T19:17:08Z"
     }
   }
 }
