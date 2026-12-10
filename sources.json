@@ -16095,6 +16095,19 @@
       "last_requested_at": "2026-12-09T18:39:52+00:00",
       "published_at": "2004-06",
       "updated_at": ""
+    },
+    "https://jameskermode.github.io/agentic-coding-seminar": {
+      "type": "web",
+      "canonical_url": "https://jameskermode.github.io/agentic-coding-seminar",
+      "original_url": "https://jameskermode.github.io/agentic-coding-seminar/",
+      "title": "Break the physics",
+      "notes": [
+        "notes/262_Break_the_physics.md"
+      ],
+      "added_at": "2026-12-10T07:31:30+00:00",
+      "last_requested_at": "2026-12-10T07:31:30+00:00",
+      "published_at": "",
+      "updated_at": ""
     }
   }
 }
