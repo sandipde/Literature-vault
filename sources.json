@@ -16394,6 +16394,19 @@
       "last_requested_at": "2026-12-11T17:50:24+00:00",
       "published_at": "",
       "updated_at": "2026-12-11T17:49:47Z"
+    },
+    "https://arxiv.org/abs/2612.17224": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.17224",
+      "original_url": "https://arxiv.org/abs/2612.17224",
+      "title": "MatterGen2: Inverse design of inorganic materials with up to 100 atoms",
+      "notes": [
+        "notes/269_MatterGen2_Inverse_design_of_inorganic_materials_w.md"
+      ],
+      "added_at": "2026-12-11T17:53:59+00:00",
+      "last_requested_at": "2026-12-11T17:53:59+00:00",
+      "published_at": "2026-12-10",
+      "updated_at": "2026-12-10T18:06:46Z"
     }
   }
 }
