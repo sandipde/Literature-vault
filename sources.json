@@ -16407,6 +16407,162 @@
       "last_requested_at": "2026-12-11T17:53:59+00:00",
       "published_at": "2026-12-10",
       "updated_at": "2026-12-10T18:06:46Z"
+    },
+    "https://arxiv.org/abs/2612.16718": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.16718",
+      "original_url": "https://arxiv.org/abs/2612.16718",
+      "title": "Co-designing interatomic potentials with molecular dynamics shifts the accuracy-speed Pareto frontier",
+      "notes": [
+        "notes/arxiv_2612.16718_Co-designing_interatomic_potentials_with_mole_9ec5207781.md"
+      ],
+      "added_at": "2026-12-11T21:40:07+00:00",
+      "last_requested_at": "2026-12-11T21:40:07+00:00",
+      "published_at": "2026-12-10",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.15932": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.15932",
+      "original_url": "https://arxiv.org/abs/2612.15932",
+      "title": "TurboMACE: Fast and Memory-Efficient Inference for MACE Interatomic Potentials",
+      "notes": [
+        "notes/arxiv_2612.15932_TurboMACE_Fast_and_Memory-Efficient_Inference_f4ea2d46f1.md"
+      ],
+      "added_at": "2026-12-11T21:40:07+00:00",
+      "last_requested_at": "2026-12-11T21:40:07+00:00",
+      "published_at": "2026-12-10",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.15802": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.15802",
+      "original_url": "https://arxiv.org/abs/2612.15802",
+      "title": "ReForge: LLM-Guided Redesign of High-Strength Steels for Lower Raw-Material Cost",
+      "notes": [
+        "notes/arxiv_2612.15802_ReForge_LLM-Guided_Redesign_of_High-Strength__18feda3841.md"
+      ],
+      "added_at": "2026-12-11T21:40:07+00:00",
+      "last_requested_at": "2026-12-11T21:40:07+00:00",
+      "published_at": "2026-12-09",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.16970": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.16970",
+      "original_url": "https://arxiv.org/abs/2612.16970",
+      "title": "Charge and spin Hall viscosities of light-driven monolayer jacutingaite Pt$_2$HgSe$_3$: Dirac-mass resolution beyond the Hall conductivity",
+      "notes": [
+        "notes/arxiv_2612.16970_Charge_and_spin_Hall_viscosities_of_light-dri_4ea7ced561.md"
+      ],
+      "added_at": "2026-12-11T21:40:07+00:00",
+      "last_requested_at": "2026-12-11T21:40:07+00:00",
+      "published_at": "2026-12-10",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.16768": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.16768",
+      "original_url": "https://arxiv.org/abs/2612.16768",
+      "title": "Numerical approach for the shape and mass optimization with the Monge--Kantorovich problem and a convex Beckmann scheme",
+      "notes": [
+        "notes/arxiv_2612.16768_Numerical_approach_for_the_shape_and_mass_opt_734e6ecb36.md"
+      ],
+      "added_at": "2026-12-11T21:40:07+00:00",
+      "last_requested_at": "2026-12-11T21:40:07+00:00",
+      "published_at": "2026-12-10",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1021/acs.jpclett.6c03194.s004": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1021/acs.jpclett.6c03194.s004",
+      "original_url": "https://doi.org/10.1021/acs.jpclett.6c03194.s004",
+      "title": "Concerted, Facile CO2 Hydrogenation in Ni-MOF-74 Revealed by Machine Learning Interatomic Potential-Based Enhanced Sampling Simulations",
+      "notes": [
+        "notes/crossref_Concerted_Facile_CO2_Hydrogenation_in_Ni-MOF-_4d19f19a6a.md"
+      ],
+      "added_at": "2026-12-11T21:40:07+00:00",
+      "last_requested_at": "2026-12-11T21:40:07+00:00",
+      "published_at": "2026-12-10",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1021/acs.jpclett.6c03194.s001": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1021/acs.jpclett.6c03194.s001",
+      "original_url": "https://doi.org/10.1021/acs.jpclett.6c03194.s001",
+      "title": "Concerted, Facile CO2 Hydrogenation in Ni-MOF-74 Revealed by Machine Learning Interatomic Potential-Based Enhanced Sampling Simulations",
+      "notes": [
+        "notes/crossref_Concerted_Facile_CO2_Hydrogenation_in_Ni-MOF-_8596cc4a5c.md"
+      ],
+      "added_at": "2026-12-11T21:40:07+00:00",
+      "last_requested_at": "2026-12-11T21:40:07+00:00",
+      "published_at": "2026-12-10",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1021/acs.jpclett.6c03194.s002": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1021/acs.jpclett.6c03194.s002",
+      "original_url": "https://doi.org/10.1021/acs.jpclett.6c03194.s002",
+      "title": "Concerted, Facile CO2 Hydrogenation in Ni-MOF-74 Revealed by Machine Learning Interatomic Potential-Based Enhanced Sampling Simulations",
+      "notes": [
+        "notes/crossref_Concerted_Facile_CO2_Hydrogenation_in_Ni-MOF-_838dd4f785.md"
+      ],
+      "added_at": "2026-12-11T21:40:07+00:00",
+      "last_requested_at": "2026-12-11T21:40:07+00:00",
+      "published_at": "2026-12-10",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1021/acsomega.6c04355": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1021/acsomega.6c04355",
+      "original_url": "https://doi.org/10.1021/acsomega.6c04355",
+      "title": "Comparing Neural-Network Potential Workflows for Proton Diffusion in Y-Doped BaZrO3",
+      "notes": [
+        "notes/crossref_Comparing_Neural-Network_Potential_Workflows__001e0481dd.md"
+      ],
+      "added_at": "2026-12-11T21:40:07+00:00",
+      "last_requested_at": "2026-12-11T21:40:07+00:00",
+      "published_at": "2026-12-11",
+      "updated_at": ""
+    },
+    "https://doi.org/10.37275/nasetjournal.v6i1.78": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.37275/nasetjournal.v6i1.78",
+      "original_url": "https://doi.org/10.37275/nasetjournal.v6i1.78",
+      "title": "High-Throughput Virtual Screening of Solid-State Lithium Electrolytes via Atomistic Line Graph Neural Networks",
+      "notes": [
+        "notes/crossref_High-Throughput_Virtual_Screening_of_Solid-St_bbd438c978.md"
+      ],
+      "added_at": "2026-12-11T21:40:07+00:00",
+      "last_requested_at": "2026-12-11T21:40:07+00:00",
+      "published_at": "2026-03-30",
+      "updated_at": ""
+    },
+    "https://huggingface.co/egnch/equivariant-d2nn": {
+      "type": "huggingface_model",
+      "canonical_url": "https://huggingface.co/egnch/equivariant-d2nn",
+      "original_url": "https://huggingface.co/egnch/equivariant-d2nn",
+      "title": "egnch/equivariant-d2nn",
+      "notes": [
+        "notes/huggingface_model_egnch_equivariant-d2nn_868b523b70.md"
+      ],
+      "added_at": "2026-12-11T21:40:07+00:00",
+      "last_requested_at": "2026-12-11T21:40:07+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-11T18:29:16.000Z"
+    },
+    "https://arxiv.org/abs/2612.17205": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.17205",
+      "original_url": "https://arxiv.org/abs/2612.17205",
+      "title": "Parameter identifiability in inverse microkinetic modeling: a synthetic multimodal benchmark",
+      "notes": [
+        "notes/arxiv_2612.17205_Parameter_identifiability_in_inverse_microkin_7f877d172c.md"
+      ],
+      "added_at": "2026-12-11T21:40:07+00:00",
+      "last_requested_at": "2026-12-11T21:40:07+00:00",
+      "published_at": "2026-12-10",
+      "updated_at": ""
     }
   }
 }
