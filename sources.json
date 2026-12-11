@@ -16368,6 +16368,19 @@
       "last_requested_at": "2026-12-10T20:31:46+00:00",
       "published_at": "",
       "updated_at": "2026-12-10T08:13:04.000Z"
+    },
+    "https://github.com/smtg-bham/turbomace": {
+      "type": "github",
+      "canonical_url": "https://github.com/smtg-bham/turbomace",
+      "original_url": "https://github.com/SMTG-Bham/TurboMACE?tab=readme-ov-file",
+      "title": "SMTG-Bham/TurboMACE",
+      "notes": [
+        "notes/267_SMTG-Bham_TurboMACE.md"
+      ],
+      "added_at": "2026-12-11T17:47:51+00:00",
+      "last_requested_at": "2026-12-11T17:47:51+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-11T17:33:23Z"
     }
   }
 }
