@@ -16381,6 +16381,19 @@
       "last_requested_at": "2026-12-11T17:47:51+00:00",
       "published_at": "",
       "updated_at": "2026-12-11T17:33:23Z"
+    },
+    "https://github.com/copilotkit/openbot": {
+      "type": "github",
+      "canonical_url": "https://github.com/copilotkit/openbot",
+      "original_url": "https://github.com/CopilotKit/openbot",
+      "title": "CopilotKit/OpenBot",
+      "notes": [
+        "notes/268_CopilotKit_OpenBot.md"
+      ],
+      "added_at": "2026-12-11T17:50:24+00:00",
+      "last_requested_at": "2026-12-11T17:50:24+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-11T17:49:47Z"
     }
   }
 }
