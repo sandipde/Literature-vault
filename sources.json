@@ -16589,6 +16589,58 @@
       "last_requested_at": "2026-12-12T17:20:42+00:00",
       "published_at": "",
       "updated_at": "2026-12-12T16:54:57Z"
+    },
+    "https://doi.org/10.1039/d6dd00858e": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1039/d6dd00858e",
+      "original_url": "https://doi.org/10.1039/d6dd00858e",
+      "title": "Machine-Learning Interatomic Potentials Provide Transferable Physicochemical Representations for Molecular pKa Prediction",
+      "notes": [
+        "notes/crossref_Machine-Learning_Interatomic_Potentials_Provi_7c94d7f130.md"
+      ],
+      "added_at": "2026-12-12T20:21:55+00:00",
+      "last_requested_at": "2026-12-12T20:21:55+00:00",
+      "published_at": "2027",
+      "updated_at": ""
+    },
+    "https://doi.org/10.54708/26587572_2026_842788": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.54708/26587572_2026_842788",
+      "original_url": "https://doi.org/10.54708/26587572_2026_842788",
+      "title": "Selection of interatomic potential parameters for NiPt alloy with L10 superstructure using a genetic algorithm taking into account the spinodal temperature",
+      "notes": [
+        "notes/crossref_Selection_of_interatomic_potential_parameters_0801f1b0b7.md"
+      ],
+      "added_at": "2026-12-12T20:21:55+00:00",
+      "last_requested_at": "2026-12-12T20:21:55+00:00",
+      "published_at": "2026-12-14",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1360/css-20260002": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1360/css-20260002",
+      "original_url": "https://doi.org/10.1360/css-20260002",
+      "title": "Cartesian tensor equivariant machine-learning force field for spin-dependent atomistic simulations",
+      "notes": [
+        "notes/crossref_Cartesian_tensor_equivariant_machine-learning_5f9ed156a4.md"
+      ],
+      "added_at": "2026-12-12T20:21:55+00:00",
+      "last_requested_at": "2026-12-12T20:21:55+00:00",
+      "published_at": "2026-11-01",
+      "updated_at": ""
+    },
+    "https://doi.org/10.20528/cjcrl.2026.1320": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.20528/cjcrl.2026.1320",
+      "original_url": "https://doi.org/10.20528/cjcrl.2026.1320",
+      "title": "Predictive modeling of compressive strength in fly ash blended sandcrete mixtures: A comparative evaluation of machine learning algorithms",
+      "notes": [
+        "notes/crossref_Predictive_modeling_of_compressive_strength_i_a417f9f64f.md"
+      ],
+      "added_at": "2026-12-12T20:21:55+00:00",
+      "last_requested_at": "2026-12-12T20:21:55+00:00",
+      "published_at": "2026-12-11",
+      "updated_at": ""
     }
   }
 }
