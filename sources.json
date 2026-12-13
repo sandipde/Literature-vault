@@ -16641,6 +16641,19 @@
       "last_requested_at": "2026-12-12T20:21:55+00:00",
       "published_at": "2026-12-11",
       "updated_at": ""
+    },
+    "https://github.com/gogoymh/ontology-anything": {
+      "type": "github",
+      "canonical_url": "https://github.com/gogoymh/ontology-anything",
+      "original_url": "https://github.com/gogoymh/ontology-anything",
+      "title": "gogoymh/ontology-anything",
+      "notes": [
+        "notes/272_gogoymh_ontology-anything.md"
+      ],
+      "added_at": "2026-12-13T06:18:01+00:00",
+      "last_requested_at": "2026-12-13T06:18:01+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-13T05:16:56Z"
     }
   }
 }
