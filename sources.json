@@ -16680,6 +16680,19 @@
       "last_requested_at": "2026-12-13T07:20:26+00:00",
       "published_at": "",
       "updated_at": "2026-12-12T00:46:03Z"
+    },
+    "https://doi.org/10.64898/2026.12.10.772825": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.64898/2026.12.10.772825",
+      "original_url": "https://doi.org/10.64898/2026.12.10.772825",
+      "title": "Template Learning 2: structured domain randomization and on-the-fly simulation for particle picking in cryo-electron tomography",
+      "notes": [
+        "notes/crossref_Template_Learning_2_structured_domain_randomi_d8f54b5b72.md"
+      ],
+      "added_at": "2026-12-13T19:41:09+00:00",
+      "last_requested_at": "2026-12-13T19:41:09+00:00",
+      "published_at": "2026-12-13",
+      "updated_at": ""
     }
   }
 }
