@@ -16654,6 +16654,19 @@
       "last_requested_at": "2026-12-13T06:18:01+00:00",
       "published_at": "",
       "updated_at": "2026-12-13T05:16:56Z"
+    },
+    "https://github.com/ertasselli/openterminal": {
+      "type": "github",
+      "canonical_url": "https://github.com/ertasselli/openterminal",
+      "original_url": "https://github.com/ErTasselli/OpenTerminal",
+      "title": "ErTasselli/OpenTerminal",
+      "notes": [
+        "notes/273_ErTasselli_OpenTerminal.md"
+      ],
+      "added_at": "2026-12-13T06:47:17+00:00",
+      "last_requested_at": "2026-12-13T06:47:17+00:00",
+      "published_at": "",
+      "updated_at": "2026-10-06T15:25:18Z"
     }
   }
 }
