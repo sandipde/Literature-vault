@@ -16667,6 +16667,19 @@
       "last_requested_at": "2026-12-13T06:47:17+00:00",
       "published_at": "",
       "updated_at": "2026-10-06T15:25:18Z"
+    },
+    "https://github.com/confident-ai/deepeval": {
+      "type": "github",
+      "canonical_url": "https://github.com/confident-ai/deepeval",
+      "original_url": "https://github.com/confident-ai/deepeval",
+      "title": "confident-ai/deepeval",
+      "notes": [
+        "notes/274_confident-ai_deepeval.md"
+      ],
+      "added_at": "2026-12-13T07:20:26+00:00",
+      "last_requested_at": "2026-12-13T07:20:26+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-12T00:46:03Z"
     }
   }
 }
