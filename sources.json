@@ -16706,6 +16706,149 @@
       "last_requested_at": "2026-12-14T15:26:25+00:00",
       "published_at": "",
       "updated_at": "2026-12-11T12:52:33Z"
+    },
+    "https://doi.org/10.55730/1300-0101.1828": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.55730/1300-0101.1828",
+      "original_url": "https://doi.org/10.55730/1300-0101.1828",
+      "title": "High-Pressure Phase Transition in Some Alkali Halides Using Interatomic Potential Model",
+      "notes": [
+        "notes/crossref_High-Pressure_Phase_Transition_in_Some_Alkali_0d54558daf.md"
+      ],
+      "added_at": "2026-12-14T21:56:21+00:00",
+      "last_requested_at": "2026-12-14T21:56:21+00:00",
+      "published_at": "2003-01-01",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1021/acs.jpclett.6c03411": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1021/acs.jpclett.6c03411",
+      "original_url": "https://doi.org/10.1021/acs.jpclett.6c03411",
+      "title": "Can Universal Machine-Learning Interatomic Potentials Capture Small Polarons? A Geometry-Based Benchmark in Transition-Metal Oxides",
+      "notes": [
+        "notes/crossref_Can_Universal_Machine-Learning_Interatomic_Po_2a7f258768.md"
+      ],
+      "added_at": "2026-12-14T21:56:21+00:00",
+      "last_requested_at": "2026-12-14T21:56:21+00:00",
+      "published_at": "2026-12-14",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1002/aisy.70652": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1002/aisy.70652",
+      "original_url": "https://doi.org/10.1002/aisy.70652",
+      "title": "MLIPAudit: Benchmarking Machine Learning Interatomic Potentials on Downstream Chemical and Biomolecular Tasks",
+      "notes": [
+        "notes/crossref_MLIPAudit_Benchmarking_Machine_Learning_Inter_ce9fa1e8ae.md"
+      ],
+      "added_at": "2026-12-14T21:56:21+00:00",
+      "last_requested_at": "2026-12-14T21:56:21+00:00",
+      "published_at": "2026-12-13",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1021/acs.jcim.6c02807": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1021/acs.jcim.6c02807",
+      "original_url": "https://doi.org/10.1021/acs.jcim.6c02807",
+      "title": "Data-Efficient Construction of Material-Specific Machine-Learning Interatomic Potentials from Ab Initio Molecular Dynamics Trajectories",
+      "notes": [
+        "notes/crossref_Data-Efficient_Construction_of_Material-Speci_203543fe40.md"
+      ],
+      "added_at": "2026-12-14T21:56:21+00:00",
+      "last_requested_at": "2026-12-14T21:56:21+00:00",
+      "published_at": "2026-12-14",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1021/acs.jcim.6c02767.s001": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1021/acs.jcim.6c02767.s001",
+      "original_url": "https://doi.org/10.1021/acs.jcim.6c02767.s001",
+      "title": "LICA: A Multiview Relation-Aware Equivariant Graph Neural Network with Interfacial Atomic-Pair Attention for ProteinLigand Binding Affinity Prediction",
+      "notes": [
+        "notes/crossref_LICA_A_Multiview_Relation-Aware_Equivariant_G_f45316b246.md"
+      ],
+      "added_at": "2026-12-14T21:56:21+00:00",
+      "last_requested_at": "2026-12-14T21:56:21+00:00",
+      "published_at": "2026-12-14",
+      "updated_at": ""
+    },
+    "https://doi.org/10.21203/rs.3.rs-11961883/v1": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.21203/rs.3.rs-11961883/v1",
+      "original_url": "https://doi.org/10.21203/rs.3.rs-11961883/v1",
+      "title": "XANE(3): An E(3)-Equivariant Graph Neural Network for Accurate Prediction of XANES Spectra from Atomic Structures",
+      "notes": [
+        "notes/crossref_XANE_3_An_E_3_-Equivariant_Graph_Neural_Netwo_7881046e7d.md"
+      ],
+      "added_at": "2026-12-14T21:56:21+00:00",
+      "last_requested_at": "2026-12-14T21:56:21+00:00",
+      "published_at": "2026-12-14",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1109/lcsys.2026.3763833": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1109/lcsys.2026.3763833",
+      "original_url": "https://doi.org/10.1109/lcsys.2026.3763833",
+      "title": "Learning on the Fly: A Lightweight Attention Disturbance Observer for Quadrotor MPC",
+      "notes": [
+        "notes/crossref_Learning_on_the_Fly_A_Lightweight_Attention_D_742d420fca.md"
+      ],
+      "added_at": "2026-12-14T21:56:21+00:00",
+      "last_requested_at": "2026-12-14T21:56:21+00:00",
+      "published_at": "2026",
+      "updated_at": ""
+    },
+    "https://doi.org/10.2172/7319609": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.2172/7319609",
+      "original_url": "https://doi.org/10.2172/7319609",
+      "title": "Statistical modelling of adsorption processes on catalyst surfaces: preliminary report. [Heterogeneous catalysis]",
+      "notes": [
+        "notes/crossref_Statistical_modelling_of_adsorption_processes_aee601f59c.md"
+      ],
+      "added_at": "2026-12-14T21:56:21+00:00",
+      "last_requested_at": "2026-12-14T21:56:21+00:00",
+      "published_at": "1976-12-01",
+      "updated_at": ""
+    },
+    "https://doi.org/10.26434/chemrxiv.15013887/v1": {
+      "type": "chemrxiv",
+      "canonical_url": "https://doi.org/10.26434/chemrxiv.15013887/v1",
+      "original_url": "https://doi.org/10.26434/chemrxiv.15013887/v1",
+      "title": "Ytterbium-specific edits largely remove the Yb(III) bond-length excess that foundation potentials inherit from pseudopotential conventions",
+      "notes": [
+        "notes/chemrxiv_Ytterbium-specific_edits_largely_remove_the_Y_d27a4d6d30.md"
+      ],
+      "added_at": "2026-12-14T21:56:21+00:00",
+      "last_requested_at": "2026-12-14T21:56:21+00:00",
+      "published_at": "2026-12-14",
+      "updated_at": ""
+    },
+    "https://doi.org/10.26434/chemrxiv.15013895/v1": {
+      "type": "chemrxiv",
+      "canonical_url": "https://doi.org/10.26434/chemrxiv.15013895/v1",
+      "original_url": "https://doi.org/10.26434/chemrxiv.15013895/v1",
+      "title": "Generative Molecular Dynamics for Liquids, Interfaces, and Non-Isothermal Processes",
+      "notes": [
+        "notes/chemrxiv_Generative_Molecular_Dynamics_for_Liquids_Int_490b3b4b7d.md"
+      ],
+      "added_at": "2026-12-14T21:56:21+00:00",
+      "last_requested_at": "2026-12-14T21:56:21+00:00",
+      "published_at": "2026-12-14",
+      "updated_at": ""
+    },
+    "https://doi.org/10.26434/chemrxiv.15013858/v1": {
+      "type": "chemrxiv",
+      "canonical_url": "https://doi.org/10.26434/chemrxiv.15013858/v1",
+      "original_url": "https://doi.org/10.26434/chemrxiv.15013858/v1",
+      "title": "A Modular Molecular Dynamics Protocol for Semicrystalline Polymer Blends: From Single Chains to Crosslinked Heterogeneous Systems",
+      "notes": [
+        "notes/chemrxiv_A_Modular_Molecular_Dynamics_Protocol_for_Sem_18a2eaa87c.md"
+      ],
+      "added_at": "2026-12-14T21:56:21+00:00",
+      "last_requested_at": "2026-12-14T21:56:21+00:00",
+      "published_at": "2026-12-14",
+      "updated_at": ""
     }
   }
 }
