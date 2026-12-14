@@ -16693,6 +16693,19 @@
       "last_requested_at": "2026-12-13T19:41:09+00:00",
       "published_at": "2026-12-13",
       "updated_at": ""
+    },
+    "https://github.com/ai4sd/llm-chem-bench": {
+      "type": "github",
+      "canonical_url": "https://github.com/ai4sd/llm-chem-bench",
+      "original_url": "https://github.com/ai4sd/llm-chem-bench",
+      "title": "ai4sd/llm-chem-bench",
+      "notes": [
+        "notes/275_ai4sd_llm-chem-bench.md"
+      ],
+      "added_at": "2026-12-14T15:26:25+00:00",
+      "last_requested_at": "2026-12-14T15:26:25+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-11T12:52:33Z"
     }
   }
 }
