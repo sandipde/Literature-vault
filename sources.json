@@ -16849,6 +16849,19 @@
       "last_requested_at": "2026-12-14T21:56:21+00:00",
       "published_at": "2026-12-14",
       "updated_at": ""
+    },
+    "https://github.com/wrong-nebula/sculta": {
+      "type": "github",
+      "canonical_url": "https://github.com/wrong-nebula/sculta",
+      "original_url": "https://github.com/wrong-nebula/sculta",
+      "title": "wrong-nebula/sculta",
+      "notes": [
+        "notes/276_wrong-nebula_sculta.md"
+      ],
+      "added_at": "2026-12-15T12:48:06+00:00",
+      "last_requested_at": "2026-12-15T12:48:06+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-14T15:15:39Z"
     }
   }
 }
