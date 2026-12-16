@@ -17252,6 +17252,32 @@
       "last_requested_at": "2026-12-16T15:45:02+00:00",
       "published_at": "2026-12-16",
       "updated_at": ""
+    },
+    "https://doi.org/10.15826/elmattech.2026.5.083": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.15826/elmattech.2026.5.083",
+      "original_url": "https://doi.org/10.15826/elmattech.2026.5.083",
+      "title": "Numerical prediction of viscosity and thermal conductivity of FLiBe-LaF3 molten salt based on machine-learned potentials",
+      "notes": [
+        "notes/crossref_Numerical_prediction_of_viscosity_and_thermal_9a17af9131.md"
+      ],
+      "added_at": "2026-12-16T23:18:48+00:00",
+      "last_requested_at": "2026-12-16T23:18:48+00:00",
+      "published_at": "2026-12-15",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1093/ehjdh/ztag188.161": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1093/ehjdh/ztag188.161",
+      "original_url": "https://doi.org/10.1093/ehjdh/ztag188.161",
+      "title": "Next-generation risk stratification: leveraging TabPFN to Predict MACE in chest pain patients after acute myocardial infarction rule-out in the emergency department",
+      "notes": [
+        "notes/crossref_Next-generation_risk_stratification_leveragin_fdf6c6422b.md"
+      ],
+      "added_at": "2026-12-16T23:18:48+00:00",
+      "last_requested_at": "2026-12-16T23:18:48+00:00",
+      "published_at": "2026-12-16",
+      "updated_at": ""
     }
   }
 }
