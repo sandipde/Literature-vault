@@ -17109,6 +17109,149 @@
       "last_requested_at": "2026-12-16T00:53:31+00:00",
       "published_at": "",
       "updated_at": "2026-12-15T15:03:59.000Z"
+    },
+    "https://arxiv.org/abs/2612.24245": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.24245",
+      "original_url": "https://arxiv.org/abs/2612.24245",
+      "title": "Machine-Learning Interatomic Potentials for Heavy-Element Adsorption: Hg on Graphene as a First Step Toward Superheavy Elements",
+      "notes": [
+        "notes/arxiv_2612.24245_Machine-Learning_Interatomic_Potentials_for_H_3522a80d01.md"
+      ],
+      "added_at": "2026-12-16T15:45:02+00:00",
+      "last_requested_at": "2026-12-16T15:45:02+00:00",
+      "published_at": "2026-12-15",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.23832": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.23832",
+      "original_url": "https://arxiv.org/abs/2612.23832",
+      "title": "FACTO-ACKS2: A charge-density-informed machine learning interatomic potential for reactive electrode-electrolyte interfaces",
+      "notes": [
+        "notes/arxiv_2612.23832_FACTO-ACKS2_A_charge-density-informed_machine_f6abcdfab6.md"
+      ],
+      "added_at": "2026-12-16T15:45:02+00:00",
+      "last_requested_at": "2026-12-16T15:45:02+00:00",
+      "published_at": "2026-12-15",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.23782": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.23782",
+      "original_url": "https://arxiv.org/abs/2612.23782",
+      "title": "Revisiting delta-learning for reliable adaptation of universal interatomic potentials",
+      "notes": [
+        "notes/arxiv_2612.23782_Revisiting_delta-learning_for_reliable_adapta_19c228a302.md"
+      ],
+      "added_at": "2026-12-16T15:45:02+00:00",
+      "last_requested_at": "2026-12-16T15:45:02+00:00",
+      "published_at": "2026-12-15",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.24732": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.24732",
+      "original_url": "https://arxiv.org/abs/2612.24732",
+      "title": "The Schrodinger-Poisson Equation: Normalized Solutions and Energy Isolation",
+      "notes": [
+        "notes/arxiv_2612.24732_The_Schrodinger-Poisson_Equation_Normalized_S_78a658718a.md"
+      ],
+      "added_at": "2026-12-16T15:45:02+00:00",
+      "last_requested_at": "2026-12-16T15:45:02+00:00",
+      "published_at": "2026-12-15",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.24698": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.24698",
+      "original_url": "https://arxiv.org/abs/2612.24698",
+      "title": "Thermodynamic spectroscopy of circular graphene nanostructures",
+      "notes": [
+        "notes/arxiv_2612.24698_Thermodynamic_spectroscopy_of_circular_graphe_957faafb91.md"
+      ],
+      "added_at": "2026-12-16T15:45:02+00:00",
+      "last_requested_at": "2026-12-16T15:45:02+00:00",
+      "published_at": "2026-12-15",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.24590": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.24590",
+      "original_url": "https://arxiv.org/abs/2612.24590",
+      "title": "Temporal topology and Dyson anomaly in disordered chiral time-varying media",
+      "notes": [
+        "notes/arxiv_2612.24590_Temporal_topology_and_Dyson_anomaly_in_disord_625bbf9566.md"
+      ],
+      "added_at": "2026-12-16T15:45:02+00:00",
+      "last_requested_at": "2026-12-16T15:45:02+00:00",
+      "published_at": "2026-12-15",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.23533": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.23533",
+      "original_url": "https://arxiv.org/abs/2612.23533",
+      "title": "SemiColon: Learning Colonoscopy Geometry and Materials from Rendered Supervision",
+      "notes": [
+        "notes/arxiv_2612.23533_SemiColon_Learning_Colonoscopy_Geometry_and_M_d4c0ef82dc.md"
+      ],
+      "added_at": "2026-12-16T15:45:02+00:00",
+      "last_requested_at": "2026-12-16T15:45:02+00:00",
+      "published_at": "2026-12-15",
+      "updated_at": ""
+    },
+    "https://doi.org/10.26434/chemrxiv.15014096/v1": {
+      "type": "chemrxiv",
+      "canonical_url": "https://doi.org/10.26434/chemrxiv.15014096/v1",
+      "original_url": "https://doi.org/10.26434/chemrxiv.15014096/v1",
+      "title": "DeepScaleMD: A scalable molecular dynamics engine with machine-learned interatomic potentials",
+      "notes": [
+        "notes/crossref_DeepScaleMD_A_scalable_molecular_dynamics_eng_10428d1d7d.md"
+      ],
+      "added_at": "2026-12-16T15:45:02+00:00",
+      "last_requested_at": "2026-12-16T15:45:02+00:00",
+      "published_at": "2026-12-16",
+      "updated_at": ""
+    },
+    "https://doi.org/10.15826/elmattech.2026.5.081": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.15826/elmattech.2026.5.081",
+      "original_url": "https://doi.org/10.15826/elmattech.2026.5.081",
+      "title": "Interatomic potentials for ionic liquids: A comparative case study",
+      "notes": [
+        "notes/crossref_Interatomic_potentials_for_ionic_liquids_A_co_998d3a37a4.md"
+      ],
+      "added_at": "2026-12-16T15:45:02+00:00",
+      "last_requested_at": "2026-12-16T15:45:02+00:00",
+      "published_at": "2026-12-15",
+      "updated_at": ""
+    },
+    "https://doi.org/10.21203/rs.3.rs-12036866/v1": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.21203/rs.3.rs-12036866/v1",
+      "original_url": "https://doi.org/10.21203/rs.3.rs-12036866/v1",
+      "title": "Charge-aware distillation of machine learning interatomic potentials for large-scale simulations",
+      "notes": [
+        "notes/crossref_Charge-aware_distillation_of_machine_learning_1924f83d4b.md"
+      ],
+      "added_at": "2026-12-16T15:45:02+00:00",
+      "last_requested_at": "2026-12-16T15:45:02+00:00",
+      "published_at": "2026-12-16",
+      "updated_at": ""
+    },
+    "https://doi.org/10.26434/chemrxiv.15014067/v1": {
+      "type": "chemrxiv",
+      "canonical_url": "https://doi.org/10.26434/chemrxiv.15014067/v1",
+      "original_url": "https://doi.org/10.26434/chemrxiv.15014067/v1",
+      "title": "Beyond the Static Picture of Area-Selective Atomic Layer Deposition with Machine Learning Potentials",
+      "notes": [
+        "notes/chemrxiv_Beyond_the_Static_Picture_of_Area-Selective_A_efdc1001f2.md"
+      ],
+      "added_at": "2026-12-16T15:45:02+00:00",
+      "last_requested_at": "2026-12-16T15:45:02+00:00",
+      "published_at": "2026-12-16",
+      "updated_at": ""
     }
   }
 }
