@@ -16862,6 +16862,253 @@
       "last_requested_at": "2026-12-15T12:48:06+00:00",
       "published_at": "",
       "updated_at": "2026-12-14T15:15:39Z"
+    },
+    "https://arxiv.org/abs/2612.22188": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.22188",
+      "original_url": "https://arxiv.org/abs/2612.22188",
+      "title": "UvSiB: a platform for integrated computational exploration of solar-fuel materials",
+      "notes": [
+        "notes/arxiv_2612.22188_UvSiB_a_platform_for_integrated_computational_137975646d.md"
+      ],
+      "added_at": "2026-12-16T00:53:31+00:00",
+      "last_requested_at": "2026-12-16T00:53:31+00:00",
+      "published_at": "2026-12-14",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.21778": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.21778",
+      "original_url": "https://arxiv.org/abs/2612.21778",
+      "title": "Using machine learning to determine the effect of long-range electrostatics on the ferroelectric transition in BaTiO$_3$",
+      "notes": [
+        "notes/arxiv_2612.21778_Using_machine_learning_to_determine_the_effec_1e62e58791.md"
+      ],
+      "added_at": "2026-12-16T00:53:31+00:00",
+      "last_requested_at": "2026-12-16T00:53:31+00:00",
+      "published_at": "2026-12-14",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.21444": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.21444",
+      "original_url": "https://arxiv.org/abs/2612.21444",
+      "title": "Beyond Energies and Forces: Latent Representations of Foundation Interatomic Potentials",
+      "notes": [
+        "notes/arxiv_2612.21444_Beyond_Energies_and_Forces_Latent_Representat_b86a5bfb6c.md"
+      ],
+      "added_at": "2026-12-16T00:53:31+00:00",
+      "last_requested_at": "2026-12-16T00:53:31+00:00",
+      "published_at": "2026-12-14",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.21401": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.21401",
+      "original_url": "https://arxiv.org/abs/2612.21401",
+      "title": "CatHamIP: A Unified Machine Learning Interatomic Potential and Electronic Hamiltonian Model for Heterogeneous Catalysis",
+      "notes": [
+        "notes/arxiv_2612.21401_CatHamIP_A_Unified_Machine_Learning_Interatom_a1d06cf09d.md"
+      ],
+      "added_at": "2026-12-16T00:53:31+00:00",
+      "last_requested_at": "2026-12-16T00:53:31+00:00",
+      "published_at": "2026-12-14",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.22603": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.22603",
+      "original_url": "https://arxiv.org/abs/2612.22603",
+      "title": "Machine learned semilocal model for exact exchange: Energies and optimized effective potentials",
+      "notes": [
+        "notes/arxiv_2612.22603_Machine_learned_semilocal_model_for_exact_exc_99ce81353c.md"
+      ],
+      "added_at": "2026-12-16T00:53:31+00:00",
+      "last_requested_at": "2026-12-16T00:53:31+00:00",
+      "published_at": "2026-12-14",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.22413": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.22413",
+      "original_url": "https://arxiv.org/abs/2612.22413",
+      "title": "Topology Guided Design of Oxyfluoride Fast Ion Conductors from Oxide Frameworks",
+      "notes": [
+        "notes/arxiv_2612.22413_Topology_Guided_Design_of_Oxyfluoride_Fast_Io_0e8891f222.md"
+      ],
+      "added_at": "2026-12-16T00:53:31+00:00",
+      "last_requested_at": "2026-12-16T00:53:31+00:00",
+      "published_at": "2026-12-14",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.22153": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.22153",
+      "original_url": "https://arxiv.org/abs/2612.22153",
+      "title": "FUSED: An electron-density foundation model for large-scale materials",
+      "notes": [
+        "notes/arxiv_2612.22153_FUSED_An_electron-density_foundation_model_fo_0409e63f05.md"
+      ],
+      "added_at": "2026-12-16T00:53:31+00:00",
+      "last_requested_at": "2026-12-16T00:53:31+00:00",
+      "published_at": "2026-12-14",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.21805": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.21805",
+      "original_url": "https://arxiv.org/abs/2612.21805",
+      "title": "A Literature-Derived, Process-Resolved Dataset of Steel Mechanical Properties with per-Value Provenance",
+      "notes": [
+        "notes/arxiv_2612.21805_A_Literature-Derived_Process-Resolved_Dataset_9a35a973a4.md"
+      ],
+      "added_at": "2026-12-16T00:53:31+00:00",
+      "last_requested_at": "2026-12-16T00:53:31+00:00",
+      "published_at": "2026-12-14",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.21351": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.21351",
+      "original_url": "https://arxiv.org/abs/2612.21351",
+      "title": "An atomic-wavefunction route to rapid screening of rare-earth magnetic anisotropy: Crystal-field levels and anisotropy in RCo$_5$",
+      "notes": [
+        "notes/arxiv_2612.21351_An_atomic-wavefunction_route_to_rapid_screeni_8a3ee2e61a.md"
+      ],
+      "added_at": "2026-12-16T00:53:31+00:00",
+      "last_requested_at": "2026-12-16T00:53:31+00:00",
+      "published_at": "2026-12-14",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.21215": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.21215",
+      "original_url": "https://arxiv.org/abs/2612.21215",
+      "title": "Automated Diffractometry Through Neuro-Symbolic Synergy",
+      "notes": [
+        "notes/arxiv_2612.21215_Automated_Diffractometry_Through_Neuro-Symbol_1af7a60103.md"
+      ],
+      "added_at": "2026-12-16T00:53:31+00:00",
+      "last_requested_at": "2026-12-16T00:53:31+00:00",
+      "published_at": "2026-12-13",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.22764": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.22764",
+      "original_url": "https://arxiv.org/abs/2612.22764",
+      "title": "Consumer Carbon Preferences in Electricity Markets: A Carbon-Cap Perspective and Its Comparison to the Carbon-Cost",
+      "notes": [
+        "notes/arxiv_2612.22764_Consumer_Carbon_Preferences_in_Electricity_Ma_595ff63ba9.md"
+      ],
+      "added_at": "2026-12-16T00:53:31+00:00",
+      "last_requested_at": "2026-12-16T00:53:31+00:00",
+      "published_at": "2026-12-14",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.22704": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.22704",
+      "original_url": "https://arxiv.org/abs/2612.22704",
+      "title": "An $n^{3/5}$ localization-delocalization transition at the upper spectral edge of band random graphs",
+      "notes": [
+        "notes/arxiv_2612.22704_An_n_3_5_localization-delocalization_transiti_21a01ca82f.md"
+      ],
+      "added_at": "2026-12-16T00:53:31+00:00",
+      "last_requested_at": "2026-12-16T00:53:31+00:00",
+      "published_at": "2026-12-14",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.22678": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.22678",
+      "original_url": "https://arxiv.org/abs/2612.22678",
+      "title": "Plasmons and quantum geometry in superconducting flat-band systems",
+      "notes": [
+        "notes/arxiv_2612.22678_Plasmons_and_quantum_geometry_in_superconduct_8955d87728.md"
+      ],
+      "added_at": "2026-12-16T00:53:31+00:00",
+      "last_requested_at": "2026-12-16T00:53:31+00:00",
+      "published_at": "2026-12-14",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1039/d6sc07094a/v2/review2": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1039/d6sc07094a/v2/review2",
+      "original_url": "https://doi.org/10.1039/d6sc07094a/v2/review2",
+      "title": "Review for \"Unlocking a ternary sulfide superionic conductor with liquid-like dynamics &lt;i&gt;via&lt;/i&gt; machine learning interatomic potential enabled structure search and phase diagram construction\"",
+      "notes": [
+        "notes/crossref_Review_for_Unlocking_a_ternary_sulfide_superi_2ee13831e8.md"
+      ],
+      "added_at": "2026-12-16T00:53:31+00:00",
+      "last_requested_at": "2026-12-16T00:53:31+00:00",
+      "published_at": "2026-11-16",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1039/d6sc07094a/v2/review1": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1039/d6sc07094a/v2/review1",
+      "original_url": "https://doi.org/10.1039/d6sc07094a/v2/review1",
+      "title": "Review for \"Unlocking a ternary sulfide superionic conductor with liquid-like dynamics &lt;i&gt;via&lt;/i&gt; machine learning interatomic potential enabled structure search and phase diagram construction\"",
+      "notes": [
+        "notes/crossref_Review_for_Unlocking_a_ternary_sulfide_superi_8675d78484.md"
+      ],
+      "added_at": "2026-12-16T00:53:31+00:00",
+      "last_requested_at": "2026-12-16T00:53:31+00:00",
+      "published_at": "2026-11-09",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1039/d6sc07094a/v1/review2": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1039/d6sc07094a/v1/review2",
+      "original_url": "https://doi.org/10.1039/d6sc07094a/v1/review2",
+      "title": "Review for \"Unlocking a ternary sulfide superionic conductor with liquid-like dynamics &lt;i&gt;via&lt;/i&gt; machine learning interatomic potential enabled structure search and phase diagram construction\"",
+      "notes": [
+        "notes/crossref_Review_for_Unlocking_a_ternary_sulfide_superi_4c68f83074.md"
+      ],
+      "added_at": "2026-12-16T00:53:31+00:00",
+      "last_requested_at": "2026-12-16T00:53:31+00:00",
+      "published_at": "2026-10-16",
+      "updated_at": ""
+    },
+    "https://doi.org/10.26434/chemrxiv.15008225/v2": {
+      "type": "chemrxiv",
+      "canonical_url": "https://doi.org/10.26434/chemrxiv.15008225/v2",
+      "original_url": "https://doi.org/10.26434/chemrxiv.15008225/v2",
+      "title": "LigninPAGE: Population-aware Generative Modeling of Lignin Ensembles for Atomistic Simulations",
+      "notes": [
+        "notes/chemrxiv_LigninPAGE_Population-aware_Generative_Modeli_75b4b85ee6.md"
+      ],
+      "added_at": "2026-12-16T00:53:31+00:00",
+      "last_requested_at": "2026-12-16T00:53:31+00:00",
+      "published_at": "2026-12-15",
+      "updated_at": ""
+    },
+    "https://huggingface.co/timelordraps/mace-materials-sim": {
+      "type": "huggingface_model",
+      "canonical_url": "https://huggingface.co/timelordraps/mace-materials-sim",
+      "original_url": "https://huggingface.co/TimeLordRaps/mace-materials-sim",
+      "title": "TimeLordRaps/mace-materials-sim",
+      "notes": [
+        "notes/huggingface_model_TimeLordRaps_mace-materials-sim_8662f68f93.md"
+      ],
+      "added_at": "2026-12-16T00:53:31+00:00",
+      "last_requested_at": "2026-12-16T00:53:31+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-15T15:04:02.000Z"
+    },
+    "https://huggingface.co/spaces/timelordraps/mace-materials-sim-demo": {
+      "type": "huggingface_space",
+      "canonical_url": "https://huggingface.co/spaces/timelordraps/mace-materials-sim-demo",
+      "original_url": "https://huggingface.co/spaces/TimeLordRaps/mace-materials-sim-demo",
+      "title": "TimeLordRaps/mace-materials-sim-demo",
+      "notes": [
+        "notes/huggingface_space_TimeLordRaps_mace-materials-sim-demo_4483030fc6.md"
+      ],
+      "added_at": "2026-12-16T00:53:31+00:00",
+      "last_requested_at": "2026-12-16T00:53:31+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-15T15:03:59.000Z"
     }
   }
 }
