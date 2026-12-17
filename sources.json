@@ -17278,6 +17278,253 @@
       "last_requested_at": "2026-12-16T23:18:48+00:00",
       "published_at": "2026-12-16",
       "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.26931": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.26931",
+      "original_url": "https://arxiv.org/abs/2612.26931",
+      "title": "2D-S$^{2}$CG: Structure- and Symmetry-Constrained Two-Dimensional Crystal Generation for Quantum Materials Design",
+      "notes": [
+        "notes/arxiv_2612.26931_2D-S_2_CG_Structure-_and_Symmetry-Constrained_c91e3b9eb4.md"
+      ],
+      "added_at": "2026-12-17T11:25:14+00:00",
+      "last_requested_at": "2026-12-17T11:25:14+00:00",
+      "published_at": "2026-12-16",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.26576": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.26576",
+      "original_url": "https://arxiv.org/abs/2612.26576",
+      "title": "2DTo3D: An Automated Machine-Learning Workflow for Exploring Compression-Induced Transformations of Layered Materials",
+      "notes": [
+        "notes/arxiv_2612.26576_2DTo3D_An_Automated_Machine-Learning_Workflow_a42bae01ad.md"
+      ],
+      "added_at": "2026-12-17T11:25:14+00:00",
+      "last_requested_at": "2026-12-17T11:25:14+00:00",
+      "published_at": "2026-12-16",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.25754": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.25754",
+      "original_url": "https://arxiv.org/abs/2612.25754",
+      "title": "Molecule-to-film discovery of hosts for n-type charge-generation layers in tandem OLEDs",
+      "notes": [
+        "notes/arxiv_2612.25754_Molecule-to-film_discovery_of_hosts_for_n-typ_9b6b1ce04f.md"
+      ],
+      "added_at": "2026-12-17T11:25:14+00:00",
+      "last_requested_at": "2026-12-17T11:25:14+00:00",
+      "published_at": "2026-12-16",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.25708": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.25708",
+      "original_url": "https://arxiv.org/abs/2612.25708",
+      "title": "phono3py-gpu: GPU-accelerated phonon thermal transport for materials screening and complex crystals",
+      "notes": [
+        "notes/arxiv_2612.25708_phono3py-gpu_GPU-accelerated_phonon_thermal_t_32bb40e6cf.md"
+      ],
+      "added_at": "2026-12-17T11:25:14+00:00",
+      "last_requested_at": "2026-12-17T11:25:14+00:00",
+      "published_at": "2026-12-16",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.26868": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.26868",
+      "original_url": "https://arxiv.org/abs/2612.26868",
+      "title": "Resolving Grain-Boundary Migration Kinetics in Nanocrystalline Metals through Machine Learning",
+      "notes": [
+        "notes/arxiv_2612.26868_Resolving_Grain-Boundary_Migration_Kinetics_i_4abe1a5f17.md"
+      ],
+      "added_at": "2026-12-17T11:25:14+00:00",
+      "last_requested_at": "2026-12-17T11:25:14+00:00",
+      "published_at": "2026-12-16",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.25848": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.25848",
+      "original_url": "https://arxiv.org/abs/2612.25848",
+      "title": "Spin-Lattice-Coupled Moiré Magnetism and Magnetic Bubble Blinking in Twisted Bilayer CrI$_3$",
+      "notes": [
+        "notes/arxiv_2612.25848_Spin-Lattice-Coupled_Moir_Magnetism_and_Magne_9effb90164.md"
+      ],
+      "added_at": "2026-12-17T11:25:14+00:00",
+      "last_requested_at": "2026-12-17T11:25:14+00:00",
+      "published_at": "2026-12-16",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.25761": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.25761",
+      "original_url": "https://arxiv.org/abs/2612.25761",
+      "title": "Multi-objective molecular inverse design through weighted and autonomous preference optimization",
+      "notes": [
+        "notes/arxiv_2612.25761_Multi-objective_molecular_inverse_design_thro_c1ddf75181.md"
+      ],
+      "added_at": "2026-12-17T11:25:14+00:00",
+      "last_requested_at": "2026-12-17T11:25:14+00:00",
+      "published_at": "2026-12-16",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.25500": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.25500",
+      "original_url": "https://arxiv.org/abs/2612.25500",
+      "title": "Machine-learning solute-defect binding energies across the periodic table",
+      "notes": [
+        "notes/arxiv_2612.25500_Machine-learning_solute-defect_binding_energi_991a38f1f8.md"
+      ],
+      "added_at": "2026-12-17T11:25:14+00:00",
+      "last_requested_at": "2026-12-17T11:25:14+00:00",
+      "published_at": "2026-12-15",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.24694": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.24694",
+      "original_url": "https://arxiv.org/abs/2612.24694",
+      "title": "Machine-learning inference of high-order moiré modulations in van der Waals heterostructures",
+      "notes": [
+        "notes/arxiv_2612.24694_Machine-learning_inference_of_high-order_moir_03a67e5e23.md"
+      ],
+      "added_at": "2026-12-17T11:25:14+00:00",
+      "last_requested_at": "2026-12-17T11:25:14+00:00",
+      "published_at": "2026-12-15",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.24484": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.24484",
+      "original_url": "https://arxiv.org/abs/2612.24484",
+      "title": "Learning Fermi surfaces from quasiparticle interference with conditional generative diffusion models",
+      "notes": [
+        "notes/arxiv_2612.24484_Learning_Fermi_surfaces_from_quasiparticle_in_8488534d1b.md"
+      ],
+      "added_at": "2026-12-17T11:25:14+00:00",
+      "last_requested_at": "2026-12-17T11:25:14+00:00",
+      "published_at": "2026-12-15",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.24185": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.24185",
+      "original_url": "https://arxiv.org/abs/2612.24185",
+      "title": "Symmetry-Breaking Polar Phonons for Low-Electric-Field Control of Magnetic Domains in Monolayer NiI$_2$",
+      "notes": [
+        "notes/arxiv_2612.24185_Symmetry-Breaking_Polar_Phonons_for_Low-Elect_f80a14cb6f.md"
+      ],
+      "added_at": "2026-12-17T11:25:14+00:00",
+      "last_requested_at": "2026-12-17T11:25:14+00:00",
+      "published_at": "2026-12-15",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.24180": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.24180",
+      "original_url": "https://arxiv.org/abs/2612.24180",
+      "title": "Self-Iterating Scientific Agent for Electronic-Structure and Quantum-Transport Research: Chirality-Wide Case Study on Carbon Nanotubes",
+      "notes": [
+        "notes/arxiv_2612.24180_Self-Iterating_Scientific_Agent_for_Electroni_30655608ce.md"
+      ],
+      "added_at": "2026-12-17T11:25:14+00:00",
+      "last_requested_at": "2026-12-17T11:25:14+00:00",
+      "published_at": "2026-12-15",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.27210": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.27210",
+      "original_url": "https://arxiv.org/abs/2612.27210",
+      "title": "Image to Code to Image: Bridging the Photorealism Gap with Coding Agent Harness",
+      "notes": [
+        "notes/arxiv_2612.27210_Image_to_Code_to_Image_Bridging_the_Photoreal_e1add93cc7.md"
+      ],
+      "added_at": "2026-12-17T11:25:14+00:00",
+      "last_requested_at": "2026-12-17T11:25:14+00:00",
+      "published_at": "2026-12-16",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.26398": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.26398",
+      "original_url": "https://arxiv.org/abs/2612.26398",
+      "title": "Chemistry and System Size Determine the Deployment of Fine-Tuned NEP89 and MatterSim Potentials",
+      "notes": [
+        "notes/arxiv_2612.26398_Chemistry_and_System_Size_Determine_the_Deplo_6652988627.md"
+      ],
+      "added_at": "2026-12-17T11:25:14+00:00",
+      "last_requested_at": "2026-12-17T11:25:14+00:00",
+      "published_at": "2026-12-16",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.26093": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.26093",
+      "original_url": "https://arxiv.org/abs/2612.26093",
+      "title": "Cross-Modal Prior-Guided Training with Visual Foundation Models for Unsupervised LiDAR Point Cloud Registration",
+      "notes": [
+        "notes/arxiv_2612.26093_Cross-Modal_Prior-Guided_Training_with_Visual_be2afbc223.md"
+      ],
+      "added_at": "2026-12-17T11:25:14+00:00",
+      "last_requested_at": "2026-12-17T11:25:14+00:00",
+      "published_at": "2026-12-16",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1038/s43588-026-01106-6": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1038/s43588-026-01106-6",
+      "original_url": "https://doi.org/10.1038/s43588-026-01106-6",
+      "title": "Transferable machine learning interatomic potential for Pd-catalyzed cross-coupling reactions",
+      "notes": [
+        "notes/crossref_Transferable_machine_learning_interatomic_pot_4be5441c7d.md"
+      ],
+      "added_at": "2026-12-17T11:25:14+00:00",
+      "last_requested_at": "2026-12-17T11:25:14+00:00",
+      "published_at": "2026-12-17",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1021/acs.jcim.6c03686": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1021/acs.jcim.6c03686",
+      "original_url": "https://doi.org/10.1021/acs.jcim.6c03686",
+      "title": "Benchmarking Universal Machine-Learning Interatomic Potentials for Temperature-Dependent Elasticity of Binary and High-Entropy Refractory Carbides",
+      "notes": [
+        "notes/crossref_Benchmarking_Universal_Machine-Learning_Inter_6f7ec3d7ec.md"
+      ],
+      "added_at": "2026-12-17T11:25:14+00:00",
+      "last_requested_at": "2026-12-17T11:25:14+00:00",
+      "published_at": "2026-12-17",
+      "updated_at": ""
+    },
+    "https://doi.org/10.55092/aimat20260017": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.55092/aimat20260017",
+      "original_url": "https://doi.org/10.55092/aimat20260017",
+      "title": "Machine-learning interatomic potentials for atomistic simulations of low-dimensional material growth: from cluster evolution to two-dimensional epitaxy",
+      "notes": [
+        "notes/crossref_Machine-learning_interatomic_potentials_for_a_23bf32e748.md"
+      ],
+      "added_at": "2026-12-17T11:25:14+00:00",
+      "last_requested_at": "2026-12-17T11:25:14+00:00",
+      "published_at": "2026-12-17",
+      "updated_at": ""
+    },
+    "https://doi.org/10.26434/chemrxiv.15014199/v1": {
+      "type": "chemrxiv",
+      "canonical_url": "https://doi.org/10.26434/chemrxiv.15014199/v1",
+      "original_url": "https://doi.org/10.26434/chemrxiv.15014199/v1",
+      "title": "Size-and Composition-Dependent Hydrogen Evolution Activity of Fe–Ni and Fe–Ni–Pt Nanoparticles: Insights from a PSO–MACE–DFT Workflow and Electronic Structure Analysis",
+      "notes": [
+        "notes/chemrxiv_Size-and_Composition-Dependent_Hydrogen_Evolu_893900e06f.md"
+      ],
+      "added_at": "2026-12-17T11:25:14+00:00",
+      "last_requested_at": "2026-12-17T11:25:14+00:00",
+      "published_at": "2026-12-17",
+      "updated_at": ""
     }
   }
 }
