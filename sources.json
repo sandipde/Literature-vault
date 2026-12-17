@@ -17525,6 +17525,19 @@
       "last_requested_at": "2026-12-17T11:25:14+00:00",
       "published_at": "2026-12-17",
       "updated_at": ""
+    },
+    "https://doi.org/10.21203/rs.3.rs-11931813/v1": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.21203/rs.3.rs-11931813/v1",
+      "original_url": "https://doi.org/10.21203/rs.3.rs-11931813/v1",
+      "title": "Variable stoichiometry machine-learned potential for doped uranium oxide grain boundary reconstructions",
+      "notes": [
+        "notes/crossref_Variable_stoichiometry_machine-learned_potent_04cd6be5d8.md"
+      ],
+      "added_at": "2026-12-17T20:54:11+00:00",
+      "last_requested_at": "2026-12-17T20:54:11+00:00",
+      "published_at": "2026-12-17",
+      "updated_at": ""
     }
   }
 }
