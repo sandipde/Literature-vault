@@ -17577,6 +17577,162 @@
       "last_requested_at": "2026-12-18T09:31:59+00:00",
       "published_at": "2026-12-17",
       "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.29382": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.29382",
+      "original_url": "https://arxiv.org/abs/2612.29382",
+      "title": "Local natural orbital coupled-cluster theory with gradients I: Analytical formalism and implementation",
+      "notes": [
+        "notes/arxiv_2612.29382_Local_natural_orbital_coupled-cluster_theory__531b6359a7.md"
+      ],
+      "added_at": "2026-12-18T10:55:02+00:00",
+      "last_requested_at": "2026-12-18T10:55:02+00:00",
+      "published_at": "2026-12-17",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.28723": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.28723",
+      "original_url": "https://arxiv.org/abs/2612.28723",
+      "title": "Towards more accurate transferable machine-learned interatomic potentials: chemistry-dependent errors in organic liquid thermodynamics",
+      "notes": [
+        "notes/arxiv_2612.28723_Towards_more_accurate_transferable_machine-le_880fa4cd16.md"
+      ],
+      "added_at": "2026-12-18T10:55:02+00:00",
+      "last_requested_at": "2026-12-18T10:55:02+00:00",
+      "published_at": "2026-12-17",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.28211": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.28211",
+      "original_url": "https://arxiv.org/abs/2612.28211",
+      "title": "Ewaldian Dualectics",
+      "notes": [
+        "notes/arxiv_2612.28211_Ewaldian_Dualectics_eed245ed1f.md"
+      ],
+      "added_at": "2026-12-18T10:55:02+00:00",
+      "last_requested_at": "2026-12-18T10:55:02+00:00",
+      "published_at": "2026-12-17",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.29308": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.29308",
+      "original_url": "https://arxiv.org/abs/2612.29308",
+      "title": "Comparing approaches to screening for cognitive impairment during sleep studies in the George B. Moody PhysioNet Challenge 2026",
+      "notes": [
+        "notes/arxiv_2612.29308_Comparing_approaches_to_screening_for_cogniti_467e666fba.md"
+      ],
+      "added_at": "2026-12-18T10:55:02+00:00",
+      "last_requested_at": "2026-12-18T10:55:02+00:00",
+      "published_at": "2026-12-17",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.29217": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.29217",
+      "original_url": "https://arxiv.org/abs/2612.29217",
+      "title": "Large language models tailor political information to users' stated and inferred beliefs",
+      "notes": [
+        "notes/arxiv_2612.29217_Large_language_models_tailor_political_inform_1c9fbae8a2.md"
+      ],
+      "added_at": "2026-12-18T10:55:02+00:00",
+      "last_requested_at": "2026-12-18T10:55:02+00:00",
+      "published_at": "2026-12-17",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.29092": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.29092",
+      "original_url": "https://arxiv.org/abs/2612.29092",
+      "title": "Mosaic: Improving Out-of-Distribution Detection in Vision Transformers with Patch Representations",
+      "notes": [
+        "notes/arxiv_2612.29092_Mosaic_Improving_Out-of-Distribution_Detectio_2567c29dbe.md"
+      ],
+      "added_at": "2026-12-18T10:55:02+00:00",
+      "last_requested_at": "2026-12-18T10:55:02+00:00",
+      "published_at": "2026-12-17",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.27987": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.27987",
+      "original_url": "https://arxiv.org/abs/2612.27987",
+      "title": "Tabular foundation models for multi-objective Bayesian optimization in materials design",
+      "notes": [
+        "notes/arxiv_2612.27987_Tabular_foundation_models_for_multi-objective_cd960933aa.md"
+      ],
+      "added_at": "2026-12-18T10:55:02+00:00",
+      "last_requested_at": "2026-12-18T10:55:02+00:00",
+      "published_at": "2026-12-17",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.27896": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.27896",
+      "original_url": "https://arxiv.org/abs/2612.27896",
+      "title": "NOMUS-preview, A Neural Operator Model for Universal Simulation",
+      "notes": [
+        "notes/arxiv_2612.27896_NOMUS-preview_A_Neural_Operator_Model_for_Uni_d8c2de262d.md"
+      ],
+      "added_at": "2026-12-18T10:55:02+00:00",
+      "last_requested_at": "2026-12-18T10:55:02+00:00",
+      "published_at": "2026-12-17",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1039/d6dd00446f": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1039/d6dd00446f",
+      "original_url": "https://doi.org/10.1039/d6dd00446f",
+      "title": "Fast training of bespoke Open Force Field valence parameters using machine learning interatomic potentials",
+      "notes": [
+        "notes/crossref_Fast_training_of_bespoke_Open_Force_Field_val_9c86cc405a.md"
+      ],
+      "added_at": "2026-12-18T10:55:02+00:00",
+      "last_requested_at": "2026-12-18T10:55:02+00:00",
+      "published_at": "2027",
+      "updated_at": ""
+    },
+    "https://doi.org/10.26434/chemrxiv.15008329/v2": {
+      "type": "chemrxiv",
+      "canonical_url": "https://doi.org/10.26434/chemrxiv.15008329/v2",
+      "original_url": "https://doi.org/10.26434/chemrxiv.15008329/v2",
+      "title": "A dynamic active-site water molecule drives the photocatalysis in fatty acid photodecarboxylase",
+      "notes": [
+        "notes/chemrxiv_A_dynamic_active-site_water_molecule_drives_t_065d1ab58b.md"
+      ],
+      "added_at": "2026-12-18T10:55:02+00:00",
+      "last_requested_at": "2026-12-18T10:55:02+00:00",
+      "published_at": "2026-12-18",
+      "updated_at": ""
+    },
+    "https://doi.org/10.26434/chemrxiv.15014359/v1": {
+      "type": "chemrxiv",
+      "canonical_url": "https://doi.org/10.26434/chemrxiv.15014359/v1",
+      "original_url": "https://doi.org/10.26434/chemrxiv.15014359/v1",
+      "title": "Design and Synthesis of a Novel Titanium-Based Ceramic Matrix Catalyst: Efficient Charge Separation and Photocatalytic Removal of Bromophenol Blue",
+      "notes": [
+        "notes/chemrxiv_Design_and_Synthesis_of_a_Novel_Titanium-Base_b376fb5ac7.md"
+      ],
+      "added_at": "2026-12-18T10:55:02+00:00",
+      "last_requested_at": "2026-12-18T10:55:02+00:00",
+      "published_at": "2026-12-18",
+      "updated_at": ""
+    },
+    "https://gitlab.com/knmi-oss/retina/retina": {
+      "type": "gitlab",
+      "canonical_url": "https://gitlab.com/knmi-oss/retina/retina",
+      "original_url": "https://gitlab.com/KNMI-OSS/retina/retina",
+      "title": "KNMI-OSS/retina/retina",
+      "notes": [
+        "notes/gitlab_KNMI-OSS_retina_retina_f33732d012.md"
+      ],
+      "added_at": "2026-12-18T10:55:02+00:00",
+      "last_requested_at": "2026-12-18T10:55:02+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-18T10:45:15.139Z"
     }
   }
 }
