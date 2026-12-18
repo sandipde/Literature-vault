@@ -17538,6 +17538,19 @@
       "last_requested_at": "2026-12-17T20:54:11+00:00",
       "published_at": "2026-12-17",
       "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.26332": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.26332",
+      "original_url": "https://arxiv.org/html/2612.26332v1",
+      "title": "Universal machine-learning potentials for solvation chemistry with r2SCAN accuracy",
+      "notes": [
+        "notes/277_Universal_machine-learning_potentials_for_solvatio.md"
+      ],
+      "added_at": "2026-12-18T03:24:26+00:00",
+      "last_requested_at": "2026-12-18T03:24:26+00:00",
+      "published_at": "",
+      "updated_at": ""
     }
   }
 }
