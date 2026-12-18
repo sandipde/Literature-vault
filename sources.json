@@ -17746,6 +17746,71 @@
       "last_requested_at": "2026-12-18T16:17:44+00:00",
       "published_at": "",
       "updated_at": "2026-12-18T16:17:34Z"
+    },
+    "https://arxiv.org/abs/2612.27597": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.27597",
+      "original_url": "https://arxiv.org/abs/2612.27597",
+      "title": "Configurational clustering before first principles labeling enables compact machine-learning interatomic potential datasets",
+      "notes": [
+        "notes/arxiv_2612.27597_Configurational_clustering_before_first_princ_9a510c11bb.md"
+      ],
+      "added_at": "2026-12-18T20:55:19+00:00",
+      "last_requested_at": "2026-12-18T20:55:19+00:00",
+      "published_at": "2026-12-16",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.29050": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.29050",
+      "original_url": "https://arxiv.org/abs/2612.29050",
+      "title": "Stepwise Refinement and Label-Free Error Ranking for Kohn-Sham Hamiltonians",
+      "notes": [
+        "notes/arxiv_2612.29050_Stepwise_Refinement_and_Label-Free_Error_Rank_2491532af4.md"
+      ],
+      "added_at": "2026-12-18T20:55:19+00:00",
+      "last_requested_at": "2026-12-18T20:55:19+00:00",
+      "published_at": "2026-12-17",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.28676": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.28676",
+      "original_url": "https://arxiv.org/abs/2612.28676",
+      "title": "Universal charge-density model for predicting the electronic structure of high-pressure materials",
+      "notes": [
+        "notes/arxiv_2612.28676_Universal_charge-density_model_for_predicting_e263128bb5.md"
+      ],
+      "added_at": "2026-12-18T20:55:19+00:00",
+      "last_requested_at": "2026-12-18T20:55:19+00:00",
+      "published_at": "2026-12-17",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.27316": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.27316",
+      "original_url": "https://arxiv.org/abs/2612.27316",
+      "title": "Generative Diffusion Surrogate for Atomistic Cyclic Fracture at SiC-SiC Bonded Interfaces",
+      "notes": [
+        "notes/arxiv_2612.27316_Generative_Diffusion_Surrogate_for_Atomistic__6d7e9e0da3.md"
+      ],
+      "added_at": "2026-12-18T20:55:19+00:00",
+      "last_requested_at": "2026-12-18T20:55:19+00:00",
+      "published_at": "2026-12-16",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.26436": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.26436",
+      "original_url": "https://arxiv.org/abs/2612.26436",
+      "title": "FieldForge: A Pretraining and Post-Training Framework for Flow-Based Crystal Generation",
+      "notes": [
+        "notes/arxiv_2612.26436_FieldForge_A_Pretraining_and_Post-Training_Fr_3b5bcc8615.md"
+      ],
+      "added_at": "2026-12-18T20:55:19+00:00",
+      "last_requested_at": "2026-12-18T20:55:19+00:00",
+      "published_at": "2026-12-16",
+      "updated_at": ""
     }
   }
 }
