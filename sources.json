@@ -17564,6 +17564,19 @@
       "last_requested_at": "2026-12-18T09:24:32+00:00",
       "published_at": "",
       "updated_at": "2026-12-15T15:37:14Z"
+    },
+    "https://doi.org/10.1103/jd7f-xy22": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1103/jd7f-xy22",
+      "original_url": "https://journals.aps.org/prxenergy/abstract/10.1103/jd7f-xy22",
+      "title": "Predicting Accurate Solid-State Thermodynamics Is Easier than You Think",
+      "notes": [
+        "notes/279_Predicting_Accurate_Solid-State_Thermodynamics_Is_.md"
+      ],
+      "added_at": "2026-12-18T09:31:59+00:00",
+      "last_requested_at": "2026-12-18T09:31:59+00:00",
+      "published_at": "2026-12-17",
+      "updated_at": ""
     }
   }
 }
