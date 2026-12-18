@@ -17551,6 +17551,19 @@
       "last_requested_at": "2026-12-18T03:24:26+00:00",
       "published_at": "",
       "updated_at": ""
+    },
+    "https://github.com/microsoft/agensh": {
+      "type": "github",
+      "canonical_url": "https://github.com/microsoft/agensh",
+      "original_url": "https://github.com/microsoft/Agensh",
+      "title": "microsoft/Agensh",
+      "notes": [
+        "notes/278_microsoft_Agensh.md"
+      ],
+      "added_at": "2026-12-18T09:24:32+00:00",
+      "last_requested_at": "2026-12-18T09:24:32+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-15T15:37:14Z"
     }
   }
 }
