@@ -17863,6 +17863,32 @@
       "last_requested_at": "2026-12-19T10:26:41+00:00",
       "published_at": "",
       "updated_at": "2026-12-18T21:17:34.042Z"
+    },
+    "https://doi.org/10.1109/cvpr54509.2026.01056": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1109/cvpr54509.2026.01056",
+      "original_url": "https://doi.org/10.1109/cvpr54509.2026.01056",
+      "title": "Assignment-Driven Hash Learning in a Hyper-Semantic Space for On-the-Fly Category Discovery",
+      "notes": [
+        "notes/crossref_Assignment-Driven_Hash_Learning_in_a_Hyper-Se_ca66fc0b44.md"
+      ],
+      "added_at": "2026-12-19T20:00:34+00:00",
+      "last_requested_at": "2026-12-19T20:00:34+00:00",
+      "published_at": "2026-06",
+      "updated_at": ""
+    },
+    "https://gitlab.com/khazlabz/placer": {
+      "type": "gitlab",
+      "canonical_url": "https://gitlab.com/khazlabz/placer",
+      "original_url": "https://gitlab.com/khazlabz/placer",
+      "title": "khazlabz/placer",
+      "notes": [
+        "notes/gitlab_khazlabz_placer_c7d99fa903.md"
+      ],
+      "added_at": "2026-12-19T20:00:34+00:00",
+      "last_requested_at": "2026-12-19T20:00:34+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-19T19:25:56.335Z"
     }
   }
 }
