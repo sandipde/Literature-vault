@@ -17824,6 +17824,45 @@
       "last_requested_at": "2026-12-19T04:13:37+00:00",
       "published_at": "",
       "updated_at": ""
+    },
+    "https://doi.org/10.1088/1361-648x/aed0fe": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1088/1361-648x/aed0fe",
+      "original_url": "https://doi.org/10.1088/1361-648x/aed0fe",
+      "title": "Dynamics and transport in LiF using classical and machine learned interatomic potentials",
+      "notes": [
+        "notes/crossref_Dynamics_and_transport_in_LiF_using_classical_3a342251fc.md"
+      ],
+      "added_at": "2026-12-19T10:26:41+00:00",
+      "last_requested_at": "2026-12-19T10:26:41+00:00",
+      "published_at": "2026-12-18",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1038/s41467-026-79891-x": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1038/s41467-026-79891-x",
+      "original_url": "https://doi.org/10.1038/s41467-026-79891-x",
+      "title": "Polarizable atomic multipoles for learning long-range electrostatics",
+      "notes": [
+        "notes/crossref_Polarizable_atomic_multipoles_for_learning_lo_325cf97c75.md"
+      ],
+      "added_at": "2026-12-19T10:26:41+00:00",
+      "last_requested_at": "2026-12-19T10:26:41+00:00",
+      "published_at": "2026-12-19",
+      "updated_at": ""
+    },
+    "https://gitlab.com/panmeek/battlemage-unified-freeze-fix": {
+      "type": "gitlab",
+      "canonical_url": "https://gitlab.com/panmeek/battlemage-unified-freeze-fix",
+      "original_url": "https://gitlab.com/panmeek/battlemage-unified-freeze-fix",
+      "title": "panmeek/battlemage-unified-freeze-fix",
+      "notes": [
+        "notes/gitlab_panmeek_battlemage-unified-freeze-fix_a1e5fbb30e.md"
+      ],
+      "added_at": "2026-12-19T10:26:41+00:00",
+      "last_requested_at": "2026-12-19T10:26:41+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-18T21:17:34.042Z"
     }
   }
 }
