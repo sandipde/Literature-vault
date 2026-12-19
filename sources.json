@@ -17811,6 +17811,19 @@
       "last_requested_at": "2026-12-18T20:55:19+00:00",
       "published_at": "2026-12-16",
       "updated_at": ""
+    },
+    "https://nature.com/articles/s41467-026-77080-4.pdf": {
+      "type": "web",
+      "canonical_url": "https://nature.com/articles/s41467-026-77080-4.pdf",
+      "original_url": "https://www.nature.com/articles/s41467-026-77080-4.pdf",
+      "title": "s41467-026-77080-4.pdf",
+      "notes": [
+        "notes/281_s41467-026-77080-4_pdf.md"
+      ],
+      "added_at": "2026-12-19T04:13:37+00:00",
+      "last_requested_at": "2026-12-19T04:13:37+00:00",
+      "published_at": "",
+      "updated_at": ""
     }
   }
 }
