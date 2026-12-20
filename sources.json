@@ -17889,6 +17889,19 @@
       "last_requested_at": "2026-12-19T20:00:34+00:00",
       "published_at": "",
       "updated_at": "2026-12-19T19:25:56.335Z"
+    },
+    "https://github.com/tielixir/blender-anything": {
+      "type": "github",
+      "canonical_url": "https://github.com/tielixir/blender-anything",
+      "original_url": "https://github.com/TiElixir/blender-anything",
+      "title": "TiElixir/blender-anything",
+      "notes": [
+        "notes/282_TiElixir_blender-anything.md"
+      ],
+      "added_at": "2026-12-20T10:51:39+00:00",
+      "last_requested_at": "2026-12-20T10:51:39+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-18T18:14:00Z"
     }
   }
 }
