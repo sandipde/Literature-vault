@@ -18045,6 +18045,32 @@
       "last_requested_at": "2026-12-21T12:32:49+00:00",
       "published_at": "",
       "updated_at": "2026-12-21T02:24:08.000Z"
+    },
+    "https://doi.org/10.1021/acs.chemrev.6c00401": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1021/acs.chemrev.6c00401",
+      "original_url": "https://doi.org/10.1021/acs.chemrev.6c00401",
+      "title": "Machine Learning Interatomic Potentials for Accurate, Large-Scale Simulations of Materials",
+      "notes": [
+        "notes/crossref_Machine_Learning_Interatomic_Potentials_for_A_8ebf53957a.md"
+      ],
+      "added_at": "2026-12-21T23:24:52+00:00",
+      "last_requested_at": "2026-12-21T23:24:52+00:00",
+      "published_at": "2026-12-21",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1039/d6dd00352d": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1039/d6dd00352d",
+      "original_url": "https://doi.org/10.1039/d6dd00352d",
+      "title": "E(3)-VERDE: A 3D-Equivariant Neural Network for the Complete Ground- and Excited-State Redox Landscape of Organic Photocatalysts",
+      "notes": [
+        "notes/crossref_E_3_-VERDE_A_3D-Equivariant_Neural_Network_fo_098722be5c.md"
+      ],
+      "added_at": "2026-12-21T23:24:52+00:00",
+      "last_requested_at": "2026-12-21T23:24:52+00:00",
+      "published_at": "2027",
+      "updated_at": ""
     }
   }
 }
