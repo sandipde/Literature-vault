@@ -17967,6 +17967,84 @@
       "last_requested_at": "2026-12-21T07:52:51+00:00",
       "published_at": "1972-08-04",
       "updated_at": ""
+    },
+    "https://doi.org/10.26434/chemrxiv.15014565/v1": {
+      "type": "chemrxiv",
+      "canonical_url": "https://doi.org/10.26434/chemrxiv.15014565/v1",
+      "original_url": "https://doi.org/10.26434/chemrxiv.15014565/v1",
+      "title": "CatalyticSkills: An Agent-Executable Framework for Machine Learning Interatomic Potential-Driven Homogeneous Catalyst Design and Evaluation",
+      "notes": [
+        "notes/crossref_CatalyticSkills_An_Agent-Executable_Framework_fb616d0cb8.md"
+      ],
+      "added_at": "2026-12-21T12:32:49+00:00",
+      "last_requested_at": "2026-12-21T12:32:49+00:00",
+      "published_at": "2026-12-21",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1002/aisy.70706": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1002/aisy.70706",
+      "original_url": "https://doi.org/10.1002/aisy.70706",
+      "title": "When Does a Foundation Model Help? Process‐Specific Reliability of Machine‐Learned Interatomic Potentials",
+      "notes": [
+        "notes/crossref_When_Does_a_Foundation_Model_Help_Process_Spe_01440b1376.md"
+      ],
+      "added_at": "2026-12-21T12:32:49+00:00",
+      "last_requested_at": "2026-12-21T12:32:49+00:00",
+      "published_at": "2026-12-20",
+      "updated_at": ""
+    },
+    "https://doi.org/10.26434/chemrxiv.15014523/v1": {
+      "type": "chemrxiv",
+      "canonical_url": "https://doi.org/10.26434/chemrxiv.15014523/v1",
+      "original_url": "https://doi.org/10.26434/chemrxiv.15014523/v1",
+      "title": "Comparing reaction free energy profiles via data-efficient adaptation of general-purpose interatomic potentials",
+      "notes": [
+        "notes/crossref_Comparing_reaction_free_energy_profiles_via_d_3a5a4892ed.md"
+      ],
+      "added_at": "2026-12-21T12:32:49+00:00",
+      "last_requested_at": "2026-12-21T12:32:49+00:00",
+      "published_at": "2026-12-21",
+      "updated_at": ""
+    },
+    "https://doi.org/10.26434/chemrxiv.15013453/v2": {
+      "type": "chemrxiv",
+      "canonical_url": "https://doi.org/10.26434/chemrxiv.15013453/v2",
+      "original_url": "https://doi.org/10.26434/chemrxiv.15013453/v2",
+      "title": "Separating Solute Alignment from Internal Sampling: Relative Solvation Free Energies with Empirical and Machine-Learned Potentials",
+      "notes": [
+        "notes/chemrxiv_Separating_Solute_Alignment_from_Internal_Sam_1f718eae40.md"
+      ],
+      "added_at": "2026-12-21T12:32:49+00:00",
+      "last_requested_at": "2026-12-21T12:32:49+00:00",
+      "published_at": "2026-12-21",
+      "updated_at": ""
+    },
+    "https://huggingface.co/datasets/mingxiangli/frontierphysics-alt-surface-rearrangement-across-interatomic-potentials": {
+      "type": "huggingface_dataset",
+      "canonical_url": "https://huggingface.co/datasets/mingxiangli/frontierphysics-alt-surface-rearrangement-across-interatomic-potentials",
+      "original_url": "https://huggingface.co/datasets/MingxiangLi/frontierphysics-alt-surface-rearrangement-across-interatomic-potentials",
+      "title": "MingxiangLi/frontierphysics-alt-surface-rearrangement-across-interatomic-potentials",
+      "notes": [
+        "notes/huggingface_dataset_MingxiangLi_frontierphysics-alt-surface-rearr_6ed404b46e.md"
+      ],
+      "added_at": "2026-12-21T12:32:49+00:00",
+      "last_requested_at": "2026-12-21T12:32:49+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-21T02:23:44.000Z"
+    },
+    "https://huggingface.co/datasets/mingxiangli/frontierphysics-alt-radial-velocity-long-range-orbital-forecasts-under-annual-aliases-238": {
+      "type": "huggingface_dataset",
+      "canonical_url": "https://huggingface.co/datasets/mingxiangli/frontierphysics-alt-radial-velocity-long-range-orbital-forecasts-under-annual-aliases-238",
+      "original_url": "https://huggingface.co/datasets/MingxiangLi/frontierphysics-alt-radial-velocity-long-range-orbital-forecasts-under-annual-aliases-238",
+      "title": "MingxiangLi/frontierphysics-alt-radial-velocity-long-range-orbital-forecasts-under-annual-aliases-238",
+      "notes": [
+        "notes/huggingface_dataset_MingxiangLi_frontierphysics-alt-radial-veloci_df30b3d376.md"
+      ],
+      "added_at": "2026-12-21T12:32:49+00:00",
+      "last_requested_at": "2026-12-21T12:32:49+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-21T02:24:08.000Z"
     }
   }
 }
