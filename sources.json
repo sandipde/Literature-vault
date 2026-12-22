@@ -18071,6 +18071,149 @@
       "last_requested_at": "2026-12-21T23:24:52+00:00",
       "published_at": "2027",
       "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.35169": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.35169",
+      "original_url": "https://arxiv.org/abs/2612.35169",
+      "title": "A unifying approach to generative denoising and classical and quantum annealing",
+      "notes": [
+        "notes/arxiv_2612.35169_A_unifying_approach_to_generative_denoising_a_efeaf83cbc.md"
+      ],
+      "added_at": "2026-12-22T12:22:54+00:00",
+      "last_requested_at": "2026-12-22T12:22:54+00:00",
+      "published_at": "2026-12-21",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.34656": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.34656",
+      "original_url": "https://arxiv.org/abs/2612.34656",
+      "title": "MACE-MPC: A Transferable Machine-Learning Interatomic Potential for Monolayer-Protected Metal Nanoclusters",
+      "notes": [
+        "notes/arxiv_2612.34656_MACE-MPC_A_Transferable_Machine-Learning_Inte_686814dc5d.md"
+      ],
+      "added_at": "2026-12-22T12:22:54+00:00",
+      "last_requested_at": "2026-12-22T12:22:54+00:00",
+      "published_at": "2026-12-21",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.34090": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.34090",
+      "original_url": "https://arxiv.org/abs/2612.34090",
+      "title": "Machine-Learned Polymorph Energetics and Phase Selection in Hafnia",
+      "notes": [
+        "notes/arxiv_2612.34090_Machine-Learned_Polymorph_Energetics_and_Phas_e5d04f5555.md"
+      ],
+      "added_at": "2026-12-22T12:22:54+00:00",
+      "last_requested_at": "2026-12-22T12:22:54+00:00",
+      "published_at": "2026-12-21",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.35400": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.35400",
+      "original_url": "https://arxiv.org/abs/2612.35400",
+      "title": "Atomistic Origins of Band-Gap Evolution in GeSn Alloys from Many-Body Calculations",
+      "notes": [
+        "notes/arxiv_2612.35400_Atomistic_Origins_of_Band-Gap_Evolution_in_Ge_646e50107a.md"
+      ],
+      "added_at": "2026-12-22T12:22:54+00:00",
+      "last_requested_at": "2026-12-22T12:22:54+00:00",
+      "published_at": "2026-12-21",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.35359": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.35359",
+      "original_url": "https://arxiv.org/abs/2612.35359",
+      "title": "Total action integral, Landen isogeny and the Widom corner for a family of elliptic Painlevé VI solutions",
+      "notes": [
+        "notes/arxiv_2612.35359_Total_action_integral_Landen_isogeny_and_the__b06de23686.md"
+      ],
+      "added_at": "2026-12-22T12:22:54+00:00",
+      "last_requested_at": "2026-12-22T12:22:54+00:00",
+      "published_at": "2026-12-21",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.35350": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.35350",
+      "original_url": "https://arxiv.org/abs/2612.35350",
+      "title": "Project MoMaInf: Towards Scaling and Standardizing Sandbox Infrastructure for Embodied Agents",
+      "notes": [
+        "notes/arxiv_2612.35350_Project_MoMaInf_Towards_Scaling_and_Standardi_b0b6e17901.md"
+      ],
+      "added_at": "2026-12-22T12:22:54+00:00",
+      "last_requested_at": "2026-12-22T12:22:54+00:00",
+      "published_at": "2026-12-21",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.34393": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.34393",
+      "original_url": "https://arxiv.org/abs/2612.34393",
+      "title": "Deep learning Kohn--Sham potentials for spectrally stable electronic structure and response",
+      "notes": [
+        "notes/arxiv_2612.34393_Deep_learning_Kohn--Sham_potentials_for_spect_2e4e275b9a.md"
+      ],
+      "added_at": "2026-12-22T12:22:54+00:00",
+      "last_requested_at": "2026-12-22T12:22:54+00:00",
+      "published_at": "2026-12-21",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1021/acs.chemmater.6c02411.s001": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1021/acs.chemmater.6c02411.s001",
+      "original_url": "https://doi.org/10.1021/acs.chemmater.6c02411.s001",
+      "title": "Assessing Universal Machine-Learned Interatomic Potentials for Carbon Capture Simulations",
+      "notes": [
+        "notes/crossref_Assessing_Universal_Machine-Learned_Interatom_c586c5c1ba.md"
+      ],
+      "added_at": "2026-12-22T12:22:54+00:00",
+      "last_requested_at": "2026-12-22T12:22:54+00:00",
+      "published_at": "2026-12-22",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1016/j.commatsci.2026.115348": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1016/j.commatsci.2026.115348",
+      "original_url": "https://doi.org/10.1016/j.commatsci.2026.115348",
+      "title": "Phase diagram construction using universal machine learning interatomic potentials",
+      "notes": [
+        "notes/crossref_Phase_diagram_construction_using_universal_ma_0899d6f369.md"
+      ],
+      "added_at": "2026-12-22T12:22:54+00:00",
+      "last_requested_at": "2026-12-22T12:22:54+00:00",
+      "published_at": "2027-01",
+      "updated_at": ""
+    },
+    "https://doi.org/10.26434/chemrxiv.15014719/v1": {
+      "type": "chemrxiv",
+      "canonical_url": "https://doi.org/10.26434/chemrxiv.15014719/v1",
+      "original_url": "https://doi.org/10.26434/chemrxiv.15014719/v1",
+      "title": "Accelerated Discovery and Atomistic Validation of Refractory High-Entropy Alloys in the Al-Cr-Mo-Nb-Ti-Zr System via Physics-Informed Screening and Graph Neural Network Potentials",
+      "notes": [
+        "notes/crossref_Accelerated_Discovery_and_Atomistic_Validatio_1e9e6681e4.md"
+      ],
+      "added_at": "2026-12-22T12:22:54+00:00",
+      "last_requested_at": "2026-12-22T12:22:54+00:00",
+      "published_at": "2026-12-22",
+      "updated_at": ""
+    },
+    "https://doi.org/10.26434/chemrxiv.15014729/v1": {
+      "type": "chemrxiv",
+      "canonical_url": "https://doi.org/10.26434/chemrxiv.15014729/v1",
+      "original_url": "https://doi.org/10.26434/chemrxiv.15014729/v1",
+      "title": "Efficient Reaction-Intermediate-Informed Fine-Tuning (RIIFT) of Foundation",
+      "notes": [
+        "notes/chemrxiv_Efficient_Reaction-Intermediate-Informed_Fine_ef87bc4a98.md"
+      ],
+      "added_at": "2026-12-22T12:22:54+00:00",
+      "last_requested_at": "2026-12-22T12:22:54+00:00",
+      "published_at": "2026-12-22",
+      "updated_at": ""
     }
   }
 }
