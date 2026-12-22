@@ -18214,6 +18214,214 @@
       "last_requested_at": "2026-12-22T12:22:54+00:00",
       "published_at": "2026-12-22",
       "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.33914": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.33914",
+      "original_url": "https://arxiv.org/abs/2612.33914",
+      "title": "A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration",
+      "notes": [
+        "notes/arxiv_2612.33914_A_Scale-Normalized_Riemannian_Descriptor_Metr_4eea38d6b4.md"
+      ],
+      "added_at": "2026-12-22T21:48:00+00:00",
+      "last_requested_at": "2026-12-22T21:48:00+00:00",
+      "published_at": "2026-12-21",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.33792": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.33792",
+      "original_url": "https://arxiv.org/abs/2612.33792",
+      "title": "Rate Is Not Transport: Proton-Transfer Correlations Limit Hydroxide Diffusion under Water Scarcity",
+      "notes": [
+        "notes/arxiv_2612.33792_Rate_Is_Not_Transport_Proton-Transfer_Correla_026435854c.md"
+      ],
+      "added_at": "2026-12-22T21:48:00+00:00",
+      "last_requested_at": "2026-12-22T21:48:00+00:00",
+      "published_at": "2026-12-21",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.33414": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.33414",
+      "original_url": "https://arxiv.org/abs/2612.33414",
+      "title": "Human-AI design of a force-supervised 16-parameter reaction density functional",
+      "notes": [
+        "notes/arxiv_2612.33414_Human-AI_design_of_a_force-supervised_16-para_35de8117b8.md"
+      ],
+      "added_at": "2026-12-22T21:48:00+00:00",
+      "last_requested_at": "2026-12-22T21:48:00+00:00",
+      "published_at": "2026-12-20",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.35451": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.35451",
+      "original_url": "https://arxiv.org/abs/2612.35451",
+      "title": "$χ_0$: Empirical Laws Guide Atomistic Modeling at Scale",
+      "notes": [
+        "notes/arxiv_2612.35451_0_Empirical_Laws_Guide_Atomistic_Modeling_at__763421a825.md"
+      ],
+      "added_at": "2026-12-22T21:48:00+00:00",
+      "last_requested_at": "2026-12-22T21:48:00+00:00",
+      "published_at": "2026-12-21",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.35239": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.35239",
+      "original_url": "https://arxiv.org/abs/2612.35239",
+      "title": "Efficient learning for accurate modeling large pore zeolites and the response to temperature and pressure",
+      "notes": [
+        "notes/arxiv_2612.35239_Efficient_learning_for_accurate_modeling_larg_306ede398c.md"
+      ],
+      "added_at": "2026-12-22T21:48:00+00:00",
+      "last_requested_at": "2026-12-22T21:48:00+00:00",
+      "published_at": "2026-12-21",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.34988": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.34988",
+      "original_url": "https://arxiv.org/abs/2612.34988",
+      "title": "Charting the electronic structure of experimentally known inorganic crystals",
+      "notes": [
+        "notes/arxiv_2612.34988_Charting_the_electronic_structure_of_experime_6883453107.md"
+      ],
+      "added_at": "2026-12-22T21:48:00+00:00",
+      "last_requested_at": "2026-12-22T21:48:00+00:00",
+      "published_at": "2026-12-21",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.34559": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.34559",
+      "original_url": "https://arxiv.org/abs/2612.34559",
+      "title": "Quantum-Aware Fifth-Generation High-Dimensional Neural Network Potentials",
+      "notes": [
+        "notes/arxiv_2612.34559_Quantum-Aware_Fifth-Generation_High-Dimension_f570b8c3ca.md"
+      ],
+      "added_at": "2026-12-22T21:48:00+00:00",
+      "last_requested_at": "2026-12-22T21:48:00+00:00",
+      "published_at": "2026-12-21",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.34484": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.34484",
+      "original_url": "https://arxiv.org/abs/2612.34484",
+      "title": "MAGMATOMIX/UMD: a parallel package for the analysis of molecular-dynamics simulations of melts and fluids",
+      "notes": [
+        "notes/arxiv_2612.34484_MAGMATOMIX_UMD_a_parallel_package_for_the_ana_7ce1d799b4.md"
+      ],
+      "added_at": "2026-12-22T21:48:00+00:00",
+      "last_requested_at": "2026-12-22T21:48:00+00:00",
+      "published_at": "2026-12-21",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.33916": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.33916",
+      "original_url": "https://arxiv.org/abs/2612.33916",
+      "title": "NextHAM-V2: Accurate and Symmetry-Exact Hamiltonian Learning for Quantum Responses across the Periodic Table",
+      "notes": [
+        "notes/arxiv_2612.33916_NextHAM-V2_Accurate_and_Symmetry-Exact_Hamilt_3f8ed795ef.md"
+      ],
+      "added_at": "2026-12-22T21:48:00+00:00",
+      "last_requested_at": "2026-12-22T21:48:00+00:00",
+      "published_at": "2026-12-21",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.33421": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.33421",
+      "original_url": "https://arxiv.org/abs/2612.33421",
+      "title": "Large-scale Unified Integration and Structural Archive of Solid-State Electrolyte Databases Enabled by Retrieval-Augmented Generation (RAG)",
+      "notes": [
+        "notes/arxiv_2612.33421_Large-scale_Unified_Integration_and_Structura_dff4b3b2d5.md"
+      ],
+      "added_at": "2026-12-22T21:48:00+00:00",
+      "last_requested_at": "2026-12-22T21:48:00+00:00",
+      "published_at": "2026-12-20",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.33361": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.33361",
+      "original_url": "https://arxiv.org/abs/2612.33361",
+      "title": "Staged Crystal Generation for Structure Prediction and Bandgap-Guided Discovery",
+      "notes": [
+        "notes/arxiv_2612.33361_Staged_Crystal_Generation_for_Structure_Predi_71ead357c9.md"
+      ],
+      "added_at": "2026-12-22T21:48:00+00:00",
+      "last_requested_at": "2026-12-22T21:48:00+00:00",
+      "published_at": "2026-12-20",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1021/acs.jctc.6c01914.s001": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1021/acs.jctc.6c01914.s001",
+      "original_url": "https://doi.org/10.1021/acs.jctc.6c01914.s001",
+      "title": "Conservation-Resolved Error Decomposition: A Benchmark Axis for Electronic-Structure Methods and Machine-Learned Interatomic Potentials",
+      "notes": [
+        "notes/crossref_Conservation-Resolved_Error_Decomposition_A_B_d8f4b47063.md"
+      ],
+      "added_at": "2026-12-22T21:48:00+00:00",
+      "last_requested_at": "2026-12-22T21:48:00+00:00",
+      "published_at": "2026-12-22",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1109/icftic72439.2026.11830089": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1109/icftic72439.2026.11830089",
+      "original_url": "https://doi.org/10.1109/icftic72439.2026.11830089",
+      "title": "ETHER: Heterogeneous Physical Atomic Representations for Machine-Learned Interatomic Potentials",
+      "notes": [
+        "notes/crossref_ETHER_Heterogeneous_Physical_Atomic_Represent_ba1af4eebe.md"
+      ],
+      "added_at": "2026-12-22T21:48:00+00:00",
+      "last_requested_at": "2026-12-22T21:48:00+00:00",
+      "published_at": "2026-10",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1021/acs.jctc.6c01990": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1021/acs.jctc.6c01990",
+      "original_url": "https://doi.org/10.1021/acs.jctc.6c01990",
+      "title": "Machine-Learned Interatomic Forces as Inference-Time Physical Guidance for All-Atom Diffusion Peptide Design",
+      "notes": [
+        "notes/crossref_Machine-Learned_Interatomic_Forces_as_Inferen_f0dc7d2f95.md"
+      ],
+      "added_at": "2026-12-22T21:48:00+00:00",
+      "last_requested_at": "2026-12-22T21:48:00+00:00",
+      "published_at": "2026-12-22",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1021/acs.jctc.6c01566.s001": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1021/acs.jctc.6c01566.s001",
+      "original_url": "https://doi.org/10.1021/acs.jctc.6c01566.s001",
+      "title": "Transfer Learning of Equivariant Interatomic Potentials across Numerical Fidelity Levels in Periodic DFT",
+      "notes": [
+        "notes/crossref_Transfer_Learning_of_Equivariant_Interatomic__514ce9adc4.md"
+      ],
+      "added_at": "2026-12-22T21:48:00+00:00",
+      "last_requested_at": "2026-12-22T21:48:00+00:00",
+      "published_at": "2026-12-22",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1021/acsnano.6c20227.s001": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1021/acsnano.6c20227.s001",
+      "original_url": "https://doi.org/10.1021/acsnano.6c20227.s001",
+      "title": "Exploring Secondary Phase Formation at the Solid-Electrolyte/Cathode Interface from Machine-Learning-Accelerated Atomistic Simulations",
+      "notes": [
+        "notes/crossref_Exploring_Secondary_Phase_Formation_at_the_So_5954962754.md"
+      ],
+      "added_at": "2026-12-22T21:48:00+00:00",
+      "last_requested_at": "2026-12-22T21:48:00+00:00",
+      "published_at": "2026-12-22",
+      "updated_at": ""
     }
   }
 }
