@@ -18422,6 +18422,149 @@
       "last_requested_at": "2026-12-22T21:48:00+00:00",
       "published_at": "2026-12-22",
       "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.37703": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.37703",
+      "original_url": "https://arxiv.org/abs/2612.37703",
+      "title": "Economised open path integrals for nuclear momentum distributions",
+      "notes": [
+        "notes/arxiv_2612.37703_Economised_open_path_integrals_for_nuclear_mo_cf2cf6412f.md"
+      ],
+      "added_at": "2026-12-23T11:57:59+00:00",
+      "last_requested_at": "2026-12-23T11:57:59+00:00",
+      "published_at": "2026-12-22",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.36891": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.36891",
+      "original_url": "https://arxiv.org/abs/2612.36891",
+      "title": "Explicit Long-Range Electrostatics in GRACE via Learned Born Effective Charges",
+      "notes": [
+        "notes/arxiv_2612.36891_Explicit_Long-Range_Electrostatics_in_GRACE_v_42c4731b2b.md"
+      ],
+      "added_at": "2026-12-23T11:57:59+00:00",
+      "last_requested_at": "2026-12-23T11:57:59+00:00",
+      "published_at": "2026-12-22",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.37579": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.37579",
+      "original_url": "https://arxiv.org/abs/2612.37579",
+      "title": "Online Load Balancing under Symmetric Norms",
+      "notes": [
+        "notes/arxiv_2612.37579_Online_Load_Balancing_under_Symmetric_Norms_1e8b28494d.md"
+      ],
+      "added_at": "2026-12-23T11:57:59+00:00",
+      "last_requested_at": "2026-12-23T11:57:59+00:00",
+      "published_at": "2026-12-22",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.37306": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.37306",
+      "original_url": "https://arxiv.org/abs/2612.37306",
+      "title": "Ego4Wrist: What the Wrist Sees from Egocentric Videos",
+      "notes": [
+        "notes/arxiv_2612.37306_Ego4Wrist_What_the_Wrist_Sees_from_Egocentric_e97f457c86.md"
+      ],
+      "added_at": "2026-12-23T11:57:59+00:00",
+      "last_requested_at": "2026-12-23T11:57:59+00:00",
+      "published_at": "2026-12-22",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.37162": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.37162",
+      "original_url": "https://arxiv.org/abs/2612.37162",
+      "title": "Equilibrium and functional inequalities for colloidal Ornstein-Uhlenbeck dynamics with pair interactions",
+      "notes": [
+        "notes/arxiv_2612.37162_Equilibrium_and_functional_inequalities_for_c_9ddacb939b.md"
+      ],
+      "added_at": "2026-12-23T11:57:59+00:00",
+      "last_requested_at": "2026-12-23T11:57:59+00:00",
+      "published_at": "2026-12-22",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.37106": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.37106",
+      "original_url": "https://arxiv.org/abs/2612.37106",
+      "title": "CatPaw: an agentic system for computational catalysis through graph engineering",
+      "notes": [
+        "notes/arxiv_2612.37106_CatPaw_an_agentic_system_for_computational_ca_353425b62f.md"
+      ],
+      "added_at": "2026-12-23T11:57:59+00:00",
+      "last_requested_at": "2026-12-23T11:57:59+00:00",
+      "published_at": "2026-12-22",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1016/j.commatsci.2026.115325": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1016/j.commatsci.2026.115325",
+      "original_url": "https://doi.org/10.1016/j.commatsci.2026.115325",
+      "title": "From atomistic properties to strength predictions: Benchmarking pre-trained GRACE interatomic potentials for fcc Ni, CoNi, and CoNiV",
+      "notes": [
+        "notes/crossref_From_atomistic_properties_to_strength_predict_1cd44ca2b0.md"
+      ],
+      "added_at": "2026-12-23T11:57:59+00:00",
+      "last_requested_at": "2026-12-23T11:57:59+00:00",
+      "published_at": "2027-01",
+      "updated_at": ""
+    },
+    "https://doi.org/10.26434/chemrxiv.15014523/v2": {
+      "type": "chemrxiv",
+      "canonical_url": "https://doi.org/10.26434/chemrxiv.15014523/v2",
+      "original_url": "https://doi.org/10.26434/chemrxiv.15014523/v2",
+      "title": "Comparing reaction free energy profiles via data-efficient adaptation of general-purpose interatomic potentials",
+      "notes": [
+        "notes/crossref_Comparing_reaction_free_energy_profiles_via_d_afbdb8eb1f.md"
+      ],
+      "added_at": "2026-12-23T11:57:59+00:00",
+      "last_requested_at": "2026-12-23T11:57:59+00:00",
+      "published_at": "2026-12-23",
+      "updated_at": ""
+    },
+    "https://doi.org/10.26434/chemrxiv.15012574/v2": {
+      "type": "chemrxiv",
+      "canonical_url": "https://doi.org/10.26434/chemrxiv.15012574/v2",
+      "original_url": "https://doi.org/10.26434/chemrxiv.15012574/v2",
+      "title": "Accuracy and Limits of Pretrained Interatomic Potentials Across Molecular Reaction Pathways",
+      "notes": [
+        "notes/chemrxiv_Accuracy_and_Limits_of_Pretrained_Interatomic_99d21eaf03.md"
+      ],
+      "added_at": "2026-12-23T11:57:59+00:00",
+      "last_requested_at": "2026-12-23T11:57:59+00:00",
+      "published_at": "2026-12-23",
+      "updated_at": ""
+    },
+    "https://doi.org/10.26434/chemrxiv.15014801/v1": {
+      "type": "chemrxiv",
+      "canonical_url": "https://doi.org/10.26434/chemrxiv.15014801/v1",
+      "original_url": "https://doi.org/10.26434/chemrxiv.15014801/v1",
+      "title": "Quantitative Solid-State NMR for Direct Measurement of Biomolecular Adsorption Capacity on Particulate Surfaces",
+      "notes": [
+        "notes/chemrxiv_Quantitative_Solid-State_NMR_for_Direct_Measu_29ea208e87.md"
+      ],
+      "added_at": "2026-12-23T11:57:59+00:00",
+      "last_requested_at": "2026-12-23T11:57:59+00:00",
+      "published_at": "2026-12-23",
+      "updated_at": ""
+    },
+    "https://huggingface.co/rhyanbarrett/x-mace-foundations": {
+      "type": "huggingface_model",
+      "canonical_url": "https://huggingface.co/rhyanbarrett/x-mace-foundations",
+      "original_url": "https://huggingface.co/RhyanBarrett/X-MACE-foundations",
+      "title": "RhyanBarrett/X-MACE-foundations",
+      "notes": [
+        "notes/huggingface_model_RhyanBarrett_X-MACE-foundations_e37f9a31b4.md"
+      ],
+      "added_at": "2026-12-23T11:57:59+00:00",
+      "last_requested_at": "2026-12-23T11:57:59+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-23T09:36:35.000Z"
     }
   }
 }
