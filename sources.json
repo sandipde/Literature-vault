@@ -18825,6 +18825,45 @@
       "last_requested_at": "2026-12-24T12:04:48+00:00",
       "published_at": "",
       "updated_at": "2026-12-24T04:03:19.898Z"
+    },
+    "https://doi.org/10.1021/acs.jpclett.6c03411.s001": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1021/acs.jpclett.6c03411.s001",
+      "original_url": "https://doi.org/10.1021/acs.jpclett.6c03411.s001",
+      "title": "Can Universal Machine-Learning Interatomic Potentials Capture Small Polarons? A Geometry-Based Benchmark in Transition-Metal Oxides",
+      "notes": [
+        "notes/crossref_Can_Universal_Machine-Learning_Interatomic_Po_2b7cb61e80.md"
+      ],
+      "added_at": "2026-12-24T21:47:37+00:00",
+      "last_requested_at": "2026-12-24T21:47:37+00:00",
+      "published_at": "2026-12-24",
+      "updated_at": ""
+    },
+    "https://doi.org/10.21203/rs.3.rs-12063938/v1": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.21203/rs.3.rs-12063938/v1",
+      "original_url": "https://doi.org/10.21203/rs.3.rs-12063938/v1",
+      "title": "Certifiable equivariant motif flow and torque readout for frustrated magnetism",
+      "notes": [
+        "notes/crossref_Certifiable_equivariant_motif_flow_and_torque_ad0794a13c.md"
+      ],
+      "added_at": "2026-12-24T21:47:37+00:00",
+      "last_requested_at": "2026-12-24T21:47:37+00:00",
+      "published_at": "2026-12-24",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1021/acsanm.6c03788": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1021/acsanm.6c03788",
+      "original_url": "https://doi.org/10.1021/acsanm.6c03788",
+      "title": "Cross-Geometry Transferability Assessment of Universal Machine Learning Interatomic Potentials: From Bulk Materials to Atomic Nanowires",
+      "notes": [
+        "notes/crossref_Cross-Geometry_Transferability_Assessment_of__ac9f8f914d.md"
+      ],
+      "added_at": "2026-12-24T21:47:37+00:00",
+      "last_requested_at": "2026-12-24T21:47:37+00:00",
+      "published_at": "2026-12-24",
+      "updated_at": ""
     }
   }
 }
