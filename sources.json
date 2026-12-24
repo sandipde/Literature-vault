@@ -18604,6 +18604,227 @@
       "last_requested_at": "2026-12-23T21:47:34+00:00",
       "published_at": "2026-12-23",
       "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.38193": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.38193",
+      "original_url": "https://arxiv.org/abs/2612.38193",
+      "title": "Water-Oxide Interfaces: The Role of Surface Chemistry, pH Environments and Density Functionals from \\emph{Ab initio} Molecular Dynamics",
+      "notes": [
+        "notes/arxiv_2612.38193_Water-Oxide_Interfaces_The_Role_of_Surface_Ch_8c437f378e.md"
+      ],
+      "added_at": "2026-12-24T12:04:48+00:00",
+      "last_requested_at": "2026-12-24T12:04:48+00:00",
+      "published_at": "2026-12-23",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.38088": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.38088",
+      "original_url": "https://arxiv.org/abs/2612.38088",
+      "title": "Phase Diagram Construction Using Universal Machine Learning Interatomic Potentials",
+      "notes": [
+        "notes/arxiv_2612.38088_Phase_Diagram_Construction_Using_Universal_Ma_435e693d20.md"
+      ],
+      "added_at": "2026-12-24T12:04:48+00:00",
+      "last_requested_at": "2026-12-24T12:04:48+00:00",
+      "published_at": "2026-12-23",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.37977": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.37977",
+      "original_url": "https://arxiv.org/abs/2612.37977",
+      "title": "Revisiting special quasirandom structures and small sets of ordered structures",
+      "notes": [
+        "notes/arxiv_2612.37977_Revisiting_special_quasirandom_structures_and_d74317b3c8.md"
+      ],
+      "added_at": "2026-12-24T12:04:48+00:00",
+      "last_requested_at": "2026-12-24T12:04:48+00:00",
+      "published_at": "2026-12-22",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.39695": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.39695",
+      "original_url": "https://arxiv.org/abs/2612.39695",
+      "title": "Navigating the Diffraction Efficiency vs. Damage Resistance Trade-off in Hybrid Pulse Compression Gratings using Machine Learning",
+      "notes": [
+        "notes/arxiv_2612.39695_Navigating_the_Diffraction_Efficiency_vs_Dama_dc92cf419e.md"
+      ],
+      "added_at": "2026-12-24T12:04:48+00:00",
+      "last_requested_at": "2026-12-24T12:04:48+00:00",
+      "published_at": "2026-12-23",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.39387": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.39387",
+      "original_url": "https://arxiv.org/abs/2612.39387",
+      "title": "Toward autonomous curation of large-scale thermoelectric plot data",
+      "notes": [
+        "notes/arxiv_2612.39387_Toward_autonomous_curation_of_large-scale_the_34538886c2.md"
+      ],
+      "added_at": "2026-12-24T12:04:48+00:00",
+      "last_requested_at": "2026-12-24T12:04:48+00:00",
+      "published_at": "2026-12-23",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.38313": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.38313",
+      "original_url": "https://arxiv.org/abs/2612.38313",
+      "title": "Discovering Hidden Nanoscale Features with Agent-Reviewed Active Learning Across Heterogeneous Parameter Spaces in Autonomous Microscopy",
+      "notes": [
+        "notes/arxiv_2612.38313_Discovering_Hidden_Nanoscale_Features_with_Ag_e0e8fe1205.md"
+      ],
+      "added_at": "2026-12-24T12:04:48+00:00",
+      "last_requested_at": "2026-12-24T12:04:48+00:00",
+      "published_at": "2026-12-23",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.37864": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.37864",
+      "original_url": "https://arxiv.org/abs/2612.37864",
+      "title": "Predicting Correlated Disordered Nanowire Networks from Local to Global Heterogeneity",
+      "notes": [
+        "notes/arxiv_2612.37864_Predicting_Correlated_Disordered_Nanowire_Net_765954ae1e.md"
+      ],
+      "added_at": "2026-12-24T12:04:48+00:00",
+      "last_requested_at": "2026-12-24T12:04:48+00:00",
+      "published_at": "2026-12-22",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.37614": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.37614",
+      "original_url": "https://arxiv.org/abs/2612.37614",
+      "title": "Multimodal Autonomous Exploration of the Time-Temperature Parameter Space for Thin-Film Solid-State Metal Dealloying",
+      "notes": [
+        "notes/arxiv_2612.37614_Multimodal_Autonomous_Exploration_of_the_Time_1b1198da6f.md"
+      ],
+      "added_at": "2026-12-24T12:04:48+00:00",
+      "last_requested_at": "2026-12-24T12:04:48+00:00",
+      "published_at": "2026-12-22",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.37287": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.37287",
+      "original_url": "https://arxiv.org/abs/2612.37287",
+      "title": "Model-Free Stability Rules in Intermetallics from Simple Geometrical Packing",
+      "notes": [
+        "notes/arxiv_2612.37287_Model-Free_Stability_Rules_in_Intermetallics__97916defce.md"
+      ],
+      "added_at": "2026-12-24T12:04:48+00:00",
+      "last_requested_at": "2026-12-24T12:04:48+00:00",
+      "published_at": "2026-12-22",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.39751": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.39751",
+      "original_url": "https://arxiv.org/abs/2612.39751",
+      "title": "Continuous Best-Response Dynamics in Concave Games",
+      "notes": [
+        "notes/arxiv_2612.39751_Continuous_Best-Response_Dynamics_in_Concave__922a5cedea.md"
+      ],
+      "added_at": "2026-12-24T12:04:48+00:00",
+      "last_requested_at": "2026-12-24T12:04:48+00:00",
+      "published_at": "2026-12-23",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.39644": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.39644",
+      "original_url": "https://arxiv.org/abs/2612.39644",
+      "title": "A Stable Aqueous Silver/Silver Chloride Reference Electrode with an Operational Temperature Window from 233K to 353K for Extreme Environments and Space Applications",
+      "notes": [
+        "notes/arxiv_2612.39644_A_Stable_Aqueous_Silver_Silver_Chloride_Refer_6597fb0ede.md"
+      ],
+      "added_at": "2026-12-24T12:04:48+00:00",
+      "last_requested_at": "2026-12-24T12:04:48+00:00",
+      "published_at": "2026-12-23",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.39244": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.39244",
+      "original_url": "https://arxiv.org/abs/2612.39244",
+      "title": "Buckling-PIKAN: An energy-based Kolmogorov-Arnold network for post-buckling analysis",
+      "notes": [
+        "notes/arxiv_2612.39244_Buckling-PIKAN_An_energy-based_Kolmogorov-Arn_c3e919dcb8.md"
+      ],
+      "added_at": "2026-12-24T12:04:48+00:00",
+      "last_requested_at": "2026-12-24T12:04:48+00:00",
+      "published_at": "2026-12-23",
+      "updated_at": ""
+    },
+    "https://doi.org/10.26434/chemrxiv.15014829/v1": {
+      "type": "chemrxiv",
+      "canonical_url": "https://doi.org/10.26434/chemrxiv.15014829/v1",
+      "original_url": "https://doi.org/10.26434/chemrxiv.15014829/v1",
+      "title": "GenPaCH: MLIP-Driven Crystal Structure Prediction with Generation-based Parent Selection and a Contact-Based Descriptor",
+      "notes": [
+        "notes/crossref_GenPaCH_MLIP-Driven_Crystal_Structure_Predict_f02b5b0fe3.md"
+      ],
+      "added_at": "2026-12-24T12:04:48+00:00",
+      "last_requested_at": "2026-12-24T12:04:48+00:00",
+      "published_at": "2026-12-24",
+      "updated_at": ""
+    },
+    "https://doi.org/10.26434/chemrxiv.15014875/v1": {
+      "type": "chemrxiv",
+      "canonical_url": "https://doi.org/10.26434/chemrxiv.15014875/v1",
+      "original_url": "https://doi.org/10.26434/chemrxiv.15014875/v1",
+      "title": "Which atoms hold the ligand? PEG diamine on Bi–Pt nanoparticles for radiotherapy, from DFT and the fine-tuned MACE-MH-1 machine-learning foundation potential",
+      "notes": [
+        "notes/crossref_Which_atoms_hold_the_ligand_PEG_diamine_on_Bi_400d34581d.md"
+      ],
+      "added_at": "2026-12-24T12:04:48+00:00",
+      "last_requested_at": "2026-12-24T12:04:48+00:00",
+      "published_at": "2026-12-24",
+      "updated_at": ""
+    },
+    "https://doi.org/10.21203/rs.3.rs-12219686/v1": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.21203/rs.3.rs-12219686/v1",
+      "original_url": "https://doi.org/10.21203/rs.3.rs-12219686/v1",
+      "title": "Latent self-consistent electron density from interatomic potentials",
+      "notes": [
+        "notes/crossref_Latent_self-consistent_electron_density_from__ed0e6e86e4.md"
+      ],
+      "added_at": "2026-12-24T12:04:48+00:00",
+      "last_requested_at": "2026-12-24T12:04:48+00:00",
+      "published_at": "2026-12-24",
+      "updated_at": ""
+    },
+    "https://gitlab.com/tgmaxson-group/nequip-jet-triton": {
+      "type": "gitlab",
+      "canonical_url": "https://gitlab.com/tgmaxson-group/nequip-jet-triton",
+      "original_url": "https://gitlab.com/tgmaxson-group/nequip-jet-triton",
+      "title": "tgmaxson-group/nequip-jet-triton",
+      "notes": [
+        "notes/gitlab_tgmaxson-group_nequip-jet-triton_bb9d259989.md"
+      ],
+      "added_at": "2026-12-24T12:04:48+00:00",
+      "last_requested_at": "2026-12-24T12:04:48+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-24T02:55:50.521Z"
+    },
+    "https://gitlab.com/2black0/k230-adaptive-vio": {
+      "type": "gitlab",
+      "canonical_url": "https://gitlab.com/2black0/k230-adaptive-vio",
+      "original_url": "https://gitlab.com/2black0/k230-adaptive-vio",
+      "title": "2black0/k230-adaptive-vio",
+      "notes": [
+        "notes/gitlab_2black0_k230-adaptive-vio_780d85a5ed.md"
+      ],
+      "added_at": "2026-12-24T12:04:48+00:00",
+      "last_requested_at": "2026-12-24T12:04:48+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-24T04:03:19.898Z"
     }
   }
 }
