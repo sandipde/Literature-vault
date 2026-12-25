@@ -18994,6 +18994,97 @@
       "last_requested_at": "2026-12-25T11:54:42+00:00",
       "published_at": "2026-12-25",
       "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.41092": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.41092",
+      "original_url": "https://arxiv.org/abs/2612.41092",
+      "title": "Lattice-preserving polarization rotation in $β''$-In$_2$Se$_3$ under electric field and interlayer sliding",
+      "notes": [
+        "notes/arxiv_2612.41092_Lattice-preserving_polarization_rotation_in_-_ab9f9d1388.md"
+      ],
+      "added_at": "2026-12-25T21:47:43+00:00",
+      "last_requested_at": "2026-12-25T21:47:43+00:00",
+      "published_at": "2026-12-24",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.41067": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.41067",
+      "original_url": "https://arxiv.org/abs/2612.41067",
+      "title": "DiffraCSP: Asynchronous Dual-Stream Flows for Crystal Generation and Diffraction Inversion",
+      "notes": [
+        "notes/arxiv_2612.41067_DiffraCSP_Asynchronous_Dual-Stream_Flows_for__b54a3f6212.md"
+      ],
+      "added_at": "2026-12-25T21:47:43+00:00",
+      "last_requested_at": "2026-12-25T21:47:43+00:00",
+      "published_at": "2026-12-24",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.40667": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.40667",
+      "original_url": "https://arxiv.org/abs/2612.40667",
+      "title": "Elastic constants of multi-component EAM alloys from single-trajectory stress fluctuations",
+      "notes": [
+        "notes/arxiv_2612.40667_Elastic_constants_of_multi-component_EAM_allo_e1d57bf2ff.md"
+      ],
+      "added_at": "2026-12-25T21:47:43+00:00",
+      "last_requested_at": "2026-12-25T21:47:43+00:00",
+      "published_at": "2026-12-24",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.40197": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.40197",
+      "original_url": "https://arxiv.org/abs/2612.40197",
+      "title": "When does a Cu-Zr glass start to remember its cooling rate? A temperature-resolved machine-learning test",
+      "notes": [
+        "notes/arxiv_2612.40197_When_does_a_Cu-Zr_glass_start_to_remember_its_93025b3896.md"
+      ],
+      "added_at": "2026-12-25T21:47:43+00:00",
+      "last_requested_at": "2026-12-25T21:47:43+00:00",
+      "published_at": "2026-12-24",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.39795": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.39795",
+      "original_url": "https://arxiv.org/abs/2612.39795",
+      "title": "Stacking-dependent vibrations and strain-driven band-gap crossovers in Janus carbon pnictide monolayers",
+      "notes": [
+        "notes/arxiv_2612.39795_Stacking-dependent_vibrations_and_strain-driv_63ef34fbb7.md"
+      ],
+      "added_at": "2026-12-25T21:47:43+00:00",
+      "last_requested_at": "2026-12-25T21:47:43+00:00",
+      "published_at": "2026-12-23",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1039/d6dd00446f/v1/review2": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1039/d6dd00446f/v1/review2",
+      "original_url": "https://doi.org/10.1039/d6dd00446f/v1/review2",
+      "title": "Review for \"Fast training of bespoke Open Force Field valence parameters using machine learning interatomic potentials\"",
+      "notes": [
+        "notes/crossref_Review_for_Fast_training_of_bespoke_Open_Forc_4f93f26efe.md"
+      ],
+      "added_at": "2026-12-25T21:47:43+00:00",
+      "last_requested_at": "2026-12-25T21:47:43+00:00",
+      "published_at": "2026-09-17",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.39970": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.39970",
+      "original_url": "https://arxiv.org/abs/2612.39970",
+      "title": "Dynamic catalysis is the opposite of kinetic proofreading",
+      "notes": [
+        "notes/arxiv_2612.39970_Dynamic_catalysis_is_the_opposite_of_kinetic__8cf1ff9e16.md"
+      ],
+      "added_at": "2026-12-25T21:47:43+00:00",
+      "last_requested_at": "2026-12-25T21:47:43+00:00",
+      "published_at": "2026-12-23",
+      "updated_at": ""
     }
   }
 }
