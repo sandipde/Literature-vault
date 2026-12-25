@@ -6,7 +6,7 @@ canonical_url: https://github.com/oxpig/specdeck
 captured_by: sandipde
 date: '2026-12-10'
 captured_at: '2026-12-10T14:23:35+00:00'
-last_requested: '2026-12-10T14:23:35+00:00'
+last_requested: '2026-12-25T05:35:03+00:00'
 issue: '266'
 status: to-read
 authors: []
