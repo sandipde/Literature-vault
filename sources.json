@@ -18877,6 +18877,123 @@
       "last_requested_at": "2026-12-25T05:44:29+00:00",
       "published_at": "",
       "updated_at": "2026-12-25T00:24:25Z"
+    },
+    "https://arxiv.org/abs/2612.41086": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.41086",
+      "original_url": "https://arxiv.org/abs/2612.41086",
+      "title": "DAIMON: label-free transfer learning for interatomic potentials and electronic couplings across chemical spaces",
+      "notes": [
+        "notes/arxiv_2612.41086_DAIMON_label-free_transfer_learning_for_inter_743414148b.md"
+      ],
+      "added_at": "2026-12-25T11:54:42+00:00",
+      "last_requested_at": "2026-12-25T11:54:42+00:00",
+      "published_at": "2026-12-24",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.40392": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.40392",
+      "original_url": "https://arxiv.org/abs/2612.40392",
+      "title": "Diversity-Aware Genetic Sampling with Machine Learned Interatomic Potential Aided Generative Low-Energy Structure Search of Chemically Disordered Alloy",
+      "notes": [
+        "notes/arxiv_2612.40392_Diversity-Aware_Genetic_Sampling_with_Machine_4798b68b69.md"
+      ],
+      "added_at": "2026-12-25T11:54:42+00:00",
+      "last_requested_at": "2026-12-25T11:54:42+00:00",
+      "published_at": "2026-12-24",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.41313": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.41313",
+      "original_url": "https://arxiv.org/abs/2612.41313",
+      "title": "Analytic strong-coupling expansion of the Hubbard model: high-order series in the thermodynamic limit and real-frequency spectra",
+      "notes": [
+        "notes/arxiv_2612.41313_Analytic_strong-coupling_expansion_of_the_Hub_4a6b92bb4b.md"
+      ],
+      "added_at": "2026-12-25T11:54:42+00:00",
+      "last_requested_at": "2026-12-25T11:54:42+00:00",
+      "published_at": "2026-12-24",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.41278": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.41278",
+      "original_url": "https://arxiv.org/abs/2612.41278",
+      "title": "RL4BEM: a Reinforcement Learning Framework for Building Energy Management",
+      "notes": [
+        "notes/arxiv_2612.41278_RL4BEM_a_Reinforcement_Learning_Framework_for_f1f2d92857.md"
+      ],
+      "added_at": "2026-12-25T11:54:42+00:00",
+      "last_requested_at": "2026-12-25T11:54:42+00:00",
+      "published_at": "2026-12-24",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.41232": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.41232",
+      "original_url": "https://arxiv.org/abs/2612.41232",
+      "title": "Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations",
+      "notes": [
+        "notes/arxiv_2612.41232_Discovery_of_Novel_Second-Order_Nonlinear_Opt_c02e4a06e5.md"
+      ],
+      "added_at": "2026-12-25T11:54:42+00:00",
+      "last_requested_at": "2026-12-25T11:54:42+00:00",
+      "published_at": "2026-12-24",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1039/d6dd00446f/v2/review1": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1039/d6dd00446f/v2/review1",
+      "original_url": "https://doi.org/10.1039/d6dd00446f/v2/review1",
+      "title": "Review for \"Fast training of bespoke Open Force Field valence parameters using machine learning interatomic potentials\"",
+      "notes": [
+        "notes/crossref_Review_for_Fast_training_of_bespoke_Open_Forc_b3b875e979.md"
+      ],
+      "added_at": "2026-12-25T11:54:42+00:00",
+      "last_requested_at": "2026-12-25T11:54:42+00:00",
+      "published_at": "2026-12-03",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1039/d6dd00446f/v2/review2": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1039/d6dd00446f/v2/review2",
+      "original_url": "https://doi.org/10.1039/d6dd00446f/v2/review2",
+      "title": "Review for \"Fast training of bespoke Open Force Field valence parameters using machine learning interatomic potentials\"",
+      "notes": [
+        "notes/crossref_Review_for_Fast_training_of_bespoke_Open_Forc_3bfdc6e723.md"
+      ],
+      "added_at": "2026-12-25T11:54:42+00:00",
+      "last_requested_at": "2026-12-25T11:54:42+00:00",
+      "published_at": "2026-12-04",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1039/d6dd00446f/v1/review1": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1039/d6dd00446f/v1/review1",
+      "original_url": "https://doi.org/10.1039/d6dd00446f/v1/review1",
+      "title": "Review for \"Fast training of bespoke Open Force Field valence parameters using machine learning interatomic potentials\"",
+      "notes": [
+        "notes/crossref_Review_for_Fast_training_of_bespoke_Open_Forc_da89c63da4.md"
+      ],
+      "added_at": "2026-12-25T11:54:42+00:00",
+      "last_requested_at": "2026-12-25T11:54:42+00:00",
+      "published_at": "2026-08-14",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1021/acsanm.6c03788.s001": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1021/acsanm.6c03788.s001",
+      "original_url": "https://doi.org/10.1021/acsanm.6c03788.s001",
+      "title": "Cross-Geometry Transferability Assessment of Universal Machine Learning Interatomic Potentials: From bulk materials to atomic nanowires",
+      "notes": [
+        "notes/crossref_Cross-Geometry_Transferability_Assessment_of__38b0c270bf.md"
+      ],
+      "added_at": "2026-12-25T11:54:42+00:00",
+      "last_requested_at": "2026-12-25T11:54:42+00:00",
+      "published_at": "2026-12-25",
+      "updated_at": ""
     }
   }
 }
