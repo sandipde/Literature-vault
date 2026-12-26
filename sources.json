@@ -19111,6 +19111,19 @@
       "last_requested_at": "2026-12-26T10:46:21+00:00",
       "published_at": "",
       "updated_at": "2026-12-25T17:33:50Z"
+    },
+    "https://khervetools.com/tools/khervenote": {
+      "type": "web",
+      "canonical_url": "https://khervetools.com/tools/khervenote",
+      "original_url": "https://khervetools.com/tools/khervenote/",
+      "title": "KherveNote — free live transcription and note-taking app — Kherve Tools",
+      "notes": [
+        "notes/291_KherveNote_free_live_transcription_and_note-taking.md"
+      ],
+      "added_at": "2026-12-26T10:53:30+00:00",
+      "last_requested_at": "2026-12-26T10:53:30+00:00",
+      "published_at": "",
+      "updated_at": ""
     }
   }
 }
