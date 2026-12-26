@@ -6,7 +6,7 @@ canonical_url: https://github.com/khervefitting/khervefitting
 captured_by: sandipde
 date: '2026-11-19'
 captured_at: '2026-11-19T12:35:58+00:00'
-last_requested: '2026-11-19T12:35:58+00:00'
+last_requested: '2026-12-26T10:49:40+00:00'
 issue: '223'
 status: to-read
 authors: []
