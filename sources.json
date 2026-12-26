@@ -19085,6 +19085,19 @@
       "last_requested_at": "2026-12-25T21:47:43+00:00",
       "published_at": "2026-12-23",
       "updated_at": ""
+    },
+    "https://github.com/huggingface/funes": {
+      "type": "github",
+      "canonical_url": "https://github.com/huggingface/funes",
+      "original_url": "https://github.com/huggingface/funes",
+      "title": "GitHub - huggingface/funes: Durable, searchable memory of your past agent sessions. · GitHub",
+      "notes": [
+        "notes/288_GitHub_-_huggingface_funes_Durable_searchable_memo.md"
+      ],
+      "added_at": "2026-12-26T10:39:40+00:00",
+      "last_requested_at": "2026-12-26T10:39:40+00:00",
+      "published_at": "",
+      "updated_at": ""
     }
   }
 }
