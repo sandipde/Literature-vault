@@ -19098,6 +19098,19 @@
       "last_requested_at": "2026-12-26T10:39:40+00:00",
       "published_at": "",
       "updated_at": ""
+    },
+    "https://github.com/tmm-group/phonon-studio": {
+      "type": "github",
+      "canonical_url": "https://github.com/tmm-group/phonon-studio",
+      "original_url": "https://github.com/TMM-Group/Phonon-Studio",
+      "title": "TMM-Group/Phonon-Studio",
+      "notes": [
+        "notes/289_TMM-Group_Phonon-Studio.md"
+      ],
+      "added_at": "2026-12-26T10:46:21+00:00",
+      "last_requested_at": "2026-12-26T10:46:21+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-25T17:33:50Z"
     }
   }
 }
