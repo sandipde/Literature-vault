@@ -19124,6 +19124,19 @@
       "last_requested_at": "2026-12-26T10:53:30+00:00",
       "published_at": "",
       "updated_at": ""
+    },
+    "https://github.com/n8n-io/werk": {
+      "type": "github",
+      "canonical_url": "https://github.com/n8n-io/werk",
+      "original_url": "https://github.com/n8n-io/werk",
+      "title": "n8n-io/werk",
+      "notes": [
+        "notes/292_n8n-io_werk.md"
+      ],
+      "added_at": "2026-12-26T13:24:12+00:00",
+      "last_requested_at": "2026-12-26T13:24:12+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-26T13:18:41Z"
     }
   }
 }
