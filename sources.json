@@ -19150,6 +19150,32 @@
       "last_requested_at": "2026-12-26T16:35:57+00:00",
       "published_at": "",
       "updated_at": "2026-12-22T14:21:48Z"
+    },
+    "https://doi.org/10.83906/pss.2025.03.60881.54-25": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.83906/pss.2025.03.60881.54-25",
+      "original_url": "https://doi.org/10.83906/pss.2025.03.60881.54-25",
+      "title": "Construction of the interatomic potential of the ferroelectric barium titanate based on the temperature dependence of the heat capacity near the phase transition",
+      "notes": [
+        "notes/crossref_Construction_of_the_interatomic_potential_of__cd1beb33f0.md"
+      ],
+      "added_at": "2026-12-26T20:37:18+00:00",
+      "last_requested_at": "2026-12-26T20:37:18+00:00",
+      "published_at": "2025",
+      "updated_at": ""
+    },
+    "https://huggingface.co/asymmetricops/ksa-gdl-equivariant-permeability": {
+      "type": "huggingface_model",
+      "canonical_url": "https://huggingface.co/asymmetricops/ksa-gdl-equivariant-permeability",
+      "original_url": "https://huggingface.co/asymmetricOps/ksa-gdl-equivariant-permeability",
+      "title": "asymmetricOps/ksa-gdl-equivariant-permeability",
+      "notes": [
+        "notes/huggingface_model_asymmetricOps_ksa-gdl-equivariant-permeabilit_982caf4c3b.md"
+      ],
+      "added_at": "2026-12-26T20:37:18+00:00",
+      "last_requested_at": "2026-12-26T20:37:18+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-26T11:53:51.000Z"
     }
   }
 }
