@@ -19189,6 +19189,19 @@
       "last_requested_at": "2026-12-27T04:51:46+00:00",
       "published_at": "",
       "updated_at": "2026-12-23T18:29:48Z"
+    },
+    "https://doi.org/10.1103/xtfk-b1r5": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1103/xtfk-b1r5",
+      "original_url": "https://doi.org/10.1103/xtfk-b1r5",
+      "title": "Elucidating the role of electronic energy losses and interatomic potentials on tungsten primary damage",
+      "notes": [
+        "notes/crossref_Elucidating_the_role_of_electronic_energy_los_b38d85bbb9.md"
+      ],
+      "added_at": "2026-12-27T11:33:25+00:00",
+      "last_requested_at": "2026-12-27T11:33:25+00:00",
+      "published_at": "2026-12-26",
+      "updated_at": ""
     }
   }
 }
