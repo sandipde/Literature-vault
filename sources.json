@@ -19176,6 +19176,19 @@
       "last_requested_at": "2026-12-26T20:37:18+00:00",
       "published_at": "",
       "updated_at": "2026-12-26T11:53:51.000Z"
+    },
+    "https://github.com/h4ckf0r0day/obscura": {
+      "type": "github",
+      "canonical_url": "https://github.com/h4ckf0r0day/obscura",
+      "original_url": "https://github.com/h4ckf0r0day/obscura",
+      "title": "h4ckf0r0day/obscura",
+      "notes": [
+        "notes/294_h4ckf0r0day_obscura.md"
+      ],
+      "added_at": "2026-12-27T04:51:46+00:00",
+      "last_requested_at": "2026-12-27T04:51:46+00:00",
+      "published_at": "",
+      "updated_at": "2026-12-23T18:29:48Z"
     }
   }
 }
