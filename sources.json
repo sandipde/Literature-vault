@@ -19241,6 +19241,110 @@
       "last_requested_at": "2026-12-28T06:25:29+00:00",
       "published_at": "",
       "updated_at": ""
+    },
+    "https://doi.org/10.83906/tp.2025.03.60844.292-24": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.83906/tp.2025.03.60844.292-24",
+      "original_url": "https://doi.org/10.83906/tp.2025.03.60844.292-24",
+      "title": "Machine-learned interatomic potential of Li-C for nanomaterials",
+      "notes": [
+        "notes/crossref_Machine-learned_interatomic_potential_of_Li-C_8a55705c2f.md"
+      ],
+      "added_at": "2026-12-28T13:51:28+00:00",
+      "last_requested_at": "2026-12-28T13:51:28+00:00",
+      "published_at": "2025",
+      "updated_at": ""
+    },
+    "https://doi.org/10.21203/rs.3.rs-12077661/v1": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.21203/rs.3.rs-12077661/v1",
+      "original_url": "https://doi.org/10.21203/rs.3.rs-12077661/v1",
+      "title": "Reference-quality bias in uncertainty-quantification benchmarks for universal machine-learning interatomic potentials: evidence from molecular systems",
+      "notes": [
+        "notes/crossref_Reference-quality_bias_in_uncertainty-quantif_518a98ceed.md"
+      ],
+      "added_at": "2026-12-28T13:51:28+00:00",
+      "last_requested_at": "2026-12-28T13:51:28+00:00",
+      "published_at": "2026-12-28",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1021/acs.jpcb.6c06826": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1021/acs.jpcb.6c06826",
+      "original_url": "https://doi.org/10.1021/acs.jpcb.6c06826",
+      "title": "A Composition-Transferable Machine-Learning Interatomic Potential for Potassium Silicate Glasses: Structure, Thermomechanical Properties, and Cooling-Rate Effects",
+      "notes": [
+        "notes/crossref_A_Composition-Transferable_Machine-Learning_I_3a1c75525f.md"
+      ],
+      "added_at": "2026-12-28T13:51:28+00:00",
+      "last_requested_at": "2026-12-28T13:51:28+00:00",
+      "published_at": "2026-12-28",
+      "updated_at": ""
+    },
+    "https://doi.org/10.26434/chemrxiv.15014899/v1": {
+      "type": "chemrxiv",
+      "canonical_url": "https://doi.org/10.26434/chemrxiv.15014899/v1",
+      "original_url": "https://doi.org/10.26434/chemrxiv.15014899/v1",
+      "title": "Nonadiabatic Dynamics of Molecular Systems Inside an Optical Cavity Using Equivariant Neural Networks",
+      "notes": [
+        "notes/crossref_Nonadiabatic_Dynamics_of_Molecular_Systems_In_e19f19c691.md"
+      ],
+      "added_at": "2026-12-28T13:51:28+00:00",
+      "last_requested_at": "2026-12-28T13:51:28+00:00",
+      "published_at": "2026-12-28",
+      "updated_at": ""
+    },
+    "https://doi.org/10.26434/chemrxiv.15014889/v1": {
+      "type": "chemrxiv",
+      "canonical_url": "https://doi.org/10.26434/chemrxiv.15014889/v1",
+      "original_url": "https://doi.org/10.26434/chemrxiv.15014889/v1",
+      "title": "OrbLearn: Backbone-Agnostic Orbital Learning for Equivariant Molecular Property Prediction",
+      "notes": [
+        "notes/crossref_OrbLearn_Backbone-Agnostic_Orbital_Learning_f_3f06c8081d.md"
+      ],
+      "added_at": "2026-12-28T13:51:28+00:00",
+      "last_requested_at": "2026-12-28T13:51:28+00:00",
+      "published_at": "2026-12-28",
+      "updated_at": ""
+    },
+    "https://doi.org/10.83906/eos.2024.12.60447.7426-24": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.83906/eos.2024.12.60447.7426-24",
+      "original_url": "https://doi.org/10.83906/eos.2024.12.60447.7426-24",
+      "title": "Relativistic, quantum-electrodynamic and electron-correlation corrections to the interatomic potential of the CN radical",
+      "notes": [
+        "notes/crossref_Relativistic_quantum-electrodynamic_and_elect_71050e7d9c.md"
+      ],
+      "added_at": "2026-12-28T13:51:28+00:00",
+      "last_requested_at": "2026-12-28T13:51:28+00:00",
+      "published_at": "2024",
+      "updated_at": ""
+    },
+    "https://doi.org/10.83906/tp.2023.03.55802.251-22": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.83906/tp.2023.03.55802.251-22",
+      "original_url": "https://doi.org/10.83906/tp.2023.03.55802.251-22",
+      "title": "Development and generalization of the method of reflections in problems of electrostatics and thermal conductivity of plane-layered media",
+      "notes": [
+        "notes/crossref_Development_and_generalization_of_the_method__8ef3c78ed4.md"
+      ],
+      "added_at": "2026-12-28T13:51:28+00:00",
+      "last_requested_at": "2026-12-28T13:51:28+00:00",
+      "published_at": "2023",
+      "updated_at": ""
+    },
+    "https://doi.org/10.26434/chemrxiv.15008329/v3": {
+      "type": "chemrxiv",
+      "canonical_url": "https://doi.org/10.26434/chemrxiv.15008329/v3",
+      "original_url": "https://doi.org/10.26434/chemrxiv.15008329/v3",
+      "title": "A dynamic active-site water molecule drives the photocatalysis in fatty acid photodecarboxylase",
+      "notes": [
+        "notes/chemrxiv_A_dynamic_active-site_water_molecule_drives_t_8534922900.md"
+      ],
+      "added_at": "2026-12-28T13:51:28+00:00",
+      "last_requested_at": "2026-12-28T13:51:28+00:00",
+      "published_at": "2026-12-28",
+      "updated_at": ""
     }
   }
 }
