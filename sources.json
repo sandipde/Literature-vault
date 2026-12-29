@@ -19384,6 +19384,97 @@
       "last_requested_at": "2026-12-29T00:50:37+00:00",
       "published_at": "2026-12-28",
       "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.45105": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.45105",
+      "original_url": "https://arxiv.org/abs/2612.45105",
+      "title": "Percolation and Hidden Structural Transitions in Amorphous Silicon",
+      "notes": [
+        "notes/arxiv_2612.45105_Percolation_and_Hidden_Structural_Transitions_9755a6124e.md"
+      ],
+      "added_at": "2026-12-29T13:15:52+00:00",
+      "last_requested_at": "2026-12-29T13:15:52+00:00",
+      "published_at": "2026-12-28",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.45284": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.45284",
+      "original_url": "https://arxiv.org/abs/2612.45284",
+      "title": "Resolving ferroelectric domains in epitaxial hafnia",
+      "notes": [
+        "notes/arxiv_2612.45284_Resolving_ferroelectric_domains_in_epitaxial__03505f17b1.md"
+      ],
+      "added_at": "2026-12-29T13:15:52+00:00",
+      "last_requested_at": "2026-12-29T13:15:52+00:00",
+      "published_at": "2026-12-28",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.45210": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.45210",
+      "original_url": "https://arxiv.org/abs/2612.45210",
+      "title": "Does Reasoning Improve Multilingual Factual Accuracy in LLMs? Evidence from Indic Languages",
+      "notes": [
+        "notes/arxiv_2612.45210_Does_Reasoning_Improve_Multilingual_Factual_A_dc1acf3799.md"
+      ],
+      "added_at": "2026-12-29T13:15:52+00:00",
+      "last_requested_at": "2026-12-29T13:15:52+00:00",
+      "published_at": "2026-12-28",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.44689": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.44689",
+      "original_url": "https://arxiv.org/abs/2612.44689",
+      "title": "Charge-Based Collective Variables for Enhanced Sampling of Reactive Processes",
+      "notes": [
+        "notes/arxiv_2612.44689_Charge-Based_Collective_Variables_for_Enhance_e5a73d3a2e.md"
+      ],
+      "added_at": "2026-12-29T13:15:52+00:00",
+      "last_requested_at": "2026-12-29T13:15:52+00:00",
+      "published_at": "2026-12-28",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.44716": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.44716",
+      "original_url": "https://arxiv.org/abs/2612.44716",
+      "title": "Foundation-model knowledge distillation for high-throughput molecular dynamics across materials and interfaces",
+      "notes": [
+        "notes/arxiv_2612.44716_Foundation-model_knowledge_distillation_for_h_998a82c83a.md"
+      ],
+      "added_at": "2026-12-29T13:15:52+00:00",
+      "last_requested_at": "2026-12-29T13:15:52+00:00",
+      "published_at": "2026-12-28",
+      "updated_at": ""
+    },
+    "https://doi.org/10.26434/chemrxiv.15015087/v1": {
+      "type": "chemrxiv",
+      "canonical_url": "https://doi.org/10.26434/chemrxiv.15015087/v1",
+      "original_url": "https://doi.org/10.26434/chemrxiv.15015087/v1",
+      "title": "UniFrag: Automated Molecular Fragmentation for Developing Generalizable Machine-Learned Interatomic Potentials",
+      "notes": [
+        "notes/crossref_UniFrag_Automated_Molecular_Fragmentation_for_4a0d612b37.md"
+      ],
+      "added_at": "2026-12-29T13:15:52+00:00",
+      "last_requested_at": "2026-12-29T13:15:52+00:00",
+      "published_at": "2026-12-29",
+      "updated_at": ""
+    },
+    "https://doi.org/10.26434/chemrxiv.15015066/v1": {
+      "type": "chemrxiv",
+      "canonical_url": "https://doi.org/10.26434/chemrxiv.15015066/v1",
+      "original_url": "https://doi.org/10.26434/chemrxiv.15015066/v1",
+      "title": "Architectural limits of universal interatomic potentials hidden by in-distribution accuracy",
+      "notes": [
+        "notes/crossref_Architectural_limits_of_universal_interatomic_87e7fddfcc.md"
+      ],
+      "added_at": "2026-12-29T13:15:52+00:00",
+      "last_requested_at": "2026-12-29T13:15:52+00:00",
+      "published_at": "2026-12-29",
+      "updated_at": ""
     }
   }
 }
