@@ -1,0 +1,64 @@
+---
+title: 'Vibe-LCAO-DFT: Fast GPU hybrid DFT for metal-containing devices at thousand-atom
+  scale, written by an AI agent'
+type: arxiv
+source: https://arxiv.org/abs/2612.44744
+canonical_url: https://arxiv.org/abs/2612.44744
+captured_by: auto-scanner
+date: '2026-12-29'
+captured_at: '2026-12-29T22:33:45+00:00'
+last_requested: '2026-12-29T22:33:45+00:00'
+issue: scan:arxiv-ml-atomistic
+status: to-read
+authors:
+- Atsushi Takigawa
+- Akihide Hayashi
+- Iori Kurata
+published: '2026-12-28'
+abstract: 'Predicting metal-containing interfaces, such as high-$k$/metal-gate (HKMG)
+  stacks, accurately requires HSE06 calculations at the scale of $\sim 10^3$ atoms.
+  For this, the density matrix must be obtained at a lower cost than diagonalization
+  (which grows as the cube of the number of atoms) by a method that also works for
+  metals, and the HSE06 exchange matrix must be built with linear scaling. Using an
+  agent based on a large language model, and without any human reading the code, we
+  developed Vibe-LCAO-DFT, a density-functional-theory code based on a linear combination
+  of atomic orbitals (LCAO), which satisfies these three conditions, from scratch
+  in C++ and CUDA in about five weeks. It combines existing, well-established methods:
+  the exchange matrix is obtained as the solution of local Poisson equations for each
+  pair of orbitals, the density matrix is obtained by the pole expansion and selected
+  inversion (PEXSI) method, and the calculation runs on GPUs. As one verification
+  of the agent-generated code, the mean absolute percentage error of the HSE06 band
+  gaps of 22 bulk semiconductors and insulators with respect to experiment is 17.1%,
+  comparable to 14.7% for ABACUS. We also independently constructed an Si|SiO$_2$|HfO$_2$|TiN
+  stack with the same number of atoms (748) but a different atomic arrangement from
+  the HKMG stack of a previous study; the HSE06 calculation converged in 3.99 h on
+  a single V100 GPU (the previous study reports 9 h, estimated to be on CPUs). A cell
+  of 2,992 atoms, extended $2 \times 2$ in the plane, met the stopping criteria set
+  for the density residual and the exchange update in 25 iterations and 74.0 min on
+  eight H200 GPUs, which brings HSE06 calculations of metal-containing interfaces
+  within a few hours.'
+metadata_provider: arXiv
+metadata_status: complete
+provider_data:
+  arxiv_id: '2612.44744'
+  categories:
+  - cond-mat.mtrl-sci
+  - cs.LG
+  - physics.comp-ph
+---
+
+# Vibe-LCAO-DFT: Fast GPU hybrid DFT for metal-containing devices at thousand-atom scale, written by an AI agent
+
+- **Type:** arxiv
+- **Source:** https://arxiv.org/abs/2612.44744
+- **Captured by:** @auto-scanner
+- **Metadata:** complete (arXiv)
+- **Authors:** Atsushi Takigawa, Akihide Hayashi, Iori Kurata
+- **Published:** 2026-12-28
+
+## Summary
+Predicting metal-containing interfaces, such as high-$k$/metal-gate (HKMG) stacks, accurately requires HSE06 calculations at the scale of $\sim 10^3$ atoms. For this, the density matrix must be obtained at a lower cost than diagonalization (which grows as the cube of the number of atoms) by a method that also works for metals, and the HSE06 exchange matrix must be built with linear scaling. Using an agent based on a large language model, and without any human reading the code, we developed Vibe-LCAO-DFT, a density-functional-theory code based on a linear combination of atomic orbitals (LCAO), which satisfies these three conditions, from scratch in C++ and CUDA in about five weeks. It combines existing, well-established methods: the exchange matrix is obtained as the solution of local Poisson equations for each pair of orbitals, the density matrix is obtained by the pole expansion and selected inversion (PEXSI) method, and the calculation runs on GPUs. As one verification of the agent-generated code, the mean absolute percentage error of the HSE06 band gaps of 22 bulk semiconductors and insulators with respect to experiment is 17.1%, comparable to 14.7% for ABACUS. We also independently constructed an Si|SiO$_2$|HfO$_2$|TiN stack with the same number of atoms (748) but a different atomic arrangement from the HKMG stack of a previous study; the HSE06 calculation converged in 3.99 h on a single V100 GPU (the previous study reports 9 h, estimated to be on CPUs). A cell of 2,992 atoms, extended $2 \times 2$ in the plane, met the stopping criteria set for the density residual and the exchange update in 25 iterations and 74.0 min on eight H200 GPUs, which brings HSE06 calculations of metal-containing interfaces within a few hours.
+
+## Provider details
+- **Arxiv Id:** 2612.44744
+- **Categories:** ["cond-mat.mtrl-sci", "cs.LG", "physics.comp-ph"]

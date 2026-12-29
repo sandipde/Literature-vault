@@ -19475,6 +19475,84 @@
       "last_requested_at": "2026-12-29T13:15:52+00:00",
       "published_at": "2026-12-29",
       "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.44902": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.44902",
+      "original_url": "https://arxiv.org/abs/2612.44902",
+      "title": "Universal machine learning electron density with a field-conditioned equivariant reciprocal-space neural operator",
+      "notes": [
+        "notes/arxiv_2612.44902_Universal_machine_learning_electron_density_w_92f65cd4e9.md"
+      ],
+      "added_at": "2026-12-29T22:33:45+00:00",
+      "last_requested_at": "2026-12-29T22:33:45+00:00",
+      "published_at": "2026-12-28",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.44744": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.44744",
+      "original_url": "https://arxiv.org/abs/2612.44744",
+      "title": "Vibe-LCAO-DFT: Fast GPU hybrid DFT for metal-containing devices at thousand-atom scale, written by an AI agent",
+      "notes": [
+        "notes/arxiv_2612.44744_Vibe-LCAO-DFT_Fast_GPU_hybrid_DFT_for_metal-c_ef75cf05a7.md"
+      ],
+      "added_at": "2026-12-29T22:33:45+00:00",
+      "last_requested_at": "2026-12-29T22:33:45+00:00",
+      "published_at": "2026-12-28",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.44679": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.44679",
+      "original_url": "https://arxiv.org/abs/2612.44679",
+      "title": "A Unified Multi-Material Structure-to-Property Framework: An Adaptive and Transferable Machine Learning Approach",
+      "notes": [
+        "notes/arxiv_2612.44679_A_Unified_Multi-Material_Structure-to-Propert_e1a1ee7596.md"
+      ],
+      "added_at": "2026-12-29T22:33:45+00:00",
+      "last_requested_at": "2026-12-29T22:33:45+00:00",
+      "published_at": "2026-12-28",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.44665": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.44665",
+      "original_url": "https://arxiv.org/abs/2612.44665",
+      "title": "Calibrated uncertainty for the discovery of superionic solid electrolytes: a regime-routed cascade on a multimodal pretrained model",
+      "notes": [
+        "notes/arxiv_2612.44665_Calibrated_uncertainty_for_the_discovery_of_s_cb3e10704b.md"
+      ],
+      "added_at": "2026-12-29T22:33:45+00:00",
+      "last_requested_at": "2026-12-29T22:33:45+00:00",
+      "published_at": "2026-12-28",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.43635": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.43635",
+      "original_url": "https://arxiv.org/abs/2612.43635",
+      "title": "Escaping Exploitation by Enforcing Exploration in LLM Agents for Materials Discovery",
+      "notes": [
+        "notes/arxiv_2612.43635_Escaping_Exploitation_by_Enforcing_Exploratio_dfb87549cf.md"
+      ],
+      "added_at": "2026-12-29T22:33:45+00:00",
+      "last_requested_at": "2026-12-29T22:33:45+00:00",
+      "published_at": "2026-12-27",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1021/acsomega.6c10023": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1021/acsomega.6c10023",
+      "original_url": "https://doi.org/10.1021/acsomega.6c10023",
+      "title": "TDEGNN: A Topology-Enhanced Equivariant Graph Neural Network with Intralayer Self-Distillation for Protein–DNA Binding Site Prediction",
+      "notes": [
+        "notes/crossref_TDEGNN_A_Topology-Enhanced_Equivariant_Graph__74e78fe041.md"
+      ],
+      "added_at": "2026-12-29T22:33:45+00:00",
+      "last_requested_at": "2026-12-29T22:33:45+00:00",
+      "published_at": "2026-12-29",
+      "updated_at": ""
     }
   }
 }
