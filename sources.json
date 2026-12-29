@@ -19345,6 +19345,45 @@
       "last_requested_at": "2026-12-28T13:51:28+00:00",
       "published_at": "2026-12-28",
       "updated_at": ""
+    },
+    "https://doi.org/10.1039/d6ma01471b/v2/review1": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1039/d6ma01471b/v2/review1",
+      "original_url": "https://doi.org/10.1039/d6ma01471b/v2/review1",
+      "title": "Review for \"A machine-learned interatomic potential free-energy surface for the first step of MIL-101(Cr) secondary building unit formation\"",
+      "notes": [
+        "notes/crossref_Review_for_A_machine-learned_interatomic_pote_f25ee94698.md"
+      ],
+      "added_at": "2026-12-29T00:50:37+00:00",
+      "last_requested_at": "2026-12-29T00:50:37+00:00",
+      "published_at": "2026-11-19",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1039/d6ma01471b/v1/review1": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1039/d6ma01471b/v1/review1",
+      "original_url": "https://doi.org/10.1039/d6ma01471b/v1/review1",
+      "title": "Review for \"A machine-learned interatomic potential free-energy surface for the first step of MIL-101(Cr) secondary building unit formation\"",
+      "notes": [
+        "notes/crossref_Review_for_A_machine-learned_interatomic_pote_d2e01ad569.md"
+      ],
+      "added_at": "2026-12-29T00:50:37+00:00",
+      "last_requested_at": "2026-12-29T00:50:37+00:00",
+      "published_at": "2026-10-05",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1021/acs.jcim.6c02807.s001": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1021/acs.jcim.6c02807.s001",
+      "original_url": "https://doi.org/10.1021/acs.jcim.6c02807.s001",
+      "title": "Data-Efficient Construction of Material-Specific Machine-Learning Interatomic Potentials from Ab Initio Molecular Dynamics Trajectories",
+      "notes": [
+        "notes/crossref_Data-Efficient_Construction_of_Material-Speci_a6345d439f.md"
+      ],
+      "added_at": "2026-12-29T00:50:37+00:00",
+      "last_requested_at": "2026-12-29T00:50:37+00:00",
+      "published_at": "2026-12-28",
+      "updated_at": ""
     }
   }
 }
