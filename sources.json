@@ -19553,6 +19553,97 @@
       "last_requested_at": "2026-12-29T22:33:45+00:00",
       "published_at": "2026-12-29",
       "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.46237": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.46237",
+      "original_url": "https://arxiv.org/abs/2612.46237",
+      "title": "Accurate and efficient finite-temperature molecular dynamics across materials with a universal interatomic potential",
+      "notes": [
+        "notes/arxiv_2612.46237_Accurate_and_efficient_finite-temperature_mol_c1ddf5154e.md"
+      ],
+      "added_at": "2026-12-30T12:30:18+00:00",
+      "last_requested_at": "2026-12-30T12:30:18+00:00",
+      "published_at": "2026-12-29",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.46233": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.46233",
+      "original_url": "https://arxiv.org/abs/2612.46233",
+      "title": "EMBRACE: Reformulating tensor coupling in equivariant interatomic potentials for efficient atomistic simulations",
+      "notes": [
+        "notes/arxiv_2612.46233_EMBRACE_Reformulating_tensor_coupling_in_equi_0510196369.md"
+      ],
+      "added_at": "2026-12-30T12:30:18+00:00",
+      "last_requested_at": "2026-12-30T12:30:18+00:00",
+      "published_at": "2026-12-29",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.46968": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.46968",
+      "original_url": "https://arxiv.org/abs/2612.46968",
+      "title": "Exact Mirror Geometry of ReLU Policy Gradient for Homogeneously Constrained LQR: The Scalar Case",
+      "notes": [
+        "notes/arxiv_2612.46968_Exact_Mirror_Geometry_of_ReLU_Policy_Gradient_ba40e72ed4.md"
+      ],
+      "added_at": "2026-12-30T12:30:18+00:00",
+      "last_requested_at": "2026-12-30T12:30:18+00:00",
+      "published_at": "2026-12-29",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.46571": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.46571",
+      "original_url": "https://arxiv.org/abs/2612.46571",
+      "title": "Monotonicity and breakdown of the ground state level for periodic Schrödinger equations with competing nonlinearities",
+      "notes": [
+        "notes/arxiv_2612.46571_Monotonicity_and_breakdown_of_the_ground_stat_9618301d79.md"
+      ],
+      "added_at": "2026-12-30T12:30:18+00:00",
+      "last_requested_at": "2026-12-30T12:30:18+00:00",
+      "published_at": "2026-12-29",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.46419": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.46419",
+      "original_url": "https://arxiv.org/abs/2612.46419",
+      "title": "Local Well-Posedness of Kohn-Sham Inversion on Closed Manifolds",
+      "notes": [
+        "notes/arxiv_2612.46419_Local_Well-Posedness_of_Kohn-Sham_Inversion_o_92c0bb22e8.md"
+      ],
+      "added_at": "2026-12-30T12:30:18+00:00",
+      "last_requested_at": "2026-12-30T12:30:18+00:00",
+      "published_at": "2026-12-29",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1002/adma.76291": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1002/adma.76291",
+      "original_url": "https://doi.org/10.1002/adma.76291",
+      "title": "Unexpected Long‐Range Electronic Transport Through Saturated Polyionomer Multilayers",
+      "notes": [
+        "notes/crossref_Unexpected_Long_Range_Electronic_Transport_Th_ae10fb1dde.md"
+      ],
+      "added_at": "2026-12-30T12:30:18+00:00",
+      "last_requested_at": "2026-12-30T12:30:18+00:00",
+      "published_at": "2026-12-29",
+      "updated_at": ""
+    },
+    "https://doi.org/10.26434/chemrxiv.15015188/v1": {
+      "type": "chemrxiv",
+      "canonical_url": "https://doi.org/10.26434/chemrxiv.15015188/v1",
+      "original_url": "https://doi.org/10.26434/chemrxiv.15015188/v1",
+      "title": "Polaron Classification from Local Lattice Distortions in Machine-Learning Molecular Dynamics",
+      "notes": [
+        "notes/chemrxiv_Polaron_Classification_from_Local_Lattice_Dis_860b512438.md"
+      ],
+      "added_at": "2026-12-30T12:30:18+00:00",
+      "last_requested_at": "2026-12-30T12:30:18+00:00",
+      "published_at": "2026-12-30",
+      "updated_at": ""
     }
   }
 }
