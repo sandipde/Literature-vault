@@ -19644,6 +19644,71 @@
       "last_requested_at": "2026-12-30T12:30:18+00:00",
       "published_at": "2026-12-30",
       "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.47067": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.47067",
+      "original_url": "https://arxiv.org/abs/2612.47067",
+      "title": "How Training Labels and Physical Descriptors Shape Predictions of Superconducting Transition Temperatures",
+      "notes": [
+        "notes/arxiv_2612.47067_How_Training_Labels_and_Physical_Descriptors__095f3ddf11.md"
+      ],
+      "added_at": "2026-12-30T22:38:42+00:00",
+      "last_requested_at": "2026-12-30T22:38:42+00:00",
+      "published_at": "2026-12-29",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.46859": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.46859",
+      "original_url": "https://arxiv.org/abs/2612.46859",
+      "title": "Automated first-principles phase diagram calculations",
+      "notes": [
+        "notes/arxiv_2612.46859_Automated_first-principles_phase_diagram_calc_6a392f4d5c.md"
+      ],
+      "added_at": "2026-12-30T22:38:42+00:00",
+      "last_requested_at": "2026-12-30T22:38:42+00:00",
+      "published_at": "2026-12-29",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.45781": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.45781",
+      "original_url": "https://arxiv.org/abs/2612.45781",
+      "title": "Glassy polaron dynamics in quasi-one-dimensional LixFe2Cl8",
+      "notes": [
+        "notes/arxiv_2612.45781_Glassy_polaron_dynamics_in_quasi-one-dimensio_52eb994cb1.md"
+      ],
+      "added_at": "2026-12-30T22:38:42+00:00",
+      "last_requested_at": "2026-12-30T22:38:42+00:00",
+      "published_at": "2026-12-29",
+      "updated_at": ""
+    },
+    "https://doi.org/10.26434/chemrxiv.15015228/v1": {
+      "type": "chemrxiv",
+      "canonical_url": "https://doi.org/10.26434/chemrxiv.15015228/v1",
+      "original_url": "https://doi.org/10.26434/chemrxiv.15015228/v1",
+      "title": "Extrapolating Field Response and Long-Range Interactions with Machine Learning Interatomic Potentials",
+      "notes": [
+        "notes/crossref_Extrapolating_Field_Response_and_Long-Range_I_f055c37f99.md"
+      ],
+      "added_at": "2026-12-30T22:38:42+00:00",
+      "last_requested_at": "2026-12-30T22:38:42+00:00",
+      "published_at": "2026-12-30",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1016/j.est.2026.126589": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1016/j.est.2026.126589",
+      "original_url": "https://doi.org/10.1016/j.est.2026.126589",
+      "title": "Domain-specialized machine learning interatomic potentials for atomistic modeling in battery cathodes",
+      "notes": [
+        "notes/crossref_Domain-specialized_machine_learning_interatom_e6cb83c98a.md"
+      ],
+      "added_at": "2026-12-30T22:38:42+00:00",
+      "last_requested_at": "2026-12-30T22:38:42+00:00",
+      "published_at": "2027-03",
+      "updated_at": ""
     }
   }
 }
