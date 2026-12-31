@@ -19813,6 +19813,32 @@
       "last_requested_at": "2026-12-31T12:50:57+00:00",
       "published_at": "2026-09-29",
       "updated_at": ""
+    },
+    "https://doi.org/10.1021/acs.jpcb.6c05151": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1021/acs.jpcb.6c05151",
+      "original_url": "https://doi.org/10.1021/acs.jpcb.6c05151",
+      "title": "Pauli Charges Improve the Training of Machine-Learned Interatomic Potentials",
+      "notes": [
+        "notes/crossref_Pauli_Charges_Improve_the_Training_of_Machine_31d8d729f4.md"
+      ],
+      "added_at": "2026-12-31T22:27:35+00:00",
+      "last_requested_at": "2026-12-31T22:27:35+00:00",
+      "published_at": "2026-12-31",
+      "updated_at": ""
+    },
+    "https://doi.org/10.1021/acs.jpcc.6c05885.s001": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.1021/acs.jpcc.6c05885.s001",
+      "original_url": "https://doi.org/10.1021/acs.jpcc.6c05885.s001",
+      "title": "Large-Scale Atomistic Simulations of Lithium Diffusion in a Graphite Anode with a Machine Learning Force Field",
+      "notes": [
+        "notes/crossref_Large-Scale_Atomistic_Simulations_of_Lithium__9da7433f64.md"
+      ],
+      "added_at": "2026-12-31T22:27:35+00:00",
+      "last_requested_at": "2026-12-31T22:27:35+00:00",
+      "published_at": "2026-12-31",
+      "updated_at": ""
     }
   }
 }
