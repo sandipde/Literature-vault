@@ -19709,6 +19709,110 @@
       "last_requested_at": "2026-12-30T22:38:42+00:00",
       "published_at": "2027-03",
       "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.47824": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.47824",
+      "original_url": "https://arxiv.org/abs/2612.47824",
+      "title": "Quantifying numerical uncertainty in lattice thermal conductivity predictions",
+      "notes": [
+        "notes/arxiv_2612.47824_Quantifying_numerical_uncertainty_in_lattice__99093767bf.md"
+      ],
+      "added_at": "2026-12-31T12:50:57+00:00",
+      "last_requested_at": "2026-12-31T12:50:57+00:00",
+      "published_at": "2026-12-30",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.49153": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.49153",
+      "original_url": "https://arxiv.org/abs/2612.49153",
+      "title": "The maximal abelian cover of a graph has the largest spectrum and, often, no gaps",
+      "notes": [
+        "notes/arxiv_2612.49153_The_maximal_abelian_cover_of_a_graph_has_the__3286a014ec.md"
+      ],
+      "added_at": "2026-12-31T12:50:57+00:00",
+      "last_requested_at": "2026-12-31T12:50:57+00:00",
+      "published_at": "2026-12-30",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.49136": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.49136",
+      "original_url": "https://arxiv.org/abs/2612.49136",
+      "title": "Twin Stars at 1.4 $M_\\odot$ from Medium-Dependent Diquark Pairing",
+      "notes": [
+        "notes/arxiv_2612.49136_Twin_Stars_at_1_4_M_odot_from_Medium-Dependen_f7a4470707.md"
+      ],
+      "added_at": "2026-12-31T12:50:57+00:00",
+      "last_requested_at": "2026-12-31T12:50:57+00:00",
+      "published_at": "2026-12-30",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.48925": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.48925",
+      "original_url": "https://arxiv.org/abs/2612.48925",
+      "title": "Learning What to Keep: Online Semantic Retention for Long-Horizon LLM Contexts",
+      "notes": [
+        "notes/arxiv_2612.48925_Learning_What_to_Keep_Online_Semantic_Retenti_3f8686a6ae.md"
+      ],
+      "added_at": "2026-12-31T12:50:57+00:00",
+      "last_requested_at": "2026-12-31T12:50:57+00:00",
+      "published_at": "2026-12-30",
+      "updated_at": ""
+    },
+    "https://doi.org/10.26434/chemrxiv.15015295/v1": {
+      "type": "chemrxiv",
+      "canonical_url": "https://doi.org/10.26434/chemrxiv.15015295/v1",
+      "original_url": "https://doi.org/10.26434/chemrxiv.15015295/v1",
+      "title": "Stress-Testing Machine-Learned Interatomic Potentials for Temperature-Dependent Crystal Structure Prediction",
+      "notes": [
+        "notes/crossref_Stress-Testing_Machine-Learned_Interatomic_Po_7a320636cd.md"
+      ],
+      "added_at": "2026-12-31T12:50:57+00:00",
+      "last_requested_at": "2026-12-31T12:50:57+00:00",
+      "published_at": "2026-12-31",
+      "updated_at": ""
+    },
+    "https://doi.org/10.20517/jmi.2026.115": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.20517/jmi.2026.115",
+      "original_url": "https://doi.org/10.20517/jmi.2026.115",
+      "title": "A machine-learned potential for amorphous indium-tin-oxide alloys towards device-scale atomistic modeling",
+      "notes": [
+        "notes/crossref_A_machine-learned_potential_for_amorphous_ind_baf61aeb14.md"
+      ],
+      "added_at": "2026-12-31T12:50:57+00:00",
+      "last_requested_at": "2026-12-31T12:50:57+00:00",
+      "published_at": "2026-12-31",
+      "updated_at": ""
+    },
+    "https://doi.org/10.26434/chemrxiv.15007895/v3": {
+      "type": "chemrxiv",
+      "canonical_url": "https://doi.org/10.26434/chemrxiv.15007895/v3",
+      "original_url": "https://doi.org/10.26434/chemrxiv.15007895/v3",
+      "title": "Realistic Simulations of Energy Materials Using Foundation Models and Electrode-Potential Learning",
+      "notes": [
+        "notes/crossref_Realistic_Simulations_of_Energy_Materials_Usi_f08e18ba03.md"
+      ],
+      "added_at": "2026-12-31T12:50:57+00:00",
+      "last_requested_at": "2026-12-31T12:50:57+00:00",
+      "published_at": "2026-12-31",
+      "updated_at": ""
+    },
+    "https://doi.org/10.20517/cee.2026.06": {
+      "type": "paper",
+      "canonical_url": "https://doi.org/10.20517/cee.2026.06",
+      "original_url": "https://doi.org/10.20517/cee.2026.06",
+      "title": "Tribocatalysis: evolution toward efficient heterogeneous catalysis in aqueous solutions",
+      "notes": [
+        "notes/crossref_Tribocatalysis_evolution_toward_efficient_het_1141a458ae.md"
+      ],
+      "added_at": "2026-12-31T12:50:57+00:00",
+      "last_requested_at": "2026-12-31T12:50:57+00:00",
+      "published_at": "2026-09-29",
+      "updated_at": ""
     }
   }
 }
