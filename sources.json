@@ -19852,6 +19852,253 @@
       "last_requested_at": "2027-01-01T13:22:18+00:00",
       "published_at": "",
       "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.50794": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.50794",
+      "original_url": "https://arxiv.org/abs/2612.50794",
+      "title": "Intrinsic irreducible Cartesian tensor carriers for efficient equivariant machine-learning interatomic potentials",
+      "notes": [
+        "notes/arxiv_2612.50794_Intrinsic_irreducible_Cartesian_tensor_carrie_6fa12a8e94.md"
+      ],
+      "added_at": "2027-01-01T22:31:06+00:00",
+      "last_requested_at": "2027-01-01T22:31:06+00:00",
+      "published_at": "2026-12-31",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.50715": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.50715",
+      "original_url": "https://arxiv.org/abs/2612.50715",
+      "title": "No Training Required: Multiple Time Stepping with Field-blind Universal MLIPs for ab initio Molecular Dynamics of Electrified Interfaces",
+      "notes": [
+        "notes/arxiv_2612.50715_No_Training_Required_Multiple_Time_Stepping_w_4ae6d3a5d7.md"
+      ],
+      "added_at": "2027-01-01T22:31:06+00:00",
+      "last_requested_at": "2027-01-01T22:31:06+00:00",
+      "published_at": "2026-12-31",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.50434": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.50434",
+      "original_url": "https://arxiv.org/abs/2612.50434",
+      "title": "The Materials Scientist Agent: Reinforcement Learning for Crystal Discovery",
+      "notes": [
+        "notes/arxiv_2612.50434_The_Materials_Scientist_Agent_Reinforcement_L_95435117f8.md"
+      ],
+      "added_at": "2027-01-01T22:31:06+00:00",
+      "last_requested_at": "2027-01-01T22:31:06+00:00",
+      "published_at": "2026-12-31",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.49902": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.49902",
+      "original_url": "https://arxiv.org/abs/2612.49902",
+      "title": "Reliability of universal machine-learning interatomic potentials for lattice thermal conductivity calculations",
+      "notes": [
+        "notes/arxiv_2612.49902_Reliability_of_universal_machine-learning_int_93f75cb5f8.md"
+      ],
+      "added_at": "2027-01-01T22:31:06+00:00",
+      "last_requested_at": "2027-01-01T22:31:06+00:00",
+      "published_at": "2026-12-31",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.49426": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.49426",
+      "original_url": "https://arxiv.org/abs/2612.49426",
+      "title": "A Distant Molecule Exposes Errors in the Reactivity Trends of Machine-Learned Interatomic Potentials",
+      "notes": [
+        "notes/arxiv_2612.49426_A_Distant_Molecule_Exposes_Errors_in_the_Reac_36445aac91.md"
+      ],
+      "added_at": "2027-01-01T22:31:06+00:00",
+      "last_requested_at": "2027-01-01T22:31:06+00:00",
+      "published_at": "2026-12-30",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.50927": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.50927",
+      "original_url": "https://arxiv.org/abs/2612.50927",
+      "title": "A universal model for quasiparticle electronic structure",
+      "notes": [
+        "notes/arxiv_2612.50927_A_universal_model_for_quasiparticle_electroni_82e8b81b67.md"
+      ],
+      "added_at": "2027-01-01T22:31:06+00:00",
+      "last_requested_at": "2027-01-01T22:31:06+00:00",
+      "published_at": "2026-12-31",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.50677": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.50677",
+      "original_url": "https://arxiv.org/abs/2612.50677",
+      "title": "Pareto Optimization with Agents: A Comparison of Reward Representations in Two Materials Design Tasks",
+      "notes": [
+        "notes/arxiv_2612.50677_Pareto_Optimization_with_Agents_A_Comparison__d6bccfc212.md"
+      ],
+      "added_at": "2027-01-01T22:31:06+00:00",
+      "last_requested_at": "2027-01-01T22:31:06+00:00",
+      "published_at": "2026-12-31",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.50460": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.50460",
+      "original_url": "https://arxiv.org/abs/2612.50460",
+      "title": "Machine Learning for Materials Property Prediction: A Critical Survey",
+      "notes": [
+        "notes/arxiv_2612.50460_Machine_Learning_for_Materials_Property_Predi_498857d4c3.md"
+      ],
+      "added_at": "2027-01-01T22:31:06+00:00",
+      "last_requested_at": "2027-01-01T22:31:06+00:00",
+      "published_at": "2026-12-31",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.50338": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.50338",
+      "original_url": "https://arxiv.org/abs/2612.50338",
+      "title": "Direct generation of stable catalyst surfaces from target reaction energetics",
+      "notes": [
+        "notes/arxiv_2612.50338_Direct_generation_of_stable_catalyst_surfaces_770959c714.md"
+      ],
+      "added_at": "2027-01-01T22:31:06+00:00",
+      "last_requested_at": "2027-01-01T22:31:06+00:00",
+      "published_at": "2026-12-31",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.49862": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.49862",
+      "original_url": "https://arxiv.org/abs/2612.49862",
+      "title": "A New Framework for Derivative Structure Enumeration via Translation Quotient Structures",
+      "notes": [
+        "notes/arxiv_2612.49862_A_New_Framework_for_Derivative_Structure_Enum_fed800028a.md"
+      ],
+      "added_at": "2027-01-01T22:31:06+00:00",
+      "last_requested_at": "2027-01-01T22:31:06+00:00",
+      "published_at": "2026-12-31",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.49749": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.49749",
+      "original_url": "https://arxiv.org/abs/2612.49749",
+      "title": "Electrical generation of phonon angular momentum in a chiral conductor",
+      "notes": [
+        "notes/arxiv_2612.49749_Electrical_generation_of_phonon_angular_momen_666e31b5bd.md"
+      ],
+      "added_at": "2027-01-01T22:31:06+00:00",
+      "last_requested_at": "2027-01-01T22:31:06+00:00",
+      "published_at": "2026-12-31",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.48995": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.48995",
+      "original_url": "https://arxiv.org/abs/2612.48995",
+      "title": "A generative language-model route from compositions to DFT-tested magnetic candidates in the Ce-Co-Fe-Cu system",
+      "notes": [
+        "notes/arxiv_2612.48995_A_generative_language-model_route_from_compos_d1c1b2b215.md"
+      ],
+      "added_at": "2027-01-01T22:31:06+00:00",
+      "last_requested_at": "2027-01-01T22:31:06+00:00",
+      "published_at": "2026-12-30",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.48838": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.48838",
+      "original_url": "https://arxiv.org/abs/2612.48838",
+      "title": "ICTC-VoltH: a unified Hamiltonian network for constant-potential molecular dynamics and electronic structure",
+      "notes": [
+        "notes/arxiv_2612.48838_ICTC-VoltH_a_unified_Hamiltonian_network_for__aea911e257.md"
+      ],
+      "added_at": "2027-01-01T22:31:06+00:00",
+      "last_requested_at": "2027-01-01T22:31:06+00:00",
+      "published_at": "2026-12-30",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.48140": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.48140",
+      "original_url": "https://arxiv.org/abs/2612.48140",
+      "title": "Phonon contributions to thermal rectification at lateral graphene/hexagonal boron nitride interfaces",
+      "notes": [
+        "notes/arxiv_2612.48140_Phonon_contributions_to_thermal_rectification_d585532912.md"
+      ],
+      "added_at": "2027-01-01T22:31:06+00:00",
+      "last_requested_at": "2027-01-01T22:31:06+00:00",
+      "published_at": "2026-12-30",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.47636": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.47636",
+      "original_url": "https://arxiv.org/abs/2612.47636",
+      "title": "Structural Origin of Antiferroelectric-Ferroelectric Crossover in PbZrO$_3$ under Biaxial Strain with Machine-Learning Molecular Dynamics",
+      "notes": [
+        "notes/arxiv_2612.47636_Structural_Origin_of_Antiferroelectric-Ferroe_200e4e84e6.md"
+      ],
+      "added_at": "2027-01-01T22:31:06+00:00",
+      "last_requested_at": "2027-01-01T22:31:06+00:00",
+      "published_at": "2026-12-30",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.47590": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.47590",
+      "original_url": "https://arxiv.org/abs/2612.47590",
+      "title": "Learning complex magnetocrystalline anisotropy energy landscapes with physics-informed uncertainty-aware machine learning",
+      "notes": [
+        "notes/arxiv_2612.47590_Learning_complex_magnetocrystalline_anisotrop_0405818d0e.md"
+      ],
+      "added_at": "2027-01-01T22:31:06+00:00",
+      "last_requested_at": "2027-01-01T22:31:06+00:00",
+      "published_at": "2026-12-30",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.50975": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.50975",
+      "original_url": "https://arxiv.org/abs/2612.50975",
+      "title": "Physical RSI Gym: An Evaluation Framework for Physical Recursive-Self-Improvement",
+      "notes": [
+        "notes/arxiv_2612.50975_Physical_RSI_Gym_An_Evaluation_Framework_for__bf1f64724b.md"
+      ],
+      "added_at": "2027-01-01T22:31:06+00:00",
+      "last_requested_at": "2027-01-01T22:31:06+00:00",
+      "published_at": "2026-12-31",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.50913": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.50913",
+      "original_url": "https://arxiv.org/abs/2612.50913",
+      "title": "Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents",
+      "notes": [
+        "notes/arxiv_2612.50913_Back_from_the_Future_Simulation-Grounded_Fore_efdf93483b.md"
+      ],
+      "added_at": "2027-01-01T22:31:06+00:00",
+      "last_requested_at": "2027-01-01T22:31:06+00:00",
+      "published_at": "2026-12-31",
+      "updated_at": ""
+    },
+    "https://arxiv.org/abs/2612.50891": {
+      "type": "arxiv",
+      "canonical_url": "https://arxiv.org/abs/2612.50891",
+      "original_url": "https://arxiv.org/abs/2612.50891",
+      "title": "Hamiltonian-Informed Neural Network Reconstruction of Spectral Functions in the Impurity Hubbard Model",
+      "notes": [
+        "notes/arxiv_2612.50891_Hamiltonian-Informed_Neural_Network_Reconstru_4d6bb98897.md"
+      ],
+      "added_at": "2027-01-01T22:31:06+00:00",
+      "last_requested_at": "2027-01-01T22:31:06+00:00",
+      "published_at": "2026-12-31",
+      "updated_at": ""
     }
   }
 }
