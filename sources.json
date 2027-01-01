@@ -19839,6 +19839,19 @@
       "last_requested_at": "2026-12-31T22:27:35+00:00",
       "published_at": "2026-12-31",
       "updated_at": ""
+    },
+    "https://ganjiang.asia": {
+      "type": "web",
+      "canonical_url": "https://ganjiang.asia",
+      "original_url": "https://ganjiang.asia/#home",
+      "title": "GanJiang — 材料表征智能体",
+      "notes": [
+        "notes/298_GanJiang.md"
+      ],
+      "added_at": "2027-01-01T13:22:18+00:00",
+      "last_requested_at": "2027-01-01T13:22:18+00:00",
+      "published_at": "",
+      "updated_at": ""
     }
   }
 }
